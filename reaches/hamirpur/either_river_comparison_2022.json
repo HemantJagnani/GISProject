@@ -1,0 +1,239 @@
+{
+  "reach": "hamirpur",
+  "episode": "August 2022",
+  "description": "Exploratory comparison of Nearest-Either-River (Yamuna + Betwa) against Nearest-Yamuna and Agra-trained Terrain RF",
+  "usable_cells": 194497,
+  "radar_positive_cells": 3269,
+  "radar_negative_cells": 191228,
+  "cell_area_km2": 0.0009,
+  "expected_random_hits_at_5km2": 93.37,
+  "roc_auc": {
+    "terrain_forest": 0.6857,
+    "nearest_yamuna": 0.558,
+    "nearest_either": 0.8778
+  },
+  "average_precision": {
+    "terrain_forest": 0.0337,
+    "nearest_yamuna": 0.0199,
+    "nearest_either": 0.0599
+  },
+  "area_budgets": {
+    "terrain_forest": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 0.9884752035140991,
+        "hits": 4,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0012,
+        "missed": 3265,
+        "expected_random_hits": 18.67,
+        "precision": 0.0036
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 0.9879359602928162,
+        "hits": 14,
+        "flagged_cells": 2211,
+        "flagged_km2": 1.9899,
+        "recall": 0.0043,
+        "missed": 3255,
+        "expected_random_hits": 37.16,
+        "precision": 0.0063
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 0.9566998481750488,
+        "hits": 46,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.0141,
+        "missed": 3223,
+        "expected_random_hits": 93.37,
+        "precision": 0.0083
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 0.2556196451187134,
+        "hits": 386,
+        "flagged_cells": 10709,
+        "flagged_km2": 9.6381,
+        "recall": 0.1181,
+        "missed": 2883,
+        "expected_random_hits": 179.99,
+        "precision": 0.036
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 0.019460083916783333,
+        "hits": 1320,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 0.4038,
+        "missed": 1949,
+        "expected_random_hits": 373.5,
+        "precision": 0.0594
+      }
+    ],
+    "nearest_yamuna": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 193792.0,
+        "hits": 7,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0021,
+        "missed": 3262,
+        "expected_random_hits": 18.67,
+        "precision": 0.0063
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 192681.0,
+        "hits": 10,
+        "flagged_cells": 2222,
+        "flagged_km2": 1.9998,
+        "recall": 0.0031,
+        "missed": 3259,
+        "expected_random_hits": 37.35,
+        "precision": 0.0045
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 189348.0,
+        "hits": 18,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.0055,
+        "missed": 3251,
+        "expected_random_hits": 93.37,
+        "precision": 0.0032
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 183792.0,
+        "hits": 225,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.0688,
+        "missed": 3044,
+        "expected_random_hits": 186.75,
+        "precision": 0.0203
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 172681.0,
+        "hits": 704,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 0.2154,
+        "missed": 2565,
+        "expected_random_hits": 373.5,
+        "precision": 0.0317
+      }
+    ],
+    "nearest_either": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 193792.0,
+        "hits": 8,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0024,
+        "missed": 3261,
+        "expected_random_hits": 18.67,
+        "precision": 0.0072
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 192681.0,
+        "hits": 18,
+        "flagged_cells": 2222,
+        "flagged_km2": 1.9998,
+        "recall": 0.0055,
+        "missed": 3251,
+        "expected_random_hits": 37.35,
+        "precision": 0.0081
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 189348.0,
+        "hits": 39,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.0119,
+        "missed": 3230,
+        "expected_random_hits": 93.37,
+        "precision": 0.007
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 183792.0,
+        "hits": 205,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.0627,
+        "missed": 3064,
+        "expected_random_hits": 186.75,
+        "precision": 0.0185
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 172681.0,
+        "hits": 1427,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 0.4365,
+        "missed": 1842,
+        "expected_random_hits": 373.5,
+        "precision": 0.0642
+      }
+    ]
+  },
+  "five_km2_gain_loss_vs_yamuna": {
+    "budget_limit_km2": 5,
+    "flagged_cells_yamuna": 5555,
+    "flagged_cells_either": 5555,
+    "hits_nearest_yamuna": 18,
+    "hits_nearest_either": 39,
+    "hits_terrain_forest": 46,
+    "gained_detections": 29,
+    "lost_detections": 8,
+    "net_gain": 21,
+    "both_found": 10,
+    "neither_found": 3222,
+    "sum_check": 3269
+  },
+  "river_proximity_groups": {
+    "yamuna": {
+      "cells": 118318,
+      "area_km2": 106.4862,
+      "positive": 716,
+      "detection_rate": 0.006051488361872243,
+      "missed_terrain": 670,
+      "missed_yamuna": 698,
+      "gained": 0,
+      "lost": 8
+    },
+    "betwa": {
+      "cells": 76179,
+      "area_km2": 68.5611,
+      "positive": 2553,
+      "detection_rate": 0.03351317292167132,
+      "missed_terrain": 2553,
+      "missed_yamuna": 2553,
+      "gained": 29,
+      "lost": 0
+    },
+    "equal": {
+      "cells": 0,
+      "area_km2": 0.0,
+      "positive": 0,
+      "detection_rate": null,
+      "missed_terrain": 0,
+      "missed_yamuna": 0,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

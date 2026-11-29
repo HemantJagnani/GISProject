@@ -1,0 +1,295 @@
+{
+  "manifest_version": "1.0",
+  "created_at_ist": "2026-11-29T01:18:47.233831+05:30",
+  "reach": "hamirpur",
+  "episode": {
+    "name": "July 2023",
+    "orbit": 129,
+    "pass_direction": "ascending",
+    "relative_orbit": 129,
+    "polarization": "VV",
+    "scene_directory": "regional",
+    "scenes": [
+      "S1A_IW_GRDH_1SDV_20230617T124644_20230617T124713_049026_05E54A_A1BB.zip",
+      "S1A_IW_GRDH_1SDV_20230711T124645_20230711T124714_049376_05F006_75FC.zip"
+    ],
+    "dates": [
+      "20230617",
+      "20230711"
+    ],
+    "coverage_pct": 100.0,
+    "selection_rationale": "Same-orbit local pair covering Hamirpur with 100% footprint overlap; corresponds to the July 2023 monsoon episode evaluated in Kalpi and Auraiya; co-located CWC Hamirpur station 016-LYDAGRA recorded +1.68 m stage rise from 88.55 m to 90.23 m."
+  },
+  "study_window_epsg_4326": [
+    80.09,
+    25.9,
+    80.22,
+    26.02
+  ],
+  "grid": {
+    "dimensions": [
+      437,
+      446
+    ],
+    "cell_size_m": [
+      30.0,
+      30.0
+    ],
+    "epsg": 32644,
+    "total_cells": 194902
+  },
+  "radar_change_screening_rule": {
+    "description": "July 11 signal < -17 dB, June 17 signal >= -17 dB, and drop exceeding 3 dB",
+    "formula": "(before >= -17.0) & (after < -17.0) & (after < before - 3.0)",
+    "missing_value": 255
+  },
+  "evaluation_budgets_km2": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "primary_comparison_budget_km2": 5,
+  "frozen_predictions": {
+    "rf_probability_raster": "reaches/hamirpur/hamirpur-terrain-rf-prob.tif",
+    "rf_probability_sha256": "cc0e6ce55dcbbc3ee34206520aeead6897ae24c3612abac0fea9a0a53b40c5b7",
+    "river_distance_rank_raster": "reaches/hamirpur/hamirpur-river-distance-rank.tif",
+    "river_distance_rank_sha256": "f8cae4a16e94e7247f66958b649d85670e3e18e70ffbd7a2bd9b55b9298c2cc4",
+    "either_river_distance_rank_raster": "reaches/hamirpur/hamirpur-either-river-distance-rank.tif",
+    "either_river_distance_rank_sha256": "d7743958e5ffe8f6188914c540fd2cb8ad0920a22bf1fff5fd2a4d15149e0a04"
+  },
+  "gauge_station": {
+    "source": "https://ffs.india-water.gov.in/iam/api/new-entry-data/specification/",
+    "station": "016-LYDAGRA",
+    "station_name": "Hamirpur",
+    "matches": [
+      {
+        "pass_ist": "2023-06-17T18:16:44+05:30",
+        "observed_ist": "2023-06-17T18:00:00+05:30",
+        "level_m": 88.55,
+        "time_lag_minutes": 16.7
+      },
+      {
+        "pass_ist": "2023-07-11T18:16:45+05:30",
+        "observed_ist": "2023-07-11T18:00:00+05:30",
+        "level_m": 90.23,
+        "time_lag_minutes": 16.8
+      }
+    ],
+    "stage_change_m": 1.68,
+    "river_trend": "rising (+1.68 m)"
+  },
+  "water_mask_generated": true,
+  "evaluation_results": {
+    "reach": "hamirpur",
+    "episode": "July 2023",
+    "orbit": 129,
+    "pass_direction": "ascending",
+    "station": "016-LYDAGRA",
+    "stage_change_m": 1.68,
+    "cell_area_km2": 0.0009,
+    "valid_cells": 194290,
+    "radar_positive_cells": 1037,
+    "radar_negative_cells": 193253,
+    "prevalence_pct": 0.5337,
+    "expected_random_hits_at_5km2": 29.65,
+    "roc_auc": {
+      "terrain_forest": 0.8197,
+      "nearest_yamuna": 0.5501,
+      "nearest_either": 0.7788
+    },
+    "average_precision": {
+      "terrain_forest": 0.0304,
+      "nearest_yamuna": 0.0077,
+      "nearest_either": 0.0371
+    },
+    "area_budgets": {
+      "terrain_forest": [
+        {
+          "area_limit_km2": 1,
+          "threshold": 0.9884752035140991,
+          "hits": 50,
+          "flagged_cells": 1111,
+          "flagged_km2": 0.9999,
+          "recall": 0.0482,
+          "missed": 987,
+          "expected_random_hits": 5.93,
+          "precision": 0.045
+        },
+        {
+          "area_limit_km2": 2,
+          "threshold": 0.9879359602928162,
+          "hits": 88,
+          "flagged_cells": 2211,
+          "flagged_km2": 1.9899,
+          "recall": 0.0849,
+          "missed": 949,
+          "expected_random_hits": 11.8,
+          "precision": 0.0398
+        },
+        {
+          "area_limit_km2": 5,
+          "threshold": 0.9566998481750488,
+          "hits": 173,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995,
+          "recall": 0.1668,
+          "missed": 864,
+          "expected_random_hits": 29.65,
+          "precision": 0.0311
+        },
+        {
+          "area_limit_km2": 10,
+          "threshold": 0.2556196451187134,
+          "hits": 264,
+          "flagged_cells": 10709,
+          "flagged_km2": 9.6381,
+          "recall": 0.2546,
+          "missed": 773,
+          "expected_random_hits": 57.16,
+          "precision": 0.0247
+        },
+        {
+          "area_limit_km2": 20,
+          "threshold": 0.019460083916783333,
+          "hits": 797,
+          "flagged_cells": 22222,
+          "flagged_km2": 19.9998,
+          "recall": 0.7686,
+          "missed": 240,
+          "expected_random_hits": 118.61,
+          "precision": 0.0359
+        }
+      ],
+      "nearest_yamuna": [
+        {
+          "area_limit_km2": 1,
+          "threshold": 193792.0,
+          "hits": 6,
+          "flagged_cells": 1111,
+          "flagged_km2": 0.9999,
+          "recall": 0.0058,
+          "missed": 1031,
+          "expected_random_hits": 5.93,
+          "precision": 0.0054
+        },
+        {
+          "area_limit_km2": 2,
+          "threshold": 192681.0,
+          "hits": 17,
+          "flagged_cells": 2222,
+          "flagged_km2": 1.9998,
+          "recall": 0.0164,
+          "missed": 1020,
+          "expected_random_hits": 11.86,
+          "precision": 0.0077
+        },
+        {
+          "area_limit_km2": 5,
+          "threshold": 189348.0,
+          "hits": 111,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995,
+          "recall": 0.107,
+          "missed": 926,
+          "expected_random_hits": 29.65,
+          "precision": 0.02
+        },
+        {
+          "area_limit_km2": 10,
+          "threshold": 183792.0,
+          "hits": 172,
+          "flagged_cells": 11111,
+          "flagged_km2": 9.9999,
+          "recall": 0.1659,
+          "missed": 865,
+          "expected_random_hits": 59.3,
+          "precision": 0.0155
+        },
+        {
+          "area_limit_km2": 20,
+          "threshold": 172681.0,
+          "hits": 209,
+          "flagged_cells": 22222,
+          "flagged_km2": 19.9998,
+          "recall": 0.2015,
+          "missed": 828,
+          "expected_random_hits": 118.61,
+          "precision": 0.0094
+        }
+      ],
+      "nearest_either": [
+        {
+          "area_limit_km2": 1,
+          "threshold": 193792.0,
+          "hits": 49,
+          "flagged_cells": 1111,
+          "flagged_km2": 0.9999,
+          "recall": 0.0473,
+          "missed": 988,
+          "expected_random_hits": 5.93,
+          "precision": 0.0441
+        },
+        {
+          "area_limit_km2": 2,
+          "threshold": 192681.0,
+          "hits": 96,
+          "flagged_cells": 2222,
+          "flagged_km2": 1.9998,
+          "recall": 0.0926,
+          "missed": 941,
+          "expected_random_hits": 11.86,
+          "precision": 0.0432
+        },
+        {
+          "area_limit_km2": 5,
+          "threshold": 189348.0,
+          "hits": 240,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995,
+          "recall": 0.2314,
+          "missed": 797,
+          "expected_random_hits": 29.65,
+          "precision": 0.0432
+        },
+        {
+          "area_limit_km2": 10,
+          "threshold": 183792.0,
+          "hits": 549,
+          "flagged_cells": 11111,
+          "flagged_km2": 9.9999,
+          "recall": 0.5294,
+          "missed": 488,
+          "expected_random_hits": 59.3,
+          "precision": 0.0494
+        },
+        {
+          "area_limit_km2": 20,
+          "threshold": 172681.0,
+          "hits": 788,
+          "flagged_cells": 22222,
+          "flagged_km2": 19.9998,
+          "recall": 0.7599,
+          "missed": 249,
+          "expected_random_hits": 118.61,
+          "precision": 0.0355
+        }
+      ]
+    },
+    "five_km2_gain_loss_vs_yamuna": {
+      "budget_limit_km2": 5,
+      "flagged_cells_yamuna": 5555,
+      "flagged_cells_either": 5555,
+      "hits_nearest_yamuna": 111,
+      "hits_nearest_either": 240,
+      "hits_terrain_forest": 173,
+      "gained_detections": 209,
+      "lost_detections": 80,
+      "net_gain": 129,
+      "both_found": 31,
+      "neither_found": 717,
+      "sum_check": 1037
+    }
+  }
+}

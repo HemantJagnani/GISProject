@@ -1,0 +1,19 @@
+{
+  "source": "https://ffs.india-water.gov.in/iam/api/new-entry-data/specification/",
+  "station": "033-LYDAGRA",
+  "matches": [
+    {
+      "pass_ist": "2024-07-01T06:14:51+05:30",
+      "observed_ist": "2024-07-01T06:00:00+05:30",
+      "level_m": 127.25
+    },
+    {
+      "pass_ist": "2024-07-13T06:14:51+05:30",
+      "observed_ist": "2024-07-13T06:00:00+05:30",
+      "level_m": 127.8
+    }
+  ],
+  "reach": "bateshwar",
+  "event": "July 2024",
+  "gauge_rise_m": 0.55
+}

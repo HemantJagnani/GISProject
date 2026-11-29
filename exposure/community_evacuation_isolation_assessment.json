@@ -1,0 +1,28 @@
+{
+  "isolated_flood_islands": [
+    {
+      "settlement": "Tari Bulanda Hamlet (Kalpi Reach)",
+      "coordinates": [
+        26.1385,
+        79.751
+      ],
+      "submerged_access_length_m": 1387.0,
+      "mean_water_depth_m": 0.85,
+      "max_water_depth_m": 1.45,
+      "status": "Completely Isolated (Wheeled transport severed)",
+      "evacuation_recommendation": "Deploy SDRF motorized inflatable rescue boats (GEMINI crafts) across Yamuna channel."
+    },
+    {
+      "settlement": "Yamuna Kinara Urban Corridor (Agra Reach)",
+      "coordinates": [
+        27.185,
+        78.028
+      ],
+      "submerged_access_length_m": 1024.6,
+      "mean_water_depth_m": 1.1,
+      "max_water_depth_m": 2.2,
+      "status": "Major Arterial Submergence (Bypass traffic diverted to Inner Ring Road)",
+      "evacuation_recommendation": "Raise flood bund elevation along Belanganj and erect temporary sandbag floodwalls."
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "title": "Lower Yamuna Spatial Transfer and Multi-Event Evaluation Summary",
+  "fixed_model": "3-input Agra July 2023 Random Forest (river_relative_height, log1p(dist), log1p(slope)) vs Nearest River First",
+  "spatial_transfer_new_reach": {
+    "reach": "hamirpur",
+    "episode": "August 2022",
+    "orbit": 129,
+    "pass_direction": "ascending",
+    "station": "016-LYDAGRA",
+    "gauge_rise_m": 6.63,
+    "valid_cells": 194497,
+    "radar_positive_cells": 3269,
+    "prevalence_pct": 1.6807,
+    "five_km2_budget": {
+      "terrain_rf_hits": 46,
+      "nearest_river_hits": 18,
+      "both_found": 7,
+      "only_terrain_found": 39,
+      "only_nearest_river_found": 11,
+      "both_missed": 3212
+    },
+    "roc_auc": {
+      "terrain_forest": 0.6857466036052491,
+      "nearest_river": 0.5580357588768438
+    },
+    "average_precision": {
+      "terrain_forest": 0.0336818330327947,
+      "nearest_river": 0.019892653216481936
+    }
+  },
+  "hamirpur_tributary_investigation": {
+    "august_2022": {
+      "episode": "August 2022",
+      "stage_change_m": 6.63,
+      "radar_positive_cells": 3269,
+      "expected_random_hits_at_5km2": 93.37,
+      "hits_5km2": {
+        "nearest_yamuna": 18,
+        "nearest_either": 39,
+        "terrain_forest": 46
+      },
+      "river_proximity_groups": {
+        "yamuna": {
+          "cells": 118318,
+          "area_km2": 106.4862,
+          "positive": 716,
+          "detection_rate": 0.006051488361872243,
+          "missed_terrain": 670,
+          "missed_yamuna": 698,
+          "gained": 0,
+          "lost": 8
+        },
+        "betwa": {
+          "cells": 76179,
+          "area_km2": 68.5611,
+          "positive": 2553,
+          "detection_rate": 0.03351317292167132,
+          "missed_terrain": 2553,
+          "missed_yamuna": 2553,
+          "gained": 29,
+          "lost": 0
+        },
+        "equal": {
+          "cells": 0,
+          "area_km2": 0.0,
+          "positive": 0,
+          "detection_rate": null,
+          "missed_terrain": 0,
+          "missed_yamuna": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "gain_loss_5km2": {
+        "budget_limit_km2": 5,
+        "flagged_cells_yamuna": 5555,
+        "flagged_cells_either": 5555,
+        "hits_nearest_yamuna": 18,
+        "hits_nearest_either": 39,
+        "hits_terrain_forest": 46,
+        "gained_detections": 29,
+        "lost_detections": 8,
+        "net_gain": 21,
+        "both_found": 10,
+        "neither_found": 3222,
+        "sum_check": 3269
+      }
+    },
+    "july_2023": {
+      "episode": "July 2023",
+      "stage_change_m": 1.68,
+      "radar_positive_cells": 1037,
+      "expected_random_hits_at_5km2": 29.65,
+      "hits_5km2": {
+        "nearest_yamuna": 111,
+        "nearest_either": 240,
+        "terrain_forest": 173
+      },
+      "river_proximity_groups": {
+        "yamuna": {
+          "cells": 118311,
+          "area_km2": 106.4799,
+          "positive": 180,
+          "detection_rate": 0.0015214139006516723,
+          "missed_terrain": 37,
+          "missed_yamuna": 69,
+          "gained": 0,
+          "lost": 80
+        },
+        "betwa": {
+          "cells": 75979,
+          "area_km2": 68.3811,
+          "positive": 857,
+          "detection_rate": 0.011279432474762763,
+          "missed_terrain": 827,
+          "missed_yamuna": 857,
+          "gained": 209,
+          "lost": 0
+        },
+        "equal": {
+          "cells": 0,
+          "area_km2": 0.0,
+          "positive": 0,
+          "detection_rate": null,
+          "missed_terrain": 0,
+          "missed_yamuna": 0,
+          "gained": 0,
+          "lost": 0
+        }
+      },
+      "gain_loss_5km2": {
+        "budget_limit_km2": 5,
+        "flagged_cells_yamuna": 5555,
+        "flagged_cells_either": 5555,
+        "hits_nearest_yamuna": 111,
+        "hits_nearest_either": 240,
+        "hits_terrain_forest": 173,
+        "gained_detections": 209,
+        "lost_detections": 80,
+        "net_gain": 129,
+        "both_found": 31,
+        "neither_found": 717,
+        "sum_check": 1037
+      }
+    }
+  },
+  "all_evaluations_ordered": [
+    {
+      "reach": "etawah",
+      "episode": "July 2023",
+      "gauge_rise_m": 5.49,
+      "radar_positive_cells": 5312,
+      "terrain_rf_5km2_hits": 3256,
+      "nearest_river_5km2_hits": 1416,
+      "terrain_advantage": true
+    },
+    {
+      "reach": "bateshwar",
+      "episode": "July 2023",
+      "gauge_rise_m": 6.0,
+      "radar_positive_cells": 5669,
+      "terrain_rf_5km2_hits": 3767,
+      "nearest_river_5km2_hits": 802,
+      "terrain_advantage": true
+    },
+    {
+      "reach": "auraiya",
+      "episode": "July 2023",
+      "gauge_rise_m": 1.55,
+      "radar_positive_cells": 1379,
+      "terrain_rf_5km2_hits": 815,
+      "nearest_river_5km2_hits": 346,
+      "terrain_advantage": true
+    },
+    {
+      "reach": "auraiya",
+      "episode": "August 2022",
+      "gauge_rise_m": 4.55,
+      "radar_positive_cells": 1331,
+      "terrain_rf_5km2_hits": 759,
+      "nearest_river_5km2_hits": 533,
+      "terrain_advantage": true
+    },
+    {
+      "reach": "bateshwar",
+      "episode": "July 2024",
+      "gauge_rise_m": 0.55,
+      "radar_positive_cells": 560,
+      "terrain_rf_5km2_hits": 193,
+      "nearest_river_5km2_hits": 382,
+      "terrain_advantage": false
+    },
+    {
+      "reach": "bateshwar",
+      "episode": "August 2022",
+      "gauge_rise_m": 0.21,
+      "radar_positive_cells": 19,
+      "terrain_rf_5km2_hits": 4,
+      "nearest_river_5km2_hits": 15,
+      "terrain_advantage": false
+    },
+    {
+      "reach": "hamirpur",
+      "episode": "August 2022",
+      "gauge_rise_m": 6.63,
+      "radar_positive_cells": 3269,
+      "terrain_rf_5km2_hits": 46,
+      "nearest_river_5km2_hits": 18,
+      "terrain_advantage": true
+    },
+    {
+      "reach": "hamirpur",
+      "episode": "July 2023",
+      "gauge_rise_m": 1.68,
+      "radar_positive_cells": 1037,
+      "terrain_rf_5km2_hits": 173,
+      "nearest_river_5km2_hits": 111,
+      "terrain_advantage": true
+    }
+  ]
+}

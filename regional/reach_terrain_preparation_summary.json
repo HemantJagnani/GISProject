@@ -1,0 +1,147 @@
+{
+  "etawah": {
+    "reach": "etawah",
+    "grid_shape": [
+      450,
+      438
+    ],
+    "pixel_size_m": [
+      30.0,
+      30.0
+    ],
+    "epsg": 32644,
+    "valid_cells": 197100,
+    "missing_cells": 0,
+    "radar_positive_cells": 5312,
+    "yamuna_ways_included": 1,
+    "excluded_waterways_count": 4,
+    "sample_excluded_waterways": [
+      [
+        184445944,
+        "Chambal River",
+        "river"
+      ],
+      [
+        1002107727,
+        null,
+        "river"
+      ],
+      [
+        1002232312,
+        null,
+        "river"
+      ],
+      [
+        454775545,
+        "Sengur",
+        "river"
+      ]
+    ],
+    "river_distance_min_m": 0.046555457856229894,
+    "river_distance_max_m": 7653.087458266875,
+    "elevation_samples_within_100m": 6758,
+    "median_river_elevation_m": 117.0,
+    "has_drainage": true,
+    "negative_flow_accumulation_share": 0.03136986301369863
+  },
+  "bateshwar": {
+    "reach": "bateshwar",
+    "grid_shape": [
+      452,
+      439
+    ],
+    "pixel_size_m": [
+      30.0,
+      30.0
+    ],
+    "epsg": 32644,
+    "valid_cells": 198428,
+    "missing_cells": 0,
+    "radar_positive_cells": 5669,
+    "yamuna_ways_included": 2,
+    "excluded_waterways_count": 11,
+    "sample_excluded_waterways": [
+      [
+        174037455,
+        null,
+        "ditch"
+      ],
+      [
+        174037456,
+        null,
+        "ditch"
+      ],
+      [
+        454792932,
+        null,
+        "drain"
+      ],
+      [
+        454792975,
+        null,
+        "stream"
+      ],
+      [
+        454804887,
+        null,
+        "drain"
+      ]
+    ],
+    "river_distance_min_m": 0.015193744365690699,
+    "river_distance_max_m": 6616.056478908637,
+    "elevation_samples_within_100m": 9891,
+    "median_river_elevation_m": 128.0,
+    "has_drainage": true,
+    "negative_flow_accumulation_share": 0.026024552986473683
+  },
+  "auraiya": {
+    "reach": "auraiya",
+    "grid_shape": [
+      448,
+      437
+    ],
+    "pixel_size_m": [
+      30.0,
+      30.0
+    ],
+    "epsg": 32644,
+    "valid_cells": 195776,
+    "missing_cells": 0,
+    "radar_positive_cells": 1379,
+    "yamuna_ways_included": 1,
+    "excluded_waterways_count": 33,
+    "sample_excluded_waterways": [
+      [
+        164499476,
+        null,
+        "canal"
+      ],
+      [
+        173773951,
+        null,
+        "canal"
+      ],
+      [
+        247415313,
+        "Sengur",
+        "river"
+      ],
+      [
+        247415314,
+        "Sengur",
+        "river"
+      ],
+      [
+        455392179,
+        null,
+        "drain"
+      ]
+    ],
+    "river_distance_min_m": 0.024264834354092442,
+    "river_distance_max_m": 9976.138510885077,
+    "elevation_samples_within_100m": 2953,
+    "median_river_elevation_m": 104.0,
+    "has_drainage": true,
+    "negative_flow_accumulation_share": 0.056779176201372995
+  }
+}

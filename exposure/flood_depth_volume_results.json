@@ -1,0 +1,34 @@
+{
+  "kalpi": {
+    "reach_name": "Kalpi Reach (Yamuna Lower)",
+    "scenario": "Unvalidated uniform stage; adjacent dry DEM 75th percentile",
+    "water_surface_elevation_m": 97.2,
+    "inundated_area_ha": 69.57,
+    "mean_depth_m": 0.71,
+    "max_depth_m": 3.7,
+    "median_depth_m": 0.49,
+    "total_retained_volume_m3": 493178.0,
+    "total_retained_volume_mcm": 0.4932,
+    "depth_distribution_ha": {
+      "shallow_under_0_5m": 14.22,
+      "moderate_0_5m_to_1_5m": 25.2,
+      "deep_over_1_5m": 9.27
+    }
+  },
+  "agra": {
+    "reach_name": "Agra Reach (Yamuna Middle)",
+    "scenario": "Unvalidated uniform stage; adjacent dry DEM 75th percentile",
+    "water_surface_elevation_m": 149.91,
+    "inundated_area_ha": 546.03,
+    "mean_depth_m": 2.4,
+    "max_depth_m": 5.41,
+    "median_depth_m": 2.11,
+    "total_retained_volume_m3": 13129211.0,
+    "total_retained_volume_mcm": 13.1292,
+    "depth_distribution_ha": {
+      "shallow_under_0_5m": 32.85,
+      "moderate_0_5m_to_1_5m": 129.87,
+      "deep_over_1_5m": 346.77
+    }
+  }
+}

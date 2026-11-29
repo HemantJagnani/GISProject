@@ -1,0 +1,22 @@
+{
+  "name": "hamirpur",
+  "station": "016-LYDAGRA",
+  "station_name": "Hamirpur",
+  "station_lon_lat": [
+    80.15389,
+    25.96028
+  ],
+  "bounds": [
+    80.09,
+    25.9,
+    80.22,
+    26.02
+  ],
+  "dates": [
+    "20220809",
+    "20220821"
+  ],
+  "scene_directory": "regional",
+  "reference_graph": "kalpi-radar.xml",
+  "epsg": 32644
+}

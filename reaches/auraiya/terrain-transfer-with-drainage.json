@@ -1,0 +1,169 @@
+{
+  "training": "Agra July 2023",
+  "test": "Auraiya July 2023",
+  "cell_area_km2": 0.0009,
+  "cells": 195776,
+  "radar_positive": 1379,
+  "features": [
+    "Height relative to mapped river",
+    "River distance",
+    "Slope",
+    "Wetness",
+    "Flow magnitude"
+  ],
+  "nearest_river": {
+    "roc_auc": 0.8626832768598212,
+    "average_precision": 0.059540196267194194,
+    "area_budgets": [
+      {
+        "area_limit_km2": 1,
+        "threshold": -3.6576102590148767,
+        "hits": 36,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0261,
+        "missed": 1343
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": -4.331191300238848,
+        "hits": 83,
+        "flagged_cells": 2222,
+        "flagged_km2": 1.9998,
+        "recall": 0.0602,
+        "missed": 1296
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": -5.24183719124435,
+        "hits": 346,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.2509,
+        "missed": 1033
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": -5.930441892099724,
+        "hits": 933,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.6766,
+        "missed": 446
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": -6.623455906478622,
+        "hits": 1159,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 0.8405,
+        "missed": 220
+      }
+    ]
+  },
+  "terrain_forest": {
+    "roc_auc": 0.9289281293016309,
+    "average_precision": 0.13250070833690034,
+    "area_budgets": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 0.9844433783141504,
+        "hits": 29,
+        "flagged_cells": 1026,
+        "flagged_km2": 0.9234,
+        "recall": 0.021,
+        "missed": 1350
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 0.9839475292348451,
+        "hits": 377,
+        "flagged_cells": 2103,
+        "flagged_km2": 1.8927,
+        "recall": 0.2734,
+        "missed": 1002
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 0.9707162113801283,
+        "hits": 815,
+        "flagged_cells": 5552,
+        "flagged_km2": 4.9967999999999995,
+        "recall": 0.591,
+        "missed": 564
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 0.07760227413864484,
+        "hits": 1208,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.876,
+        "missed": 171
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 0.00024907749077490775,
+        "hits": 1209,
+        "flagged_cells": 18939,
+        "flagged_km2": 17.045099999999998,
+        "recall": 0.8767,
+        "missed": 170
+      }
+    ]
+  },
+  "drainage_valid_cells": 195776,
+  "drainage_radar_positive": 1379,
+  "terrain_forest_with_drainage": {
+    "roc_auc": 0.9136879318785837,
+    "average_precision": 0.14230884914531486,
+    "area_budgets": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 0.9858166024281939,
+        "hits": 223,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.1617,
+        "missed": 1156
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 0.9835116946458864,
+        "hits": 451,
+        "flagged_cells": 2221,
+        "flagged_km2": 1.9989,
+        "recall": 0.327,
+        "missed": 928
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 0.9683620347698096,
+        "hits": 800,
+        "flagged_cells": 5528,
+        "flagged_km2": 4.9752,
+        "recall": 0.5801,
+        "missed": 579
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 0.06711950740197606,
+        "hits": 1208,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.876,
+        "missed": 171
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 0.0004957005563985837,
+        "hits": 1209,
+        "flagged_cells": 20041,
+        "flagged_km2": 18.0369,
+        "recall": 0.8767,
+        "missed": 170
+      }
+    ]
+  }
+}

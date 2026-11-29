@@ -1,0 +1,8 @@
+Regional study design
+Agra is the development area. Kalpi is reserved for testing. Keep Kalpi radar labels out of model fitting, weight selection and threshold tuning. Freeze the model before scoring Kalpi.
+India-WRIS sub-basin layer via https://livingatlas.esri.in/server/rest/services/Sub_Basin/MapServer/0 . YAL covers the entire Kalpi rectangle. Agra centre lies in YAM.
+Kalpi rectangle 79.70 to 79.80 E and 26.10 to 26.16 N. Rectangular projected rasters can extend slightly beyond this polygon. Mask evaluation to the rectangle.
+Radar catalogue https://api.daac.asf.alaska.edu/services/search/param . The two listed footprints each cover the entire rectangle. NRSC reports flooding in Jalaun district on 11 July. This is district-level evidence only. CWC lists the 2023 seasonal maximum at Kalpi below its warning level. Report weak or absent change if observed.
+Terrain source Copernicus GLO-30. Land cover ESA WorldCover 2021 v200, classes resampled by nearest neighbour to 30 metres.
+Regional flow uses HydroSHEDS Asia ACA upstream hectares and D8 directions at 15 arc-seconds. Compute drainage density using links draining at least 1000 ha over a five-by-five native-cell window. Metric link lengths approximate distances at reach latitude. Source padding exceeds the neighbourhood radius. Grid alignment retains the native information scale of roughly 400 to 460 m. These layers serve a different purpose from fine local terrain gradients.
+Source archives https://data.hydrosheds.org/file/hydrosheds-v1-aca/hyd_as_aca_15s.zip and https://data.hydrosheds.org/file/hydrosheds-v1-dir/hyd_as_dir_15s.zip . prepare-hydrology.py expects these in TEMP as yamuna-aca.zip and yamuna-dir.zip.

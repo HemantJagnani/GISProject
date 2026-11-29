@@ -1,0 +1,109 @@
+{
+  "description": "Geographic model transfer evaluation of Agra July 2023 Random Forest vs Nearest River across Lower Yamuna reaches during July 2023 episode",
+  "training_event": "Agra July 2023 (orbit 63)",
+  "models_compared": [
+    "nearest_river",
+    "terrain_forest (3-input)"
+  ],
+  "reaches": {
+    "etawah": {
+      "radar_dates": [
+        "20230625",
+        "20230719"
+      ],
+      "gauge_rise_m": 5.49,
+      "usable_cells": 197100,
+      "cell_area_km2": 0.0009,
+      "radar_positive_cells": 5312,
+      "prevalence_pct": 2.6951,
+      "nearest_river": {
+        "roc_auc": 0.8042966724043126,
+        "average_precision": 0.2043501150655765,
+        "5km2_budget": {
+          "hits": 1416,
+          "recall": 0.2666,
+          "missed": 3896,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995
+        }
+      },
+      "terrain_forest": {
+        "roc_auc": 0.978544660279699,
+        "average_precision": 0.567632583501016,
+        "5km2_budget": {
+          "hits": 3256,
+          "recall": 0.613,
+          "missed": 2056,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995
+        }
+      }
+    },
+    "bateshwar": {
+      "radar_dates": [
+        "20230625",
+        "20230719"
+      ],
+      "gauge_rise_m": 6.0,
+      "usable_cells": 198428,
+      "cell_area_km2": 0.0009,
+      "radar_positive_cells": 5669,
+      "prevalence_pct": 2.857,
+      "nearest_river": {
+        "roc_auc": 0.948010599939444,
+        "average_precision": 0.2105392421672009,
+        "5km2_budget": {
+          "hits": 802,
+          "recall": 0.1415,
+          "missed": 4867,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995
+        }
+      },
+      "terrain_forest": {
+        "roc_auc": 0.9873148819768711,
+        "average_precision": 0.6667631984942484,
+        "5km2_budget": {
+          "hits": 3767,
+          "recall": 0.6645,
+          "missed": 1902,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995
+        }
+      }
+    },
+    "auraiya": {
+      "radar_dates": [
+        "20230617",
+        "20230711"
+      ],
+      "gauge_rise_m": 1.55,
+      "usable_cells": 195776,
+      "cell_area_km2": 0.0009,
+      "radar_positive_cells": 1379,
+      "prevalence_pct": 0.7044,
+      "nearest_river": {
+        "roc_auc": 0.8626832768598212,
+        "average_precision": 0.059540196267194194,
+        "5km2_budget": {
+          "hits": 346,
+          "recall": 0.2509,
+          "missed": 1033,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995
+        }
+      },
+      "terrain_forest": {
+        "roc_auc": 0.9289281293016309,
+        "average_precision": 0.13250070833690034,
+        "5km2_budget": {
+          "hits": 815,
+          "recall": 0.591,
+          "missed": 564,
+          "flagged_cells": 5552,
+          "flagged_km2": 4.9967999999999995
+        }
+      }
+    }
+  }
+}

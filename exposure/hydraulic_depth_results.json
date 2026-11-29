@@ -1,0 +1,42 @@
+{
+  "kalpi": {
+    "reach_name": "Kalpi Reach",
+    "model": "2D Huber-Regularized Longitudinal Hydraulic Gradient Surface",
+    "shoreline_sample_size": 920,
+    "bed_slope_m_per_km": 0.267,
+    "bed_slope_dimensionless": 0.000267,
+    "wse_min_m": 95.49,
+    "wse_max_m": 96.49,
+    "hydraulic_drop_m": 1.0,
+    "inundated_area_ha": 69.57,
+    "mean_depth_m": 0.2,
+    "median_depth_m": 0.0,
+    "max_depth_m": 2.49,
+    "p90_depth_m": 0.77,
+    "total_volume_m3": 141071.0,
+    "total_volume_mcm": 0.141,
+    "shallow_area_ha": 9.36,
+    "moderate_area_ha": 7.47,
+    "deep_area_ha": 2.34
+  },
+  "agra": {
+    "reach_name": "Agra Pilot",
+    "model": "2D Huber-Regularized Longitudinal Hydraulic Gradient Surface",
+    "shoreline_sample_size": 4051,
+    "bed_slope_m_per_km": 0.175,
+    "bed_slope_dimensionless": 0.000175,
+    "wse_min_m": 146.03,
+    "wse_max_m": 148.87,
+    "hydraulic_drop_m": 2.84,
+    "inundated_area_ha": 546.03,
+    "mean_depth_m": 0.82,
+    "median_depth_m": 0.08,
+    "max_depth_m": 3.35,
+    "p90_depth_m": 2.72,
+    "total_volume_m3": 4500856.0,
+    "total_volume_mcm": 4.501,
+    "shallow_area_ha": 48.87,
+    "moderate_area_ha": 77.58,
+    "deep_area_ha": 155.25
+  }
+}

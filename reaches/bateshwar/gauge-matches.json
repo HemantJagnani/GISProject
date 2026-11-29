@@ -1,0 +1,16 @@
+{
+  "source": "https://ffs.india-water.gov.in/iam/api/new-entry-data/specification/",
+  "station": "033-LYDAGRA",
+  "matches": [
+    {
+      "pass_ist": "2023-06-25T06:14:51+05:30",
+      "observed_ist": "2023-06-25T06:00:00+05:30",
+      "level_m": 127.54
+    },
+    {
+      "pass_ist": "2023-07-19T06:14:52+05:30",
+      "observed_ist": "2023-07-19T06:00:00+05:30",
+      "level_m": 133.54
+    }
+  ]
+}

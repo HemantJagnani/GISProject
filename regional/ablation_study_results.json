@@ -1,0 +1,18 @@
+{
+  "terrain": {
+    "roc_auc": 0.9713127534295658,
+    "average_precision": 0.18443187918016138
+  },
+  "plus_distance": {
+    "roc_auc": 0.9692831415051532,
+    "average_precision": 0.17437151462997263
+  },
+  "plus_upstream": {
+    "roc_auc": 0.9668638134758398,
+    "average_precision": 0.15014015285446
+  },
+  "full": {
+    "roc_auc": 0.9686731950899411,
+    "average_precision": 0.17657363667683604
+  }
+}

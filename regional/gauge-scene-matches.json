@@ -1,0 +1,88 @@
+{
+  "source": "https://diagram-chasing.github.io/cwc-flood-forecasts/daily.parquet",
+  "attribution": "Central Water Commission, archived by diagram-chasing (ODbL 1.0)",
+  "sha256": "73c45d7a5a5aefab6d8fab079d6c19c775d50212acdfa5779a1e0a9510a7de65",
+  "hourly_source": "https://ffs.india-water.gov.in/iam/api/new-entry-data/specification/",
+  "matches": [
+    {
+      "station": "001-LYDAGRA",
+      "scene": "S1A_IW_GRDH_1SDV_20230625T004451_20230625T004516_049135_05E88F_CB00",
+      "pass_ist": "2023-06-25T06:14:51+05:30",
+      "observation_day": "2023-06-24",
+      "previous_day_mean_m": 146.54458333333335,
+      "observed_at_ist": "2023-06-25T06:00:00+05:30",
+      "level_m": 146.46,
+      "observations": 24
+    },
+    {
+      "station": "001-LYDAGRA",
+      "scene": "S1A_IW_GRDH_1SDV_20230719T004452_20230719T004517_049485_05F352_4F3D",
+      "pass_ist": "2023-07-19T06:14:52+05:30",
+      "observation_day": "2023-07-18",
+      "previous_day_mean_m": 151.92041666666668,
+      "observed_at_ist": "2023-07-19T06:00:00+05:30",
+      "level_m": 151.94,
+      "observations": 24
+    },
+    {
+      "station": "001-LYDAGRA",
+      "scene": "S1A_IW_GRDH_1SDV_20240701T004451_20240701T004516_054560_06A401_16E4",
+      "pass_ist": "2024-07-01T06:14:51+05:30",
+      "observation_day": "2024-06-30",
+      "previous_day_mean_m": 146.28291666666667,
+      "observed_at_ist": "2024-07-01T06:00:00+05:30",
+      "level_m": 146.3,
+      "observations": 24
+    },
+    {
+      "station": "001-LYDAGRA",
+      "scene": "S1A_IW_GRDH_1SDV_20240713T004451_20240713T004516_054735_06AA12_099D",
+      "pass_ist": "2024-07-13T06:14:51+05:30",
+      "observation_day": "2024-07-12",
+      "previous_day_mean_m": 146.5375,
+      "observed_at_ist": "2024-07-13T06:00:00+05:30",
+      "level_m": 146.47,
+      "observations": 24
+    },
+    {
+      "station": "006-LYDAGR",
+      "scene": "S1A_IW_GRDH_1SDV_20220809T124642_20220809T124711_044476_054EB7_806F",
+      "pass_ist": "2022-08-09T18:16:42+05:30",
+      "observation_day": "2022-08-08",
+      "previous_day_mean_m": 98.28333333333335,
+      "observed_at_ist": "2022-08-09T18:00:00+05:30",
+      "level_m": 98.61,
+      "observations": 24
+    },
+    {
+      "station": "006-LYDAGR",
+      "scene": "S1A_IW_GRDH_1SDV_20220821T124643_20220821T124712_044651_05549B_DB70",
+      "pass_ist": "2022-08-21T18:16:43+05:30",
+      "observation_day": "2022-08-20",
+      "previous_day_mean_m": 106.4975,
+      "observed_at_ist": "2022-08-21T18:00:00+05:30",
+      "level_m": 103.86,
+      "observations": 24
+    },
+    {
+      "station": "006-LYDAGR",
+      "scene": "S1A_IW_GRDH_1SDV_20230617T124644_20230617T124713_049026_05E54A_A1BB",
+      "pass_ist": "2023-06-17T18:16:44+05:30",
+      "observation_day": "2023-06-16",
+      "previous_day_mean_m": 94.67375,
+      "observed_at_ist": "2023-06-17T18:00:00+05:30",
+      "level_m": 94.54,
+      "observations": 24
+    },
+    {
+      "station": "006-LYDAGR",
+      "scene": "S1A_IW_GRDH_1SDV_20230711T124645_20230711T124714_049376_05F006_75FC",
+      "pass_ist": "2023-07-11T18:16:45+05:30",
+      "observation_day": "2023-07-10",
+      "previous_day_mean_m": 96.26208333333334,
+      "observed_at_ist": "2023-07-11T18:00:00+05:30",
+      "level_m": 96.16,
+      "observations": 24
+    }
+  ]
+}

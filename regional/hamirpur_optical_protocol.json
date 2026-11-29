@@ -1,0 +1,91 @@
+{
+  "protocol_version": "1.0",
+  "created_at_ist": "2026-11-29T01:32:00.000000+05:30",
+  "objective": "Independent optical corroboration of Sentinel-1 radar change detections ('possible new water') at Hamirpur using Sentinel-2 Level-2A Scene Classification Layer (SCL).",
+  "target_reach": {
+    "name": "hamirpur",
+    "bounds_epsg_4326": [80.09, 25.90, 80.22, 26.02],
+    "epsg": 32644,
+    "grid_shape": [437, 446],
+    "cell_size_m": [30.0, 30.0],
+    "cell_area_km2": 0.0009
+  },
+  "optical_data_source": {
+    "provider": "Copernicus Sentinel-2 Level-2A via AWS Element84 Earth Search STAC API",
+    "stac_endpoint": "https://earth-search.aws.element84.com/v1",
+    "collection": "sentinel-2-l2a",
+    "asset_name": "scl",
+    "target_mgrs_tile": "44RMP",
+    "tile_footprint_coverage": "100.0% coverage of Hamirpur study window"
+  },
+  "scene_selection_rules": {
+    "deterministic_rule": "Select the Sentinel-2 L2A tile 44RMP scene that covers the study window and minimizes absolute time difference |T_S2 - T_radar|. If timestamps are tied, select the scene with the lowest tile cloud cover.",
+    "primary_window": "Sentinel-2 scene closest in time to each radar acquisition within +/- 3 days.",
+    "sensitivity_window": "If the closest scene is overcast (>= 90% cloud cover over the study window), report the primary result first as unresolved, and perform a secondary sensitivity check using the closest available scene within +/- 5 days having < 70% cloud cover.",
+    "episodes": {
+      "august_2022": {
+        "radar_passes_ist": ["2022-08-09T18:16:42+05:30", "2022-08-21T18:16:43+05:30"],
+        "primary_scenes": {
+          "before": "S2A_44RMP_20220809_0_L2A",
+          "during": "S2B_44RMP_20220821_0_L2A"
+        },
+        "sensitivity_scenes": {
+          "before": "S2A_44RMP_20220809_0_L2A",
+          "during": "S2A_44RMP_20220819_0_L2A",
+          "rationale": "August 21 S2 scene is 100% overcast (0.0% clear pixels in study window); August 19 (-2 days from radar pass) provides the closest partially clear observation (43.4% clear pixels) before peak flood."
+        }
+      },
+      "july_2023": {
+        "radar_passes_ist": ["2023-06-17T18:16:44+05:30", "2023-07-11T18:16:45+05:30"],
+        "primary_scenes": {
+          "before": "S2B_44RMP_20230617_0_L2A",
+          "during": "S2A_44RMP_20230712_0_L2A"
+        },
+        "sensitivity_scenes": {
+          "before": "S2B_44RMP_20230617_0_L2A",
+          "during": "S2B_44RMP_20230710_0_L2A",
+          "rationale": "July 10 is 1 day before radar pass (-31h) compared to July 12 (+16.6h) to evaluate pre-pass vs post-pass optical consistency."
+        }
+      }
+    }
+  },
+  "classification_definitions": {
+    "clear_pixel": "SCL in [4, 5, 6] (4=vegetation, 5=not-vegetated/bare land, 6=water)",
+    "clear_both": "Cell has clear_pixel on both before and during optical acquisitions",
+    "outcomes": {
+      "land_to_water": "Clear on both dates with before in [4, 5] and during == 6 (CONFIRMED OPTICAL NEW WATER)",
+      "permanent_water": "Clear on both dates with before == 6 and during == 6 (PRE-EXISTING WATER, CONTRADICTS NEW WATER)",
+      "clear_land_both": "Clear on both dates with before in [4, 5] and during in [4, 5] (PERSISTENT DRY LAND, CONTRADICTS RADAR CHANGE)",
+      "water_to_land": "Clear on both dates with before == 6 and during in [4, 5] (RECEDING WATER, CONTRADICTS NEW FLOOD)",
+      "unresolved": "Not clear on both dates"
+    },
+    "unresolved_subclasses": {
+      "cloud_or_shadow": "SCL in [1, 2, 3, 7, 8, 9, 10, 11] on either date (includes cloud medium/high prob, cirrus, cloud shadows, dark/cast shadow, defective)",
+      "missing_coverage": "SCL == 0 on either date (nodata / off-tile)"
+    }
+  },
+  "alignment_and_spatial_independence": {
+    "resampling": "Nearest-neighbour (near) to preserve discrete SCL class values without interpolation.",
+    "spatial_independence_handling": "Optical native resolution is 20 m; radar grid is 30 m. The ratio of unique 20 m SCL source pixels sampled to total evaluated 30 m cells is reported to prevent overcounting dependent observations."
+  },
+  "evaluation_budget_and_groups": {
+    "inspection_budget_km2": 5,
+    "budget_cells": 5555,
+    "radar_positive_groups": [
+      "both_found",
+      "gained_by_betwa",
+      "lost_by_betwa",
+      "missed_both",
+      "all_radar_positive"
+    ],
+    "terrain_model_groups": [
+      "terrain_rf_hits",
+      "terrain_rf_missed"
+    ],
+    "radar_negative_groups": [
+      "nearest_yamuna_negatives",
+      "nearest_either_negatives",
+      "terrain_rf_negatives"
+    ]
+  }
+}

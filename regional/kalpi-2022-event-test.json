@@ -1,0 +1,10 @@
+{
+  "scene_urls": [
+    "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20220809T124642_20220809T124711_044476_054EB7_806F.zip",
+    "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20220821T124643_20220821T124712_044651_05549B_DB70.zip"
+  ],
+  "threshold": 0.8235903978347778,
+  "score_array_sha256": "65be2633840614ac85efb8a06fd58e8afc9812939047759b9e4d34ac282db734",
+  "radar_rule": "before >= -17 dB, after < -17 dB and after minus before < -3 dB",
+  "status": "awaiting authenticated raw scenes"
+}

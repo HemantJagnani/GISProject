@@ -1,0 +1,9 @@
+{
+"type": "FeatureCollection",
+"name": "kalpi_rf_exposed_roads",
+"crs": { "type": "name", "properties": { "name": "urn:ogc:def:crs:OGC:1.3:CRS84" } },
+"features": [
+{"type":"Feature","properties":{"osm_id":"197187410","name":"NH27","highway":"trunk","surface":"unknown","length_m":784.17253277597661},"geometry":{"type":"LineString","coordinates":[[79.7561012,26.1349114],[79.7544175,26.1317404],[79.7535405,26.1301487],[79.7526292,26.1285641]]}},
+{"type":"Feature","properties":{"osm_id":"197187409","name":"NH27","highway":"trunk","surface":"unknown","length_m":787.75740635181512},"geometry":{"type":"LineString","coordinates":[[79.7519283,26.128761],[79.7528565,26.1303678],[79.7537255,26.1319595],[79.755415200000016,26.1351377]]}}
+]
+}

@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+.env.*
+*.pending.*
+*.qgz~
+/Yamuna Flood Mapping Onboarding Guide.docx
+
+# Local editor and geospatial sidecars
+/scratch/
+*.tif.aux.xml
+~$*
+/regional/benchmark-before-transfer-fix.json

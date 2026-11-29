@@ -1,0 +1,331 @@
+{
+  "manifest_version": "1.0",
+  "created_at_ist": "2026-11-29T00:58:34.030238+05:30",
+  "objective": "Spatial transfer test of Agra July 2023 3-input terrain Random Forest and Nearest-River baseline on genuinely new reach: Hamirpur (August 2022 event, Orbit 129 ascending)",
+  "selected_reach": {
+    "name": "hamirpur",
+    "study_window_epsg_4326": [
+      80.09,
+      25.9,
+      80.22,
+      26.02
+    ],
+    "epsg": 32644,
+    "grid_dimensions": [
+      437,
+      446
+    ],
+    "cell_size_m": [
+      30.0,
+      30.0
+    ],
+    "total_grid_cells": 194902,
+    "valid_terrain_cells": 194902,
+    "overlap_check_with_existing_reaches": {
+      "overlaps_agra": false,
+      "overlaps_bateshwar": false,
+      "overlaps_etawah": false,
+      "overlaps_auraiya": false,
+      "overlaps_kalpi": false,
+      "distance_from_nearest_reach_kalpi_km": 30.2
+    },
+    "selection_rationale": "Located on the Lower Yamuna mainstem at the Betwa confluence; 100% covered by existing local Sentinel-1 Orbit 129 archive; active CWC HHS telemetry gauge station 016-LYDAGRA within the window; complete separation from previous study windows.",
+    "river_geometry": {
+      "river": "Yamuna",
+      "osm_yamuna_ways_included": 2,
+      "osm_excluded_waterways": [
+        [
+          239804899,
+          "Betwa",
+          "river"
+        ],
+        [
+          666182877,
+          null,
+          "canal"
+        ],
+        [
+          670512695,
+          null,
+          "canal"
+        ],
+        [
+          670512696,
+          null,
+          "canal"
+        ],
+        [
+          1227803688,
+          null,
+          "canal"
+        ],
+        [
+          1227803689,
+          null,
+          "canal"
+        ],
+        [
+          1227803690,
+          null,
+          "canal"
+        ],
+        [
+          1227803691,
+          null,
+          "canal"
+        ],
+        [
+          1227803692,
+          null,
+          "canal"
+        ],
+        [
+          1227805223,
+          null,
+          "canal"
+        ],
+        [
+          1227805224,
+          null,
+          "canal"
+        ],
+        [
+          1227805227,
+          null,
+          "canal"
+        ],
+        [
+          1451859544,
+          null,
+          "river"
+        ]
+      ],
+      "min_distance_to_yamuna_m": 0.00323472744610481,
+      "max_distance_to_yamuna_m": 9154.528721254901,
+      "elevation_samples_within_100m": 3889,
+      "median_river_elevation_m": 88.0
+    }
+  },
+  "test_episode": {
+    "episode": "August 2022",
+    "orbit": 129,
+    "pass_direction": "ascending",
+    "polarization": "VV",
+    "acquisition_gap_days": 12,
+    "scenes": [
+      "S1A_IW_GRDH_1SDV_20220809T124642_20220809T124711_044476_054EB7_806F.zip",
+      "S1A_IW_GRDH_1SDV_20220821T124643_20220821T124712_044651_05549B_DB70.zip"
+    ],
+    "scene_history": "Same Orbit 129 archive was evaluated on Auraiya and Bateshwar in multi-event fresh evaluation; never evaluated or processed for Hamirpur."
+  },
+  "gauge_station": {
+    "station_code": "016-LYDAGRA",
+    "station_name": "Hamirpur",
+    "station_lon_lat": [
+      80.15389,
+      25.96028
+    ],
+    "river": "Yamuna",
+    "gauge_observations": {
+      "before": {
+        "pass_timestamp_ist": "2022-08-09T18:16:42+05:30",
+        "observed_timestamp_ist": "2022-08-09T18:00:00+05:30",
+        "level_m": 92.72,
+        "time_lag_minutes": 16.7
+      },
+      "during": {
+        "pass_timestamp_ist": "2022-08-21T18:16:43+05:30",
+        "observed_timestamp_ist": "2022-08-21T18:00:00+05:30",
+        "level_m": 99.35,
+        "time_lag_minutes": 16.7
+      },
+      "stage_change_m": 6.63,
+      "river_trend": "major rapid flood rise (+6.63 m)"
+    }
+  },
+  "training_event": {
+    "reach": "agra",
+    "episode": "July 2023",
+    "orbit": 63,
+    "features": [
+      "river_relative_height (elevation minus median elevation within 100 m of river)",
+      "log1p(distance to mapped Yamuna centreline in metres)",
+      "log1p(slope in degrees)"
+    ],
+    "model_settings": {
+      "seed": 42,
+      "background_to_positive_ratio": 8,
+      "spatial_folds": 4,
+      "buffer_columns": 17,
+      "random_forest": {
+        "n_estimators": 50,
+        "max_depth": 10
+      },
+      "gradient_boosting": {
+        "max_iter": 80,
+        "learning_rate": 0.08,
+        "max_depth": 5
+      }
+    }
+  },
+  "radar_change_screening_rule": {
+    "description": "August 21 signal < -17 dB, August 9 signal >= -17 dB, and drop exceeding 3 dB",
+    "formula": "(before >= -17.0) & (after < -17.0) & (after < before - 3.0)",
+    "missing_value": 255
+  },
+  "frozen_predictions": {
+    "rf_probability_raster": "reaches/hamirpur/hamirpur-terrain-rf-prob.tif",
+    "rf_probability_sha256": "cc0e6ce55dcbbc3ee34206520aeead6897ae24c3612abac0fea9a0a53b40c5b7",
+    "river_distance_rank_raster": "reaches/hamirpur/hamirpur-river-distance-rank.tif",
+    "river_distance_rank_sha256": "f8cae4a16e94e7247f66958b649d85670e3e18e70ffbd7a2bd9b55b9298c2cc4"
+  },
+  "evaluation_budgets_km2": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "primary_comparison_budget_km2": 5,
+  "radar_water_mask_generated_at_freeze_time": true,
+  "evaluation_results": {
+    "reach": "hamirpur",
+    "episode": "August 2022",
+    "orbit": 129,
+    "pass_direction": "ascending",
+    "station": "016-LYDAGRA",
+    "cell_area_km2": 0.0009,
+    "valid_cells": 194497,
+    "radar_positive_cells": 3269,
+    "radar_negative_cells": 191228,
+    "prevalence_pct": 1.6807,
+    "sample_size_robustness": {
+      "is_small_sample": false,
+      "note": "Sample size is robust (> 20 positive cells)"
+    },
+    "roc_auc": {
+      "terrain_forest": 0.6857,
+      "nearest_river": 0.558
+    },
+    "average_precision": {
+      "terrain_forest": 0.0337,
+      "nearest_river": 0.0199
+    },
+    "area_budgets": {
+      "terrain_forest": [
+        {
+          "area_limit_km2": 1,
+          "threshold": 0.9884752035140991,
+          "hits": 4,
+          "flagged_cells": 1111,
+          "flagged_km2": 0.9999,
+          "recall": 0.0012,
+          "missed": 3265,
+          "precision": 0.0036
+        },
+        {
+          "area_limit_km2": 2,
+          "threshold": 0.9879359602928162,
+          "hits": 14,
+          "flagged_cells": 2211,
+          "flagged_km2": 1.9899,
+          "recall": 0.0043,
+          "missed": 3255,
+          "precision": 0.0063
+        },
+        {
+          "area_limit_km2": 5,
+          "threshold": 0.9566998481750488,
+          "hits": 46,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995,
+          "recall": 0.0141,
+          "missed": 3223,
+          "precision": 0.0083
+        },
+        {
+          "area_limit_km2": 10,
+          "threshold": 0.2556196451187134,
+          "hits": 386,
+          "flagged_cells": 10709,
+          "flagged_km2": 9.6381,
+          "recall": 0.1181,
+          "missed": 2883,
+          "precision": 0.036
+        },
+        {
+          "area_limit_km2": 20,
+          "threshold": 0.019460083916783333,
+          "hits": 1320,
+          "flagged_cells": 22222,
+          "flagged_km2": 19.9998,
+          "recall": 0.4038,
+          "missed": 1949,
+          "precision": 0.0594
+        }
+      ],
+      "nearest_river": [
+        {
+          "area_limit_km2": 1,
+          "threshold": 193792.0,
+          "hits": 7,
+          "flagged_cells": 1111,
+          "flagged_km2": 0.9999,
+          "recall": 0.0021,
+          "missed": 3262,
+          "precision": 0.0063
+        },
+        {
+          "area_limit_km2": 2,
+          "threshold": 192681.0,
+          "hits": 10,
+          "flagged_cells": 2222,
+          "flagged_km2": 1.9998,
+          "recall": 0.0031,
+          "missed": 3259,
+          "precision": 0.0045
+        },
+        {
+          "area_limit_km2": 5,
+          "threshold": 189348.0,
+          "hits": 18,
+          "flagged_cells": 5555,
+          "flagged_km2": 4.9995,
+          "recall": 0.0055,
+          "missed": 3251,
+          "precision": 0.0032
+        },
+        {
+          "area_limit_km2": 10,
+          "threshold": 183792.0,
+          "hits": 225,
+          "flagged_cells": 11111,
+          "flagged_km2": 9.9999,
+          "recall": 0.0688,
+          "missed": 3044,
+          "precision": 0.0203
+        },
+        {
+          "area_limit_km2": 20,
+          "threshold": 172681.0,
+          "hits": 704,
+          "flagged_cells": 22222,
+          "flagged_km2": 19.9998,
+          "recall": 0.2154,
+          "missed": 2565,
+          "precision": 0.0317
+        }
+      ]
+    },
+    "five_km2_disagreement_breakdown": {
+      "budget_limit_km2": 5,
+      "terrain_forest_hits": 46,
+      "nearest_river_hits": 18,
+      "both_found": 7,
+      "only_terrain_found": 39,
+      "only_river_distance_found": 11,
+      "both_missed": 3212,
+      "sum_check": 3269
+    }
+  }
+}

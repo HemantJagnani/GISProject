@@ -1,0 +1,122 @@
+{
+  "auraiya_2022": {
+    "reach": "auraiya",
+    "event": "August 2022",
+    "sentinel2_scenes": {
+      "before": {
+        "id": "S2A_44RLQ_20220809_0_L2A",
+        "datetime": "2022-08-09T05:31:41.743000Z",
+        "tile_cloud_cover_pct": 32.194361
+      },
+      "during": {
+        "id": "S2A_44RLQ_20220819_0_L2A",
+        "datetime": "2022-08-19T05:31:42.647000Z",
+        "tile_cloud_cover_pct": 81.126285
+      }
+    },
+    "disagreement_overall": {
+      "cells": 736,
+      "clear_both": 1,
+      "optical_new_water": 0,
+      "water_on_later_image": 1,
+      "missing_on_either_date": 0,
+      "unresolved": 735
+    },
+    "only_terrain_found": {
+      "cells": 481,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 481
+    },
+    "only_river_distance_found": {
+      "cells": 255,
+      "clear_both": 1,
+      "optical_new_water": 0,
+      "water_on_later_image": 1,
+      "missing_on_either_date": 0,
+      "unresolved": 254
+    }
+  },
+  "bateshwar_2024": {
+    "reach": "bateshwar",
+    "event": "July 2024",
+    "sentinel2_scenes": {
+      "before": {
+        "id": "S2A_44RKQ_20240629_0_L2A",
+        "datetime": "2024-06-29T05:31:36.661000Z",
+        "tile_cloud_cover_pct": 100
+      },
+      "during": {
+        "id": "S2B_44RKQ_20240714_0_L2A",
+        "datetime": "2024-07-14T05:31:36.242000Z",
+        "tile_cloud_cover_pct": 40.873745
+      }
+    },
+    "disagreement_overall": {
+      "cells": 507,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 507
+    },
+    "only_terrain_found": {
+      "cells": 159,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 159
+    },
+    "only_river_distance_found": {
+      "cells": 348,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 348
+    }
+  },
+  "bateshwar_2022": {
+    "reach": "bateshwar",
+    "event": "August 2022",
+    "sentinel2_scenes": {
+      "before": {
+        "id": "S2A_44RKQ_20220809_0_L2A",
+        "datetime": "2022-08-09T05:31:45.397000Z",
+        "tile_cloud_cover_pct": 40.684968
+      },
+      "during": {
+        "id": "S2A_44RKQ_20220819_0_L2A",
+        "datetime": "2022-08-19T05:31:46.304000Z",
+        "tile_cloud_cover_pct": 61.781079
+      }
+    },
+    "disagreement_overall": {
+      "cells": 15,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 15
+    },
+    "only_terrain_found": {
+      "cells": 2,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 2
+    },
+    "only_river_distance_found": {
+      "cells": 13,
+      "clear_both": 0,
+      "optical_new_water": 0,
+      "water_on_later_image": 0,
+      "missing_on_either_date": 0,
+      "unresolved": 13
+    }
+  }
+}

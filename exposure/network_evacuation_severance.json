@@ -1,0 +1,2312 @@
+{
+  "reach": "Kalpi Lower Yamuna",
+  "total_nodes": 218,
+  "total_edges": 254,
+  "origin_settlement": "Tari Bulanda Hamlet",
+  "destination_shelter": "Kalpi Tehsil Emergency Hub",
+  "baseline_evac_distance_km": 7.65,
+  "critical_severance_stage_m": null,
+  "first_blocked_test_stage_m": 95.0,
+  "origin_snap_distance_m": 640.7288707010051,
+  "destination_snap_distance_m": 670.5922560787532,
+  "edges": [
+    {
+      "edge_id": 0,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 273.1,
+      "min_elev_m": 121.4,
+      "h_crit_gauge_m": 121.22
+    },
+    {
+      "edge_id": 3,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 273.6,
+      "min_elev_m": 121.4,
+      "h_crit_gauge_m": 121.22
+    },
+    {
+      "edge_id": 5,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 760.2,
+      "min_elev_m": 116.2,
+      "h_crit_gauge_m": 115.85
+    },
+    {
+      "edge_id": 6,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 130.5,
+      "min_elev_m": 121.1,
+      "h_crit_gauge_m": 120.99
+    },
+    {
+      "edge_id": 7,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 484.2,
+      "min_elev_m": 125.1,
+      "h_crit_gauge_m": 124.96
+    },
+    {
+      "edge_id": 8,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 158.1,
+      "min_elev_m": 120.5,
+      "h_crit_gauge_m": 120.33
+    },
+    {
+      "edge_id": 9,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 274.7,
+      "min_elev_m": 115.6,
+      "h_crit_gauge_m": 115.46
+    },
+    {
+      "edge_id": 10,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 10.4,
+      "min_elev_m": 119.7,
+      "h_crit_gauge_m": 119.61
+    },
+    {
+      "edge_id": 11,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 126.3,
+      "min_elev_m": 120.5,
+      "h_crit_gauge_m": 120.46
+    },
+    {
+      "edge_id": 12,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 43.9,
+      "min_elev_m": 121.6,
+      "h_crit_gauge_m": 121.48
+    },
+    {
+      "edge_id": 13,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 34.2,
+      "min_elev_m": 122.6,
+      "h_crit_gauge_m": 122.48
+    },
+    {
+      "edge_id": 14,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 108.1,
+      "min_elev_m": 124.0,
+      "h_crit_gauge_m": 123.9
+    },
+    {
+      "edge_id": 15,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 67.3,
+      "min_elev_m": 124.0,
+      "h_crit_gauge_m": 123.9
+    },
+    {
+      "edge_id": 16,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 73.6,
+      "min_elev_m": 121.6,
+      "h_crit_gauge_m": 121.48
+    },
+    {
+      "edge_id": 17,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 42.8,
+      "min_elev_m": 125.9,
+      "h_crit_gauge_m": 125.77
+    },
+    {
+      "edge_id": 18,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 117.4,
+      "min_elev_m": 128.2,
+      "h_crit_gauge_m": 128.11
+    },
+    {
+      "edge_id": 19,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 125.0,
+      "min_elev_m": 120.5,
+      "h_crit_gauge_m": 120.47
+    },
+    {
+      "edge_id": 20,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 16.7,
+      "min_elev_m": 113.9,
+      "h_crit_gauge_m": 113.82
+    },
+    {
+      "edge_id": 21,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 137.1,
+      "min_elev_m": 113.2,
+      "h_crit_gauge_m": 113.21
+    },
+    {
+      "edge_id": 22,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 115.2,
+      "min_elev_m": 117.2,
+      "h_crit_gauge_m": 117.21
+    },
+    {
+      "edge_id": 23,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 5.1,
+      "min_elev_m": 117.2,
+      "h_crit_gauge_m": 117.15
+    },
+    {
+      "edge_id": 24,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 72.0,
+      "min_elev_m": 116.2,
+      "h_crit_gauge_m": 116.15
+    },
+    {
+      "edge_id": 25,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 123.8,
+      "min_elev_m": 114.3,
+      "h_crit_gauge_m": 114.26
+    },
+    {
+      "edge_id": 26,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 138.9,
+      "min_elev_m": 111.5,
+      "h_crit_gauge_m": 111.42
+    },
+    {
+      "edge_id": 27,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 56.8,
+      "min_elev_m": 116.2,
+      "h_crit_gauge_m": 116.15
+    },
+    {
+      "edge_id": 28,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 8.3,
+      "min_elev_m": 118.2,
+      "h_crit_gauge_m": 118.24
+    },
+    {
+      "edge_id": 29,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 7.2,
+      "min_elev_m": 118.2,
+      "h_crit_gauge_m": 118.25
+    },
+    {
+      "edge_id": 30,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 296.8,
+      "min_elev_m": 116.5,
+      "h_crit_gauge_m": 116.48
+    },
+    {
+      "edge_id": 31,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 169.4,
+      "min_elev_m": 117.2,
+      "h_crit_gauge_m": 117.21
+    },
+    {
+      "edge_id": 32,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 96.9,
+      "min_elev_m": 119.4,
+      "h_crit_gauge_m": 119.41
+    },
+    {
+      "edge_id": 33,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 57.4,
+      "min_elev_m": 120.4,
+      "h_crit_gauge_m": 120.39
+    },
+    {
+      "edge_id": 34,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 14.5,
+      "min_elev_m": 122.7,
+      "h_crit_gauge_m": 122.4
+    },
+    {
+      "edge_id": 35,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 463.7,
+      "min_elev_m": 122.5,
+      "h_crit_gauge_m": 122.35
+    },
+    {
+      "edge_id": 36,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 271.7,
+      "min_elev_m": 120.9,
+      "h_crit_gauge_m": 120.76
+    },
+    {
+      "edge_id": 37,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 276.2,
+      "min_elev_m": 120.4,
+      "h_crit_gauge_m": 120.39
+    },
+    {
+      "edge_id": 38,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 89.0,
+      "min_elev_m": 121.6,
+      "h_crit_gauge_m": 121.66
+    },
+    {
+      "edge_id": 39,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 65.5,
+      "min_elev_m": 121.4,
+      "h_crit_gauge_m": 121.43
+    },
+    {
+      "edge_id": 40,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 300.0,
+      "min_elev_m": 116.7,
+      "h_crit_gauge_m": 116.71
+    },
+    {
+      "edge_id": 41,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 120.0,
+      "min_elev_m": 119.7,
+      "h_crit_gauge_m": 119.77
+    },
+    {
+      "edge_id": 42,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 322.3,
+      "min_elev_m": 119.1,
+      "h_crit_gauge_m": 118.95
+    },
+    {
+      "edge_id": 43,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 278.5,
+      "min_elev_m": 121.1,
+      "h_crit_gauge_m": 121.09
+    },
+    {
+      "edge_id": 44,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 90.3,
+      "min_elev_m": 121.1,
+      "h_crit_gauge_m": 121.09
+    },
+    {
+      "edge_id": 45,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 120.6,
+      "min_elev_m": 121.6,
+      "h_crit_gauge_m": 121.53
+    },
+    {
+      "edge_id": 46,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 241.2,
+      "min_elev_m": 117.0,
+      "h_crit_gauge_m": 116.97
+    },
+    {
+      "edge_id": 47,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 320.1,
+      "min_elev_m": 118.0,
+      "h_crit_gauge_m": 117.91
+    },
+    {
+      "edge_id": 48,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 25.7,
+      "min_elev_m": 118.2,
+      "h_crit_gauge_m": 118.04
+    },
+    {
+      "edge_id": 49,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 403.2,
+      "min_elev_m": 117.0,
+      "h_crit_gauge_m": 116.97
+    },
+    {
+      "edge_id": 50,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 314.1,
+      "min_elev_m": 116.3,
+      "h_crit_gauge_m": 116.35
+    },
+    {
+      "edge_id": 51,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 4.1,
+      "min_elev_m": 120.1,
+      "h_crit_gauge_m": 120.21
+    },
+    {
+      "edge_id": 52,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 52.0,
+      "min_elev_m": 119.3,
+      "h_crit_gauge_m": 119.37
+    },
+    {
+      "edge_id": 53,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 137.0,
+      "min_elev_m": 117.9,
+      "h_crit_gauge_m": 117.97
+    },
+    {
+      "edge_id": 54,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 181.0,
+      "min_elev_m": 120.3,
+      "h_crit_gauge_m": 120.42
+    },
+    {
+      "edge_id": 55,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 130.0,
+      "min_elev_m": 122.4,
+      "h_crit_gauge_m": 122.57
+    },
+    {
+      "edge_id": 56,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 102.1,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.54
+    },
+    {
+      "edge_id": 57,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 71.8,
+      "min_elev_m": 118.8,
+      "h_crit_gauge_m": 118.73
+    },
+    {
+      "edge_id": 58,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 137.7,
+      "min_elev_m": 118.8,
+      "h_crit_gauge_m": 118.73
+    },
+    {
+      "edge_id": 59,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 292.1,
+      "min_elev_m": 117.0,
+      "h_crit_gauge_m": 116.97
+    },
+    {
+      "edge_id": 60,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 8.7,
+      "min_elev_m": 117.0,
+      "h_crit_gauge_m": 116.97
+    },
+    {
+      "edge_id": 61,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 316.8,
+      "min_elev_m": 117.0,
+      "h_crit_gauge_m": 116.95
+    },
+    {
+      "edge_id": 62,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 51.3,
+      "min_elev_m": 118.8,
+      "h_crit_gauge_m": 118.73
+    },
+    {
+      "edge_id": 63,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 354.4,
+      "min_elev_m": 120.1,
+      "h_crit_gauge_m": 120.21
+    },
+    {
+      "edge_id": 64,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 88.5,
+      "min_elev_m": 125.3,
+      "h_crit_gauge_m": 125.25
+    },
+    {
+      "edge_id": 65,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 124.5,
+      "min_elev_m": 122.3,
+      "h_crit_gauge_m": 122.43
+    },
+    {
+      "edge_id": 66,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 176.2,
+      "min_elev_m": 126.6,
+      "h_crit_gauge_m": 126.7
+    },
+    {
+      "edge_id": 67,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 125.0,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.39
+    },
+    {
+      "edge_id": 68,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 54.8,
+      "min_elev_m": 126.6,
+      "h_crit_gauge_m": 126.47
+    },
+    {
+      "edge_id": 69,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 52.1,
+      "min_elev_m": 128.8,
+      "h_crit_gauge_m": 128.72
+    },
+    {
+      "edge_id": 70,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 59.7,
+      "min_elev_m": 124.0,
+      "h_crit_gauge_m": 123.9
+    },
+    {
+      "edge_id": 71,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 106.3,
+      "min_elev_m": 124.0,
+      "h_crit_gauge_m": 123.9
+    },
+    {
+      "edge_id": 72,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 61.1,
+      "min_elev_m": 120.7,
+      "h_crit_gauge_m": 120.64
+    },
+    {
+      "edge_id": 73,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 108.2,
+      "min_elev_m": 120.7,
+      "h_crit_gauge_m": 120.64
+    },
+    {
+      "edge_id": 74,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 98.9,
+      "min_elev_m": 120.7,
+      "h_crit_gauge_m": 120.64
+    },
+    {
+      "edge_id": 75,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 23.9,
+      "min_elev_m": 128.9,
+      "h_crit_gauge_m": 128.87
+    },
+    {
+      "edge_id": 76,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 216.2,
+      "min_elev_m": 124.0,
+      "h_crit_gauge_m": 123.9
+    },
+    {
+      "edge_id": 77,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 55.9,
+      "min_elev_m": 129.1,
+      "h_crit_gauge_m": 129.05
+    },
+    {
+      "edge_id": 78,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 9.1,
+      "min_elev_m": 129.4,
+      "h_crit_gauge_m": 129.35
+    },
+    {
+      "edge_id": 79,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 145.6,
+      "min_elev_m": 126.6,
+      "h_crit_gauge_m": 126.46
+    },
+    {
+      "edge_id": 80,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 221.5,
+      "min_elev_m": 125.3,
+      "h_crit_gauge_m": 125.13
+    },
+    {
+      "edge_id": 81,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 772.9,
+      "min_elev_m": 125.5,
+      "h_crit_gauge_m": 125.19
+    },
+    {
+      "edge_id": 82,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 155.7,
+      "min_elev_m": 127.5,
+      "h_crit_gauge_m": 127.43
+    },
+    {
+      "edge_id": 83,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 64.9,
+      "min_elev_m": 129.9,
+      "h_crit_gauge_m": 129.82
+    },
+    {
+      "edge_id": 84,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 14.1,
+      "min_elev_m": 132.4,
+      "h_crit_gauge_m": 132.31
+    },
+    {
+      "edge_id": 85,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 70.0,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.65
+    },
+    {
+      "edge_id": 86,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 288.0,
+      "min_elev_m": 123.1,
+      "h_crit_gauge_m": 123.01
+    },
+    {
+      "edge_id": 87,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 65.1,
+      "min_elev_m": 130.4,
+      "h_crit_gauge_m": 130.33
+    },
+    {
+      "edge_id": 88,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 224.1,
+      "min_elev_m": 128.0,
+      "h_crit_gauge_m": 127.91
+    },
+    {
+      "edge_id": 89,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 122.3,
+      "min_elev_m": 129.4,
+      "h_crit_gauge_m": 129.4
+    },
+    {
+      "edge_id": 90,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 88.3,
+      "min_elev_m": 130.7,
+      "h_crit_gauge_m": 130.68
+    },
+    {
+      "edge_id": 91,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 285.9,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.76
+    },
+    {
+      "edge_id": 92,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 57.6,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.76
+    },
+    {
+      "edge_id": 93,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 20.2,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.66
+    },
+    {
+      "edge_id": 94,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 110.9,
+      "min_elev_m": 130.1,
+      "h_crit_gauge_m": 130.1
+    },
+    {
+      "edge_id": 95,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 245.7,
+      "min_elev_m": 123.3,
+      "h_crit_gauge_m": 123.44
+    },
+    {
+      "edge_id": 96,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 24.6,
+      "min_elev_m": 130.7,
+      "h_crit_gauge_m": 130.67
+    },
+    {
+      "edge_id": 97,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 198.3,
+      "min_elev_m": 122.9,
+      "h_crit_gauge_m": 122.95
+    },
+    {
+      "edge_id": 98,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 102.1,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.76
+    },
+    {
+      "edge_id": 99,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 8.1,
+      "min_elev_m": 130.3,
+      "h_crit_gauge_m": 130.4
+    },
+    {
+      "edge_id": 100,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 7.5,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.76
+    },
+    {
+      "edge_id": 101,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 39.5,
+      "min_elev_m": 129.7,
+      "h_crit_gauge_m": 129.76
+    },
+    {
+      "edge_id": 102,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 156.4,
+      "min_elev_m": 125.9,
+      "h_crit_gauge_m": 126.0
+    },
+    {
+      "edge_id": 103,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 25.8,
+      "min_elev_m": 128.7,
+      "h_crit_gauge_m": 128.86
+    },
+    {
+      "edge_id": 104,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 252.1,
+      "min_elev_m": 119.3,
+      "h_crit_gauge_m": 119.38
+    },
+    {
+      "edge_id": 105,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 99.7,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.37
+    },
+    {
+      "edge_id": 106,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 13.4,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.39
+    },
+    {
+      "edge_id": 107,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 60.0,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.39
+    },
+    {
+      "edge_id": 108,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 121.6,
+      "min_elev_m": 123.3,
+      "h_crit_gauge_m": 123.44
+    },
+    {
+      "edge_id": 109,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 42.6,
+      "min_elev_m": 126.1,
+      "h_crit_gauge_m": 126.23
+    },
+    {
+      "edge_id": 110,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 194.3,
+      "min_elev_m": 127.6,
+      "h_crit_gauge_m": 127.73
+    },
+    {
+      "edge_id": 111,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 507.3,
+      "min_elev_m": 125.2,
+      "h_crit_gauge_m": 125.18
+    },
+    {
+      "edge_id": 112,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 222.7,
+      "min_elev_m": 116.3,
+      "h_crit_gauge_m": 116.35
+    },
+    {
+      "edge_id": 113,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 152.4,
+      "min_elev_m": 111.1,
+      "h_crit_gauge_m": 111.13
+    },
+    {
+      "edge_id": 114,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 215.8,
+      "min_elev_m": 124.2,
+      "h_crit_gauge_m": 124.21
+    },
+    {
+      "edge_id": 115,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 223.4,
+      "min_elev_m": 126.7,
+      "h_crit_gauge_m": 126.86
+    },
+    {
+      "edge_id": 116,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 152.0,
+      "min_elev_m": 131.4,
+      "h_crit_gauge_m": 131.52
+    },
+    {
+      "edge_id": 117,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 288.2,
+      "min_elev_m": 131.4,
+      "h_crit_gauge_m": 131.52
+    },
+    {
+      "edge_id": 118,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 100.2,
+      "min_elev_m": 122.5,
+      "h_crit_gauge_m": 122.46
+    },
+    {
+      "edge_id": 119,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 21.6,
+      "min_elev_m": 122.5,
+      "h_crit_gauge_m": 122.46
+    },
+    {
+      "edge_id": 120,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 137.6,
+      "min_elev_m": 122.9,
+      "h_crit_gauge_m": 122.95
+    },
+    {
+      "edge_id": 121,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 111.1,
+      "min_elev_m": 124.8,
+      "h_crit_gauge_m": 124.81
+    },
+    {
+      "edge_id": 122,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 33.9,
+      "min_elev_m": 123.4,
+      "h_crit_gauge_m": 123.38
+    },
+    {
+      "edge_id": 123,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 325.7,
+      "min_elev_m": 122.5,
+      "h_crit_gauge_m": 122.46
+    },
+    {
+      "edge_id": 124,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 32.2,
+      "min_elev_m": 111.1,
+      "h_crit_gauge_m": 111.13
+    },
+    {
+      "edge_id": 125,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 386.4,
+      "min_elev_m": 105.9,
+      "h_crit_gauge_m": 105.99
+    },
+    {
+      "edge_id": 126,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 959.1,
+      "min_elev_m": 110.2,
+      "h_crit_gauge_m": 110.23
+    },
+    {
+      "edge_id": 127,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 547.3,
+      "min_elev_m": 104.1,
+      "h_crit_gauge_m": 103.97
+    },
+    {
+      "edge_id": 128,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 138.0,
+      "min_elev_m": 111.7,
+      "h_crit_gauge_m": 111.7
+    },
+    {
+      "edge_id": 129,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 26.7,
+      "min_elev_m": 103.2,
+      "h_crit_gauge_m": 103.15
+    },
+    {
+      "edge_id": 130,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 1233.1,
+      "min_elev_m": 111.6,
+      "h_crit_gauge_m": 111.2
+    },
+    {
+      "edge_id": 131,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 2519.9,
+      "min_elev_m": 108.2,
+      "h_crit_gauge_m": 108.12
+    },
+    {
+      "edge_id": 132,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 804.0,
+      "min_elev_m": 104.6,
+      "h_crit_gauge_m": 104.55
+    },
+    {
+      "edge_id": 133,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 800.0,
+      "min_elev_m": 113.7,
+      "h_crit_gauge_m": 113.46
+    },
+    {
+      "edge_id": 134,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 1964.6,
+      "min_elev_m": 111.8,
+      "h_crit_gauge_m": 111.23
+    },
+    {
+      "edge_id": 135,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 191.1,
+      "min_elev_m": 113.7,
+      "h_crit_gauge_m": 113.08
+    },
+    {
+      "edge_id": 136,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 432.7,
+      "min_elev_m": 112.6,
+      "h_crit_gauge_m": 111.99
+    },
+    {
+      "edge_id": 137,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 24.4,
+      "min_elev_m": 103.7,
+      "h_crit_gauge_m": 104.15
+    },
+    {
+      "edge_id": 138,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 241.3,
+      "min_elev_m": 103.7,
+      "h_crit_gauge_m": 104.15
+    },
+    {
+      "edge_id": 139,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 110.3,
+      "min_elev_m": 107.9,
+      "h_crit_gauge_m": 108.42
+    },
+    {
+      "edge_id": 140,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 24.2,
+      "min_elev_m": 118.0,
+      "h_crit_gauge_m": 118.61
+    },
+    {
+      "edge_id": 141,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 323.7,
+      "min_elev_m": 111.8,
+      "h_crit_gauge_m": 112.34
+    },
+    {
+      "edge_id": 142,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 265.2,
+      "min_elev_m": 107.9,
+      "h_crit_gauge_m": 108.42
+    },
+    {
+      "edge_id": 143,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 330.6,
+      "min_elev_m": 116.6,
+      "h_crit_gauge_m": 117.2
+    },
+    {
+      "edge_id": 144,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 75.8,
+      "min_elev_m": 114.8,
+      "h_crit_gauge_m": 115.35
+    },
+    {
+      "edge_id": 145,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 84.4,
+      "min_elev_m": 119.8,
+      "h_crit_gauge_m": 120.05
+    },
+    {
+      "edge_id": 146,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 126.0,
+      "min_elev_m": 119.8,
+      "h_crit_gauge_m": 120.05
+    },
+    {
+      "edge_id": 147,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 10.3,
+      "min_elev_m": 120.1,
+      "h_crit_gauge_m": 120.43
+    },
+    {
+      "edge_id": 148,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 2402.4,
+      "min_elev_m": 103.4,
+      "h_crit_gauge_m": 103.71
+    },
+    {
+      "edge_id": 149,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 86.0,
+      "min_elev_m": 114.9,
+      "h_crit_gauge_m": 115.11
+    },
+    {
+      "edge_id": 150,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 105.9,
+      "min_elev_m": 113.8,
+      "h_crit_gauge_m": 114.09
+    },
+    {
+      "edge_id": 151,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 217.0,
+      "min_elev_m": 115.0,
+      "h_crit_gauge_m": 115.31
+    },
+    {
+      "edge_id": 152,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 92.5,
+      "min_elev_m": 117.6,
+      "h_crit_gauge_m": 117.86
+    },
+    {
+      "edge_id": 153,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 84.6,
+      "min_elev_m": 116.9,
+      "h_crit_gauge_m": 117.17
+    },
+    {
+      "edge_id": 154,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 89.3,
+      "min_elev_m": 114.9,
+      "h_crit_gauge_m": 115.11
+    },
+    {
+      "edge_id": 155,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 37.6,
+      "min_elev_m": 114.9,
+      "h_crit_gauge_m": 115.11
+    },
+    {
+      "edge_id": 156,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 99.0,
+      "min_elev_m": 117.5,
+      "h_crit_gauge_m": 117.8
+    },
+    {
+      "edge_id": 157,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 546.7,
+      "min_elev_m": 109.7,
+      "h_crit_gauge_m": 109.63
+    },
+    {
+      "edge_id": 158,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 75.0,
+      "min_elev_m": 117.4,
+      "h_crit_gauge_m": 117.36
+    },
+    {
+      "edge_id": 159,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 77.4,
+      "min_elev_m": 118.2,
+      "h_crit_gauge_m": 118.25
+    },
+    {
+      "edge_id": 160,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 218.7,
+      "min_elev_m": 114.1,
+      "h_crit_gauge_m": 114.2
+    },
+    {
+      "edge_id": 161,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 103.3,
+      "min_elev_m": 115.3,
+      "h_crit_gauge_m": 115.38
+    },
+    {
+      "edge_id": 162,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 163.3,
+      "min_elev_m": 116.1,
+      "h_crit_gauge_m": 116.15
+    },
+    {
+      "edge_id": 163,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 185.6,
+      "min_elev_m": 115.0,
+      "h_crit_gauge_m": 115.01
+    },
+    {
+      "edge_id": 164,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 289.1,
+      "min_elev_m": 114.0,
+      "h_crit_gauge_m": 114.08
+    },
+    {
+      "edge_id": 165,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 173.6,
+      "min_elev_m": 115.3,
+      "h_crit_gauge_m": 115.45
+    },
+    {
+      "edge_id": 166,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 124.4,
+      "min_elev_m": 115.7,
+      "h_crit_gauge_m": 115.87
+    },
+    {
+      "edge_id": 167,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 52.7,
+      "min_elev_m": 116.0,
+      "h_crit_gauge_m": 116.17
+    },
+    {
+      "edge_id": 168,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 38.3,
+      "min_elev_m": 117.2,
+      "h_crit_gauge_m": 117.42
+    },
+    {
+      "edge_id": 169,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 64.2,
+      "min_elev_m": 117.1,
+      "h_crit_gauge_m": 117.34
+    },
+    {
+      "edge_id": 170,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 54.6,
+      "min_elev_m": 119.9,
+      "h_crit_gauge_m": 120.04
+    },
+    {
+      "edge_id": 171,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 118.2,
+      "min_elev_m": 118.0,
+      "h_crit_gauge_m": 118.18
+    },
+    {
+      "edge_id": 172,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 40.3,
+      "min_elev_m": 118.0,
+      "h_crit_gauge_m": 118.15
+    },
+    {
+      "edge_id": 173,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 136.2,
+      "min_elev_m": 116.3,
+      "h_crit_gauge_m": 116.44
+    },
+    {
+      "edge_id": 174,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 188.2,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.89
+    },
+    {
+      "edge_id": 175,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 140.3,
+      "min_elev_m": 115.8,
+      "h_crit_gauge_m": 116.03
+    },
+    {
+      "edge_id": 176,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 155.6,
+      "min_elev_m": 122.1,
+      "h_crit_gauge_m": 122.28
+    },
+    {
+      "edge_id": 177,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 3.2,
+      "min_elev_m": 122.1,
+      "h_crit_gauge_m": 122.29
+    },
+    {
+      "edge_id": 178,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 106.6,
+      "min_elev_m": 119.9,
+      "h_crit_gauge_m": 120.16
+    },
+    {
+      "edge_id": 179,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 5.5,
+      "min_elev_m": 119.9,
+      "h_crit_gauge_m": 120.17
+    },
+    {
+      "edge_id": 180,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 171.9,
+      "min_elev_m": 118.2,
+      "h_crit_gauge_m": 118.39
+    },
+    {
+      "edge_id": 181,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 97.2,
+      "min_elev_m": 118.0,
+      "h_crit_gauge_m": 118.25
+    },
+    {
+      "edge_id": 182,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 48.0,
+      "min_elev_m": 119.0,
+      "h_crit_gauge_m": 119.23
+    },
+    {
+      "edge_id": 183,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 109.9,
+      "min_elev_m": 119.0,
+      "h_crit_gauge_m": 119.23
+    },
+    {
+      "edge_id": 184,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 382.0,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.94
+    },
+    {
+      "edge_id": 185,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 127.2,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.94
+    },
+    {
+      "edge_id": 186,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 460.7,
+      "min_elev_m": 111.6,
+      "h_crit_gauge_m": 111.72
+    },
+    {
+      "edge_id": 187,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 24.2,
+      "min_elev_m": 115.7,
+      "h_crit_gauge_m": 115.71
+    },
+    {
+      "edge_id": 188,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 82.5,
+      "min_elev_m": 116.3,
+      "h_crit_gauge_m": 116.32
+    },
+    {
+      "edge_id": 189,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 7.2,
+      "min_elev_m": 119.6,
+      "h_crit_gauge_m": 119.65
+    },
+    {
+      "edge_id": 190,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 93.1,
+      "min_elev_m": 119.6,
+      "h_crit_gauge_m": 119.64
+    },
+    {
+      "edge_id": 191,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 18.0,
+      "min_elev_m": 119.4,
+      "h_crit_gauge_m": 119.41
+    },
+    {
+      "edge_id": 192,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 236.0,
+      "min_elev_m": 119.2,
+      "h_crit_gauge_m": 119.14
+    },
+    {
+      "edge_id": 193,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 82.1,
+      "min_elev_m": 119.6,
+      "h_crit_gauge_m": 119.59
+    },
+    {
+      "edge_id": 194,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 121.8,
+      "min_elev_m": 115.9,
+      "h_crit_gauge_m": 116.0
+    },
+    {
+      "edge_id": 195,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 248.8,
+      "min_elev_m": 114.2,
+      "h_crit_gauge_m": 114.32
+    },
+    {
+      "edge_id": 196,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 73.4,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.89
+    },
+    {
+      "edge_id": 197,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 138.4,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.89
+    },
+    {
+      "edge_id": 198,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 117.0,
+      "min_elev_m": 118.1,
+      "h_crit_gauge_m": 118.32
+    },
+    {
+      "edge_id": 199,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 339.0,
+      "min_elev_m": 120.0,
+      "h_crit_gauge_m": 120.22
+    },
+    {
+      "edge_id": 200,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 206.2,
+      "min_elev_m": 120.1,
+      "h_crit_gauge_m": 120.32
+    },
+    {
+      "edge_id": 201,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 95.6,
+      "min_elev_m": 119.8,
+      "h_crit_gauge_m": 119.98
+    },
+    {
+      "edge_id": 202,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 26.4,
+      "min_elev_m": 119.8,
+      "h_crit_gauge_m": 120.01
+    },
+    {
+      "edge_id": 203,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 125.3,
+      "min_elev_m": 117.2,
+      "h_crit_gauge_m": 117.42
+    },
+    {
+      "edge_id": 204,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 144.1,
+      "min_elev_m": 117.2,
+      "h_crit_gauge_m": 117.42
+    },
+    {
+      "edge_id": 205,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 12.2,
+      "min_elev_m": 119.7,
+      "h_crit_gauge_m": 119.9
+    },
+    {
+      "edge_id": 206,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 195.1,
+      "min_elev_m": 120.6,
+      "h_crit_gauge_m": 120.81
+    },
+    {
+      "edge_id": 207,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 154.9,
+      "min_elev_m": 119.4,
+      "h_crit_gauge_m": 119.66
+    },
+    {
+      "edge_id": 208,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 107.2,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.96
+    },
+    {
+      "edge_id": 209,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 185.8,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.54
+    },
+    {
+      "edge_id": 210,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 289.5,
+      "min_elev_m": 120.1,
+      "h_crit_gauge_m": 120.43
+    },
+    {
+      "edge_id": 211,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 50.6,
+      "min_elev_m": 114.5,
+      "h_crit_gauge_m": 114.96
+    },
+    {
+      "edge_id": 212,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 278.8,
+      "min_elev_m": 112.4,
+      "h_crit_gauge_m": 112.79
+    },
+    {
+      "edge_id": 213,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 420.2,
+      "min_elev_m": 104.3,
+      "h_crit_gauge_m": 104.78
+    },
+    {
+      "edge_id": 214,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 143.0,
+      "min_elev_m": 116.5,
+      "h_crit_gauge_m": 116.87
+    },
+    {
+      "edge_id": 215,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 182.0,
+      "min_elev_m": 114.7,
+      "h_crit_gauge_m": 115.09
+    },
+    {
+      "edge_id": 216,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 207.3,
+      "min_elev_m": 114.7,
+      "h_crit_gauge_m": 115.09
+    },
+    {
+      "edge_id": 217,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 105.3,
+      "min_elev_m": 115.3,
+      "h_crit_gauge_m": 115.74
+    },
+    {
+      "edge_id": 218,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 70.0,
+      "min_elev_m": 116.5,
+      "h_crit_gauge_m": 116.87
+    },
+    {
+      "edge_id": 219,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 283.8,
+      "min_elev_m": 118.7,
+      "h_crit_gauge_m": 118.98
+    },
+    {
+      "edge_id": 220,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 168.3,
+      "min_elev_m": 119.1,
+      "h_crit_gauge_m": 119.46
+    },
+    {
+      "edge_id": 221,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 140.4,
+      "min_elev_m": 119.1,
+      "h_crit_gauge_m": 119.46
+    },
+    {
+      "edge_id": 222,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 122.3,
+      "min_elev_m": 121.9,
+      "h_crit_gauge_m": 122.24
+    },
+    {
+      "edge_id": 223,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 7.3,
+      "min_elev_m": 123.2,
+      "h_crit_gauge_m": 123.47
+    },
+    {
+      "edge_id": 224,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 96.4,
+      "min_elev_m": 123.2,
+      "h_crit_gauge_m": 123.47
+    },
+    {
+      "edge_id": 225,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 164.3,
+      "min_elev_m": 123.2,
+      "h_crit_gauge_m": 123.47
+    },
+    {
+      "edge_id": 226,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 82.2,
+      "min_elev_m": 123.3,
+      "h_crit_gauge_m": 123.62
+    },
+    {
+      "edge_id": 227,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 151.0,
+      "min_elev_m": 118.2,
+      "h_crit_gauge_m": 118.39
+    },
+    {
+      "edge_id": 228,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 76.9,
+      "min_elev_m": 120.4,
+      "h_crit_gauge_m": 120.66
+    },
+    {
+      "edge_id": 229,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 35.6,
+      "min_elev_m": 120.8,
+      "h_crit_gauge_m": 121.06
+    },
+    {
+      "edge_id": 230,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 62.9,
+      "min_elev_m": 120.8,
+      "h_crit_gauge_m": 121.06
+    },
+    {
+      "edge_id": 231,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 188.0,
+      "min_elev_m": 121.3,
+      "h_crit_gauge_m": 121.39
+    },
+    {
+      "edge_id": 232,
+      "name": "Unnamed tertiary",
+      "highway": "tertiary",
+      "length_m": 48.3,
+      "min_elev_m": 122.4,
+      "h_crit_gauge_m": 122.56
+    },
+    {
+      "edge_id": 233,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 175.5,
+      "min_elev_m": 119.4,
+      "h_crit_gauge_m": 119.62
+    },
+    {
+      "edge_id": 234,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 159.5,
+      "min_elev_m": 122.1,
+      "h_crit_gauge_m": 122.29
+    },
+    {
+      "edge_id": 235,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 176.5,
+      "min_elev_m": 126.2,
+      "h_crit_gauge_m": 126.38
+    },
+    {
+      "edge_id": 236,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 96.9,
+      "min_elev_m": 124.6,
+      "h_crit_gauge_m": 124.71
+    },
+    {
+      "edge_id": 237,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 350.4,
+      "min_elev_m": 117.0,
+      "h_crit_gauge_m": 117.28
+    },
+    {
+      "edge_id": 238,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 331.5,
+      "min_elev_m": 119.3,
+      "h_crit_gauge_m": 119.55
+    },
+    {
+      "edge_id": 239,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 784.2,
+      "min_elev_m": 94.0,
+      "h_crit_gauge_m": 94.32
+    },
+    {
+      "edge_id": 240,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 787.8,
+      "min_elev_m": 94.0,
+      "h_crit_gauge_m": 94.31
+    },
+    {
+      "edge_id": 241,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 78.4,
+      "min_elev_m": 121.4,
+      "h_crit_gauge_m": 121.79
+    },
+    {
+      "edge_id": 242,
+      "name": "Unnamed residential",
+      "highway": "residential",
+      "length_m": 128.2,
+      "min_elev_m": 127.5,
+      "h_crit_gauge_m": 127.85
+    },
+    {
+      "edge_id": 243,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 225.1,
+      "min_elev_m": 121.1,
+      "h_crit_gauge_m": 121.36
+    },
+    {
+      "edge_id": 244,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 9.4,
+      "min_elev_m": 124.2,
+      "h_crit_gauge_m": 124.52
+    },
+    {
+      "edge_id": 245,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 122.1,
+      "min_elev_m": 120.9,
+      "h_crit_gauge_m": 121.13
+    },
+    {
+      "edge_id": 246,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 95.5,
+      "min_elev_m": 119.4,
+      "h_crit_gauge_m": 119.62
+    },
+    {
+      "edge_id": 247,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 32.8,
+      "min_elev_m": 119.4,
+      "h_crit_gauge_m": 119.62
+    },
+    {
+      "edge_id": 248,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 406.4,
+      "min_elev_m": 109.7,
+      "h_crit_gauge_m": 110.06
+    },
+    {
+      "edge_id": 249,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 431.6,
+      "min_elev_m": 102.5,
+      "h_crit_gauge_m": 102.89
+    },
+    {
+      "edge_id": 250,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 1584.4,
+      "min_elev_m": 112.2,
+      "h_crit_gauge_m": 112.8
+    },
+    {
+      "edge_id": 253,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 404.0,
+      "min_elev_m": 120.5,
+      "h_crit_gauge_m": 121.34
+    },
+    {
+      "edge_id": 254,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 1001.7,
+      "min_elev_m": 130.6,
+      "h_crit_gauge_m": 132.27
+    },
+    {
+      "edge_id": 256,
+      "name": "Unnamed unclassified",
+      "highway": "unclassified",
+      "length_m": 623.8,
+      "min_elev_m": 130.6,
+      "h_crit_gauge_m": 132.08
+    },
+    {
+      "edge_id": 257,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 3523.0,
+      "min_elev_m": 113.8,
+      "h_crit_gauge_m": 114.5
+    },
+    {
+      "edge_id": 258,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 653.9,
+      "min_elev_m": 115.1,
+      "h_crit_gauge_m": 115.89
+    },
+    {
+      "edge_id": 259,
+      "name": "NH27",
+      "highway": "trunk",
+      "length_m": 1293.4,
+      "min_elev_m": 119.9,
+      "h_crit_gauge_m": 120.89
+    }
+  ],
+  "evacuation_simulation": [
+    {
+      "gauge_stage_m": 95.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 95.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 96.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 96.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 97.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 97.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 98.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 98.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 99.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 99.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 100.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 100.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 101.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 101.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 102.0,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 102.5,
+      "passable_edges": 252,
+      "failed_edges": 2,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 103.0,
+      "passable_edges": 251,
+      "failed_edges": 3,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 103.5,
+      "passable_edges": 250,
+      "failed_edges": 4,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 104.0,
+      "passable_edges": 248,
+      "failed_edges": 6,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 104.5,
+      "passable_edges": 246,
+      "failed_edges": 8,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 105.0,
+      "passable_edges": 244,
+      "failed_edges": 10,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 105.5,
+      "passable_edges": 244,
+      "failed_edges": 10,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 106.0,
+      "passable_edges": 243,
+      "failed_edges": 11,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 106.5,
+      "passable_edges": 243,
+      "failed_edges": 11,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 107.0,
+      "passable_edges": 243,
+      "failed_edges": 11,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 107.5,
+      "passable_edges": 243,
+      "failed_edges": 11,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 108.0,
+      "passable_edges": 243,
+      "failed_edges": 11,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 108.5,
+      "passable_edges": 240,
+      "failed_edges": 14,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 109.0,
+      "passable_edges": 240,
+      "failed_edges": 14,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 109.5,
+      "passable_edges": 240,
+      "failed_edges": 14,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 110.0,
+      "passable_edges": 239,
+      "failed_edges": 15,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 110.5,
+      "passable_edges": 237,
+      "failed_edges": 17,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    },
+    {
+      "gauge_stage_m": 111.0,
+      "passable_edges": 237,
+      "failed_edges": 17,
+      "is_reachable": false,
+      "evacuation_distance_m": null,
+      "detour_penalty_pct": null
+    }
+  ]
+}

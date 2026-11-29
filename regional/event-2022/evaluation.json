@@ -1,0 +1,20 @@
+{
+  "dates": [
+    "20220809",
+    "20220821"
+  ],
+  "score_array_sha256": "65be2633840614ac85efb8a06fd58e8afc9812939047759b9e4d34ac282db734",
+  "threshold": 0.8235903978347778,
+  "cells": 73621,
+  "tp": 339,
+  "fp": 4156,
+  "tn": 68584,
+  "fn": 542,
+  "precision": 0.07541713014460512,
+  "recall": 0.3847900113507378,
+  "auc": 0.9282997502962519,
+  "average_precision": 0.08220561056345907,
+  "distance_auc": 0.9092850096295578,
+  "distance_average_precision": 0.0564584173770831,
+  "candidate_hectares": 79.29
+}

@@ -1,0 +1,133 @@
+{
+  "reach": "bateshwar",
+  "event": "August 2022",
+  "cell_area_km2": 0.0009,
+  "valid_cells": 198428,
+  "radar_positive_cells": 19,
+  "radar_negative_cells": 198409,
+  "prevalence_pct": 0.0096,
+  "roc_auc": {
+    "terrain_forest": 0.8838199986153005,
+    "nearest_river": 0.9779034323305049
+  },
+  "average_precision": {
+    "terrain_forest": 0.0007266589050124432,
+    "nearest_river": 0.0028517102272576315
+  },
+  "area_budgets": {
+    "terrain_forest": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 0.9879938364028931,
+        "hits": 0,
+        "flagged_cells": 1106,
+        "flagged_km2": 0.9954,
+        "recall": 0.0,
+        "missed": 19,
+        "precision": 0.0
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 0.9868354797363281,
+        "hits": 0,
+        "flagged_cells": 2222,
+        "flagged_km2": 1.9998,
+        "recall": 0.0,
+        "missed": 19,
+        "precision": 0.0
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 0.9585629105567932,
+        "hits": 4,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.2105,
+        "missed": 15,
+        "precision": 0.0007
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 0.7979007959365845,
+        "hits": 10,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.5263,
+        "missed": 9,
+        "precision": 0.0009
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 0.04118190333247185,
+        "hits": 16,
+        "flagged_cells": 22220,
+        "flagged_km2": 19.998,
+        "recall": 0.8421,
+        "missed": 3,
+        "precision": 0.0007
+      }
+    ],
+    "nearest_river": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 197318.0,
+        "hits": 1,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0526,
+        "missed": 18,
+        "precision": 0.0009
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 196207.0,
+        "hits": 7,
+        "flagged_cells": 2222,
+        "flagged_km2": 1.9998,
+        "recall": 0.3684,
+        "missed": 12,
+        "precision": 0.0032
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 192874.0,
+        "hits": 15,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.7895,
+        "missed": 4,
+        "precision": 0.0027
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 187318.0,
+        "hits": 18,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.9474,
+        "missed": 1,
+        "precision": 0.0016
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 176207.0,
+        "hits": 19,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 1.0,
+        "missed": 0,
+        "precision": 0.0009
+      }
+    ]
+  },
+  "five_km2_disagreement_breakdown": {
+    "budget_limit_km2": 5,
+    "terrain_forest_hits": 4,
+    "nearest_river_hits": 15,
+    "both_found": 2,
+    "only_terrain_found": 2,
+    "only_river_distance_found": 13,
+    "both_missed": 2,
+    "sum_check": 19
+  }
+}

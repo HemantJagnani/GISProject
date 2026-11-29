@@ -1,0 +1,21 @@
+{
+  "source": "https://ffs.india-water.gov.in/iam/api/new-entry-data/specification/",
+  "station": "016-LYDAGRA",
+  "station_name": "Hamirpur",
+  "matches": [
+    {
+      "pass_ist": "2022-08-09T18:16:42+05:30",
+      "observed_ist": "2022-08-09T18:00:00+05:30",
+      "level_m": 92.72,
+      "time_lag_minutes": 16.7
+    },
+    {
+      "pass_ist": "2022-08-21T18:16:43+05:30",
+      "observed_ist": "2022-08-21T18:00:00+05:30",
+      "level_m": 99.35,
+      "time_lag_minutes": 16.7
+    }
+  ],
+  "stage_change_m": 6.63,
+  "river_trend": "rising"
+}

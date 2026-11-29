@@ -1,0 +1,11 @@
+{
+  "factors": [
+    ["river_distance", "etawah-river-distance-metres.tif", "low"],
+    ["elevation", "etawah-elevation.tif", "low"],
+    ["slope", "etawah-slope-degrees.tif", "low"],
+    ["wetness", "etawah-wetness.tif", "high"],
+    ["flow_magnitude", "etawah-flow.tif", "absolute_high"]
+  ],
+  "upper_triangle": [[2,3,3,5],[2,2,4],[1,2],[2]],
+  "labels": "etawah-possible-new-water.tif"
+}

@@ -1,0 +1,8 @@
+{
+  "seed": 42,
+  "background_to_positive_ratio": 8,
+  "spatial_folds": 4,
+  "buffer_columns": 17,
+  "random_forest": {"n_estimators": 50, "max_depth": 10},
+  "gradient_boosting": {"max_iter": 80, "learning_rate": 0.08, "max_depth": 5}
+}

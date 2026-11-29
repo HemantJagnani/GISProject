@@ -1,0 +1,136 @@
+{
+  "reach": "hamirpur",
+  "cell_area_km2": 0.0009,
+  "valid_cells": 194497,
+  "radar_positive_cells": 3269,
+  "radar_negative_cells": 191228,
+  "prevalence_pct": 1.6807,
+  "roc_auc": {
+    "terrain_forest": 0.6857466036052491,
+    "nearest_river": 0.5580357588768438
+  },
+  "average_precision": {
+    "terrain_forest": 0.0336818330327947,
+    "nearest_river": 0.019892653216481936
+  },
+  "area_budgets": {
+    "terrain_forest": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 0.9884752035140991,
+        "hits": 4,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0012,
+        "missed": 3265,
+        "precision": 0.0036
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 0.9879359602928162,
+        "hits": 14,
+        "flagged_cells": 2211,
+        "flagged_km2": 1.9899,
+        "recall": 0.0043,
+        "missed": 3255,
+        "precision": 0.0063
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 0.9566998481750488,
+        "hits": 46,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.0141,
+        "missed": 3223,
+        "precision": 0.0083
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 0.2556196451187134,
+        "hits": 386,
+        "flagged_cells": 10709,
+        "flagged_km2": 9.6381,
+        "recall": 0.1181,
+        "missed": 2883,
+        "precision": 0.036
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 0.019460083916783333,
+        "hits": 1320,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 0.4038,
+        "missed": 1949,
+        "precision": 0.0594
+      }
+    ],
+    "nearest_river": [
+      {
+        "area_limit_km2": 1,
+        "threshold": 193792.0,
+        "hits": 7,
+        "flagged_cells": 1111,
+        "flagged_km2": 0.9999,
+        "recall": 0.0021,
+        "missed": 3262,
+        "precision": 0.0063
+      },
+      {
+        "area_limit_km2": 2,
+        "threshold": 192681.0,
+        "hits": 10,
+        "flagged_cells": 2222,
+        "flagged_km2": 1.9998,
+        "recall": 0.0031,
+        "missed": 3259,
+        "precision": 0.0045
+      },
+      {
+        "area_limit_km2": 5,
+        "threshold": 189348.0,
+        "hits": 18,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "recall": 0.0055,
+        "missed": 3251,
+        "precision": 0.0032
+      },
+      {
+        "area_limit_km2": 10,
+        "threshold": 183792.0,
+        "hits": 225,
+        "flagged_cells": 11111,
+        "flagged_km2": 9.9999,
+        "recall": 0.0688,
+        "missed": 3044,
+        "precision": 0.0203
+      },
+      {
+        "area_limit_km2": 20,
+        "threshold": 172681.0,
+        "hits": 704,
+        "flagged_cells": 22222,
+        "flagged_km2": 19.9998,
+        "recall": 0.2154,
+        "missed": 2565,
+        "precision": 0.0317
+      }
+    ]
+  },
+  "five_km2_disagreement_breakdown": {
+    "budget_limit_km2": 5,
+    "terrain_forest_hits": 46,
+    "nearest_river_hits": 18,
+    "both_found": 7,
+    "only_terrain_found": 39,
+    "only_river_distance_found": 11,
+    "both_missed": 3212,
+    "sum_check": 3269
+  },
+  "episode": "August 2022",
+  "orbit": 129,
+  "pass_direction": "ascending",
+  "station": "016-LYDAGRA"
+}

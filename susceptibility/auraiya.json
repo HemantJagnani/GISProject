@@ -1,0 +1,11 @@
+{
+  "factors": [
+    ["river_distance", "auraiya-river-distance-metres.tif", "low"],
+    ["elevation", "auraiya-elevation.tif", "low"],
+    ["slope", "auraiya-slope-degrees.tif", "low"],
+    ["wetness", "auraiya-wetness.tif", "high"],
+    ["flow_magnitude", "auraiya-flow.tif", "absolute_high"]
+  ],
+  "upper_triangle": [[2,3,3,5],[2,2,4],[1,2],[2]],
+  "labels": "auraiya-possible-new-water.tif"
+}

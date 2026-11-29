@@ -1,0 +1,100 @@
+% ==============================================================================
+% GIS COURSE PROJECT PROPOSAL (SIMPLE, CLEAN, STRUCTURED, MONOCHROME)
+% Course: Geographic Information System (GIS)
+% Structure: 10-Point Proposal (Strictly 1 Page, No Footer)
+% ==============================================================================
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[top=0.38in,bottom=0.38in,left=0.48in,right=0.48in]{geometry}
+\usepackage{enumitem}
+\usepackage{mathptmx} % Classic Times New Roman
+\usepackage{tabularx}
+\usepackage[none]{hyphenat}
+
+% Remove all page numbers and footers
+\pagestyle{empty}
+
+% Pure black and white without link boxes
+\usepackage{hyperref}
+\hypersetup{
+    colorlinks=false,
+    pdfborder={0 0 0}
+}
+
+% Clean vertical rhythm
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{1.8pt}
+\setlist{nosep,leftmargin=1.3em,labelsep=0.3em}
+
+\begin{document}
+
+\begin{center}
+    {\large \textbf{PROJECT PROPOSAL: GEOGRAPHIC INFORMATION SYSTEM}}\\[2pt]
+\end{center}
+\vspace{-6pt}
+\hrule height 0.8pt
+\vspace{4pt}
+
+\textbf{1.) Title of the Project:}\\
+Multi-Criteria Flood Susceptibility Zonation and Inundation Extent Mapping Using AHP, Sentinel-1 SAR, and QGIS: A Case Study of Lower Yamuna River Basin
+
+\textbf{2.) Group Members with Roll Numbers:}\\
+\begin{tabularx}{\textwidth}{@{}X X@{}}
+$\bullet$ \textbf{Hemant Jagnani} (Roll No: BT2024226) & $\bullet$ \textbf{Ayush Patel} (Roll No: BT2024171) \\
+$\bullet$ \textbf{Vraj Vashi} (Roll No: BT2024062) & $\bullet$ \textbf{Aangir Doshi} (Roll No: BT2024078) \\
+\end{tabularx}
+
+\textbf{3.) Background of the Problem:}\\
+Recurrent fluvial flooding along the Yamuna River corridor, intensified by extreme precipitation anomalies and transboundary catchment releases, poses severe hazards to vulnerable habitations, agricultural tracts, and urban infrastructure. In July 2023, the Yamuna breached historic 45-year flood marks (reaching 208.66 m at Delhi), submerging critical arterial roads and residential clusters. Data-driven flood management requires high-resolution spatial vulnerability mapping to optimize disaster preparedness, structural defenses, and municipal zoning.
+
+\textbf{4.) Problem Statement:}\\
+Conventional 1D/2D hydraulic numerical simulations (e.g., HEC-RAS) require high-density river bathymetry, streamflow gauging cross-sections, and commercial software licenses, making rapid regional assessments challenging. A transparent, reproducible multi-criteria spatial decision framework in open-source GIS is required to model catchment flood susceptibility, coupled with all-weather satellite Synthetic Aperture Radar (SAR) validation to empirically verify inundated floodplains.
+
+\textbf{5.) Objective(s):}
+\begin{enumerate}
+    \item Extract morphometric and hydrological terrain parameters (slope, elevation, TWI, flow accumulation, drainage density) from 12.5m satellite DEM using QGIS and GRASS GIS.
+    \item Construct an Analytic Hierarchy Process (AHP) weighted overlay model to classify the Lower Yamuna Basin into 5 flood susceptibility tiers (Very Low to Very High).
+    \item Delineate actual flood inundation extent from Sentinel-1 SAR imagery during the July 2023 flood event and statistically validate model predictive accuracy using ROC-AUC metrics.
+\end{enumerate}
+
+\textbf{6.) Research Questions:}
+\begin{enumerate}
+    \item Which geo-environmental factors (elevation, slope, TWI, distance to river, LULC) dominate flood vulnerability in the Lower Yamuna Basin?
+    \item To what degree of spatial accuracy do the AHP-derived susceptibility zones align with the July 2023 Sentinel-1 radar-observed flood extent?
+    \item What proportion of settlements, road corridors, and farmland falls within high-risk flood zones?
+\end{enumerate}
+
+\textbf{7.) Possible Datasets to be Used:}
+\begin{itemize}
+    \item \textbf{Digital Elevation Model:} ALOS PALSAR 12.5m radiometrically terrain-corrected DEM (OpenTopography / ASF DAAC).
+    \item \textbf{Satellite Radar Imagery:} Dual-polarization (VV/VH) Sentinel-1 C-band SAR GRD scenes (Copernicus Browser) for pre-flood (June 2023) and peak-flood (July 2023) stages.
+    \item \textbf{Ancillary Spatial Data:} CHIRPS daily precipitation grids; Sentinel-2 10m LULC; OpenStreetMap transport vectors (via QuickOSM).
+\end{itemize}
+
+\textbf{8.) Possible Methods to be Adopted:}
+\begin{itemize}
+    \item \textbf{Hydrological \& Terrain Modeling:} GRASS GIS (\texttt{r.watershed}, \texttt{r.terraflow}) and SAGA GIS in QGIS to compute Topographic Wetness Index (TWI) and Stream Power Index (SPI).
+    \item \textbf{Multi-Criteria Decision Analysis (AHP):} Pairwise comparison matrix formulation, consistency ratio verification ($CR < 0.10$), and map algebra weighted overlay.
+    \item \textbf{SAR Inundation Extraction:} Radiometric calibration and backscatter coefficient ($\sigma^0$) thresholding on multi-temporal Sentinel-1 scenes.
+    \item \textbf{Statistical Validation:} Receiver Operating Characteristic (ROC) curve and Area Under the Curve (AUC) evaluation.
+\end{itemize}
+
+\textbf{9.) Expected Results:}\\
+A validated high-resolution Flood Susceptibility Map categorized from Very Low to Very High hazard tiers, an extracted July 2023 flood extent footprint establishing model validity ($AUC > 0.80$), and vulnerability exposure statistics detailing flood-impacted road networks, built-up clusters, and agricultural parcels.
+
+\textbf{10.) Keywords:}\\
+Flood Susceptibility Mapping; Analytic Hierarchy Process (AHP); Sentinel-1 SAR; QGIS; GRASS GIS; Topographic Wetness Index (TWI); Lower Yamuna Basin.
+
+\vspace{1.5pt}
+\hrule height 0.5pt
+\vspace{2.5pt}
+\textbf{\small Referred Research Papers (from Listed Journals / Conferences):}
+\begin{enumerate}[label={[\arabic*]},leftmargin=1.5em]
+    \small
+    \item Cabrera, J. S., \& Lee, H. S. (2020). ``Flood susceptibility mapping in GIS using Analytic Hierarchy Process (AHP) and multi-parametric conditioning factors.'' \textit{Remote Sensing (MDPI)}, 12(4), 589.
+    \item Cian, F., Marconcini, M., \& Ceccato, P. (2018). ``Normalized Difference Flood Index for rapid flood mapping using Sentinel-1 SAR imagery.'' \textit{Remote Sensing of Environment}, 209, 214--229.
+    \item Wang, Y., \& Li, Z. (2023). ``Impact of Land Use/Land Cover Changes on Urban Flooding Using AHP and Radar Remote Sensing.'' \textit{IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing (IEEE JSTARS)}, 16, 4210--4222.
+    \item \textit{IEEE IGARSS Proceedings} (2022). ``Synergistic use of Sentinel-1 SAR and Sentinel-2 MSI for near-real-time flood mapping.''
+\end{enumerate}
+
+\end{document}

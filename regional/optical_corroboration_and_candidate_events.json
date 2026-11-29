@@ -1,0 +1,62 @@
+{
+  "sentinel2_optical_scenes_agra_july2024": [
+    {
+      "id": "S2A_44RKR_20240629_0_L2A",
+      "radar_date": "2024-07-01",
+      "tile_cloud_percent": 99.997288,
+      "scl_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/R/KR/2024/6/S2A_44RKR_20240629_0_L2A/SCL.tif"
+    },
+    {
+      "id": "S2B_44RKR_20240714_0_L2A",
+      "radar_date": "2024-07-13",
+      "tile_cloud_percent": 21.784878,
+      "scl_url": "https://sentinel-cogs.s3.us-west-2.amazonaws.com/sentinel-s2-l2a-cogs/44/R/KR/2024/7/S2B_44RKR_20240714_0_L2A/SCL.tif"
+    }
+  ],
+  "optical_comparison": {
+    "radar_positive": 96,
+    "clear_both": 0,
+    "optical_new_water": 0,
+    "water_on_later_image": 6
+  },
+  "sentinel1_candidates": {
+    "relative_orbit": 63,
+    "catalog_matches": [
+      {
+        "scene": "S1A_IW_GRDH_1SDV_20240911T004451_20240911T004516_055610_06C9E2_F460.zip",
+        "url": "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20240911T004451_20240911T004516_055610_06C9E2_F460.zip",
+        "relative_orbit": 63,
+        "start": "2024-09-11T00:44:51Z",
+        "gauge_status": "pending"
+      },
+      {
+        "scene": "S1A_IW_GRDH_1SDV_20240830T004450_20240830T004515_055435_06C30B_520D.zip",
+        "url": "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20240830T004450_20240830T004515_055435_06C30B_520D.zip",
+        "relative_orbit": 63,
+        "start": "2024-08-30T00:44:50Z",
+        "gauge_status": "pending"
+      },
+      {
+        "scene": "S1A_IW_GRDH_1SDV_20240818T004450_20240818T004515_055260_06BC92_FDC4.zip",
+        "url": "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20240818T004450_20240818T004515_055260_06BC92_FDC4.zip",
+        "relative_orbit": 63,
+        "start": "2024-08-18T00:44:50Z",
+        "gauge_status": "pending"
+      },
+      {
+        "scene": "S1A_IW_GRDH_1SDV_20240806T004450_20240806T004515_055085_06B632_FD9A.zip",
+        "url": "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20240806T004450_20240806T004515_055085_06B632_FD9A.zip",
+        "relative_orbit": 63,
+        "start": "2024-08-06T00:44:50Z",
+        "gauge_status": "pending"
+      },
+      {
+        "scene": "S1A_IW_GRDH_1SDV_20240725T004450_20240725T004515_054910_06B02C_63F4.zip",
+        "url": "https://datapool.asf.alaska.edu/GRD_HD/SA/S1A_IW_GRDH_1SDV_20240725T004450_20240725T004515_054910_06B02C_63F4.zip",
+        "relative_orbit": 63,
+        "start": "2024-07-25T00:44:50Z",
+        "gauge_status": "pending"
+      }
+    ]
+  }
+}

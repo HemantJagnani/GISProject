@@ -1,0 +1,75 @@
+{
+  "episode": "July 2023",
+  "reaches": [
+    {
+      "reach": "agra",
+      "dates": [
+        "20230625",
+        "20230719"
+      ],
+      "map_path": "pilot-data/agra-possible-new-water.tif",
+      "valid_cells": 317552,
+      "missing_cells": 0,
+      "possible_new_water_cells": 6067,
+      "observed_km2": 285.7968,
+      "possible_new_water_km2": 5.4603,
+      "gauge_rise_m": 5.48
+    },
+    {
+      "reach": "bateshwar",
+      "dates": [
+        "20230625",
+        "20230719"
+      ],
+      "map_path": "reaches/bateshwar/bateshwar-possible-new-water.tif",
+      "valid_cells": 198428,
+      "missing_cells": 0,
+      "possible_new_water_cells": 5669,
+      "observed_km2": 178.5852,
+      "possible_new_water_km2": 5.1021,
+      "gauge_rise_m": 6.0
+    },
+    {
+      "reach": "etawah",
+      "dates": [
+        "20230625",
+        "20230719"
+      ],
+      "map_path": "reaches/etawah/etawah-possible-new-water.tif",
+      "valid_cells": 197100,
+      "missing_cells": 0,
+      "possible_new_water_cells": 5312,
+      "observed_km2": 177.39,
+      "possible_new_water_km2": 4.7808,
+      "gauge_rise_m": 5.49
+    },
+    {
+      "reach": "auraiya",
+      "dates": [
+        "20230617",
+        "20230711"
+      ],
+      "map_path": "reaches/auraiya/auraiya-possible-new-water.tif",
+      "valid_cells": 195776,
+      "missing_cells": 0,
+      "possible_new_water_cells": 1379,
+      "observed_km2": 176.1984,
+      "possible_new_water_km2": 1.2411,
+      "gauge_rise_m": 1.55
+    },
+    {
+      "reach": "kalpi",
+      "dates": [
+        "20230617",
+        "20230711"
+      ],
+      "map_path": "regional/kalpi-possible-new-water.tif",
+      "valid_cells": 73845,
+      "missing_cells": 1530,
+      "possible_new_water_cells": 773,
+      "observed_km2": 66.4605,
+      "possible_new_water_km2": 0.6957,
+      "gauge_rise_m": 1.62
+    }
+  ]
+}

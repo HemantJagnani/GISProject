@@ -1,0 +1,58 @@
+{
+  "rf_feature_importance": {
+    "Height relative to reach river median (m)": 0.486110910024936,
+    "Log(Distance)": 0.29038036095579695,
+    "Log(Slope)": 0.00781844593136108,
+    "Topographic Wetness (TWI)": 0.009844570678900509,
+    "Log(|Flow|)": 0.011088970164465925,
+    "Log(Upstream Drainage ha)": 0.014462482646423505,
+    "Drainage Density": 0.1802942595981161
+  },
+  "agra_in_sample_auc": {
+    "Random Forest": 0.9976,
+    "Logistic Regression": 0.9892,
+    "HistGradientBoosting (GBDT)": 0.9974,
+    "River Distance Alone": 0.9704
+  },
+  "kalpi_holdout_auc": {
+    "Random Forest": 0.9687,
+    "HistGradientBoosting (GBDT)": 0.9723,
+    "Logistic Regression": 0.9569,
+    "River Distance Alone": 0.9414,
+    "Fixed 5-Factor AHP": 0.9044
+  },
+  "settings": {
+    "seed": 42,
+    "background_to_positive_ratio": 8,
+    "spatial_folds": 4,
+    "buffer_columns": 17,
+    "random_forest": {
+      "n_estimators": 50,
+      "max_depth": 10
+    },
+    "gradient_boosting": {
+      "max_iter": 80,
+      "learning_rate": 0.08,
+      "max_depth": 5
+    }
+  },
+  "threshold_source": "maximum F1 on Agra buffered spatial out-of-fold predictions",
+  "positive_prevalence": 0.010499721546841255,
+  "average_precision": {
+    "Random Forest": 0.17657478261840698,
+    "HistGradientBoosting (GBDT)": 0.1944064075582929,
+    "Logistic Regression": 0.09937507501367861,
+    "River Distance Alone": 0.08183876067639571
+  },
+  "optimal_decision_threshold": 0.8235903978347778,
+  "confusion_matrix": {
+    "true_positives": 582,
+    "true_negatives": 68935,
+    "false_positives": 3913,
+    "false_negatives": 191,
+    "sensitivity": 0.7529,
+    "specificity": 0.9463
+  },
+  "training_samples": 54225,
+  "testing_samples": 73621
+}

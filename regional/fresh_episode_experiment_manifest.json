@@ -1,0 +1,209 @@
+{
+  "manifest_version": "1.0",
+  "created_at_ist": "2026-11-29T00:25:00+05:30",
+  "objective": "Evaluation of Agra-trained 3-input terrain Random Forest and Nearest-River baseline on fresh Sentinel-1 flood episodes outside July 2023 across Lower Yamuna reaches",
+  "training_event": {
+    "reach": "agra",
+    "episode": "July 2023",
+    "orbit": 63,
+    "pass_direction": "descending",
+    "scenes": [
+      "S1A_IW_GRDH_1SDV_20230625T004451_20230625T004516_049135_05E88F_CB00.zip",
+      "S1A_IW_GRDH_1SDV_20230719T004452_20230719T004517_049485_05F352_4F3D.zip"
+    ],
+    "features": [
+      "river_relative_height (elevation minus median elevation within 100 m of river)",
+      "log1p(distance to mapped Yamuna centreline in metres)",
+      "log1p(slope in degrees)"
+    ],
+    "model_settings": {
+      "seed": 42,
+      "background_to_positive_ratio": 8,
+      "spatial_folds": 4,
+      "buffer_columns": 17,
+      "random_forest": {
+        "n_estimators": 50,
+        "max_depth": 10
+      },
+      "gradient_boosting": {
+        "max_iter": 80,
+        "learning_rate": 0.08,
+        "max_depth": 5
+      }
+    },
+    "training_samples": 315240,
+    "training_positives": 6025
+  },
+  "radar_change_screening_rule": {
+    "description": "July signal < -17 dB, June signal >= -17 dB, and drop exceeding 3 dB",
+    "formula": "(before >= -17.0) & (after < -17.0) & (after < before - 3.0)",
+    "missing_value": 255
+  },
+  "evaluation_budgets_km2": [
+    1,
+    2,
+    5,
+    10,
+    20
+  ],
+  "primary_comparison_budget_km2": 5,
+  "reproduced_july_2023_baseline": {
+    "etawah": {
+      "5km2_budget_terrain_rf_hits": 3256,
+      "5km2_budget_nearest_river_hits": 1416,
+      "reproduced": true
+    },
+    "bateshwar": {
+      "5km2_budget_terrain_rf_hits": 3767,
+      "5km2_budget_nearest_river_hits": 802,
+      "reproduced": true
+    },
+    "auraiya": {
+      "5km2_budget_terrain_rf_hits": 815,
+      "5km2_budget_nearest_river_hits": 346,
+      "reproduced": true
+    }
+  },
+  "frozen_predictions": {
+    "bateshwar": {
+      "rf_probability_raster": "reaches/bateshwar/bateshwar-terrain-rf-prob.tif",
+      "rf_probability_sha256": "9cf7d17e38ca198b676f9973adf6842543380e7757c5799d7bb19b4bc05643e5",
+      "river_distance_rank_raster": "reaches/bateshwar/bateshwar-river-distance-rank.tif",
+      "river_distance_rank_sha256": "5c4bc0b2343ecefcd73df4ca778e56342cc14de55a72cb9609d30d7441065aaf"
+    },
+    "auraiya": {
+      "rf_probability_raster": "reaches/auraiya/auraiya-terrain-rf-prob.tif",
+      "rf_probability_sha256": "adee3c12c02ce3e2afa053e75dc0d71dd806d2b2b81356ea0378d7e79246937a",
+      "river_distance_rank_raster": "reaches/auraiya/auraiya-river-distance-rank.tif",
+      "river_distance_rank_sha256": "24423aabf488d3f6520e4aed53107150368701cfc106bb2ffb1361a45127fa80"
+    }
+  },
+  "candidate_fresh_events": {
+    "candidate_1_auraiya_august_2022": {
+      "reach": "auraiya",
+      "episode": "August 2022",
+      "selection_reason": "Major flood rise (+4.55 m); 100% study footprint coverage in existing local archive; never previously evaluated on Auraiya",
+      "previously_inspected": false,
+      "scene_shared_history": "Same two Sentinel-1 scenes were previously processed for Kalpi in regional/event-2022; never evaluated or processed for Auraiya",
+      "footprint_bounds_epsg_4326": [
+        79.42,
+        26.37,
+        79.55,
+        26.49
+      ],
+      "footprint_coverage": "100.0% covers Auraiya window",
+      "epsg": 32644,
+      "scenes": [
+        "S1A_IW_GRDH_1SDV_20220809T124642_20220809T124711_044476_054EB7_806F.zip",
+        "S1A_IW_GRDH_1SDV_20220821T124643_20220821T124712_044651_05549B_DB70.zip"
+      ],
+      "orbit": 129,
+      "pass_direction": "ascending",
+      "polarization": "VV",
+      "acquisition_gap_days": 12,
+      "station_code": "005-LYDAGRA",
+      "station_name": "Auraiya",
+      "gauge_observations": {
+        "before": {
+          "pass_timestamp_ist": "2022-08-09T18:16:42+05:30",
+          "observed_timestamp_ist": "2022-08-09T18:00:00+05:30",
+          "level_m": 103.67,
+          "time_lag_minutes": 16.7
+        },
+        "during": {
+          "pass_timestamp_ist": "2022-08-21T18:16:43+05:30",
+          "observed_timestamp_ist": "2022-08-21T18:00:00+05:30",
+          "level_m": 108.22,
+          "time_lag_minutes": 16.7
+        },
+        "stage_change_m": 4.55,
+        "river_trend": "rapid major rise"
+      },
+      "destination_directory": "reaches/auraiya/event-2022"
+    },
+    "candidate_2_bateshwar_july_2024": {
+      "reach": "bateshwar",
+      "episode": "July 2024",
+      "selection_reason": "Low-to-moderate rise (+0.55 m); 100% study footprint coverage in existing local archive; never previously evaluated on Bateshwar",
+      "previously_inspected": false,
+      "scene_shared_history": "Same two Sentinel-1 scenes were previously processed for Agra in pilot-data/event-2024; never evaluated or processed for Bateshwar",
+      "footprint_bounds_epsg_4326": [
+        78.51,
+        26.88,
+        78.64,
+        27.0
+      ],
+      "footprint_coverage": "100.0% covers Bateshwar window",
+      "epsg": 32644,
+      "scenes": [
+        "S1A_IW_GRDH_1SDV_20240701T004451_20240701T004516_054560_06A401_16E4.zip",
+        "S1A_IW_GRDH_1SDV_20240713T004451_20240713T004516_054735_06AA12_099D.zip"
+      ],
+      "orbit": 63,
+      "pass_direction": "descending",
+      "polarization": "VV",
+      "acquisition_gap_days": 12,
+      "station_code": "033-LYDAGRA",
+      "station_name": "Bateshwar",
+      "gauge_observations": {
+        "before": {
+          "pass_timestamp_ist": "2024-07-01T06:14:51+05:30",
+          "observed_timestamp_ist": "2024-07-01T06:00:00+05:30",
+          "level_m": 127.25,
+          "time_lag_minutes": 14.85
+        },
+        "during": {
+          "pass_timestamp_ist": "2024-07-13T06:14:51+05:30",
+          "observed_timestamp_ist": "2024-07-13T06:00:00+05:30",
+          "level_m": 127.8,
+          "time_lag_minutes": 14.85
+        },
+        "stage_change_m": 0.55,
+        "river_trend": "small rise"
+      },
+      "destination_directory": "reaches/bateshwar/event-2024"
+    },
+    "candidate_3_common_episode_bateshwar_august_2022": {
+      "reach": "bateshwar",
+      "episode": "August 2022",
+      "selection_reason": "Common episode shared with Auraiya August 2022 (orbit 129 ascending); 100% study footprint coverage in existing local archive",
+      "previously_inspected": false,
+      "scene_shared_history": "Same two Sentinel-1 scenes as Auraiya August 2022 and Kalpi August 2022; never evaluated or processed for Bateshwar",
+      "footprint_bounds_epsg_4326": [
+        78.51,
+        26.88,
+        78.64,
+        27.0
+      ],
+      "footprint_coverage": "100.0% covers Bateshwar window",
+      "epsg": 32644,
+      "scenes": [
+        "S1A_IW_GRDH_1SDV_20220809T124642_20220809T124711_044476_054EB7_806F.zip",
+        "S1A_IW_GRDH_1SDV_20220821T124643_20220821T124712_044651_05549B_DB70.zip"
+      ],
+      "orbit": 129,
+      "pass_direction": "ascending",
+      "polarization": "VV",
+      "acquisition_gap_days": 12,
+      "station_code": "033-LYDAGRA",
+      "station_name": "Bateshwar",
+      "gauge_observations": {
+        "before": {
+          "pass_timestamp_ist": "2022-08-09T18:16:42+05:30",
+          "observed_timestamp_ist": "2022-08-09T18:00:00+05:30",
+          "level_m": 130.68,
+          "time_lag_minutes": 16.7
+        },
+        "during": {
+          "pass_timestamp_ist": "2022-08-21T18:16:43+05:30",
+          "observed_timestamp_ist": "2022-08-21T18:00:00+05:30",
+          "level_m": 130.89,
+          "time_lag_minutes": 16.7
+        },
+        "stage_change_m": 0.21,
+        "river_trend": "steady high monsoon stage"
+      },
+      "destination_directory": "reaches/bateshwar/event-2022"
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "scenes": [
+    "S1A_IW_GRDH_1SDV_20230617T124644_20230617T124713_049026_05E54A_A1BB.zip",
+    "S1A_IW_GRDH_1SDV_20230711T124645_20230711T124714_049376_05F006_75FC.zip"
+  ],
+  "orbit": 129,
+  "analysis_window": [
+    79.42,
+    26.37,
+    79.55,
+    26.49
+  ],
+  "valid_cells": 195776,
+  "missing_cells": 0,
+  "possible_new_water_cells": 1379,
+  "cell_area_m2": 900
+}

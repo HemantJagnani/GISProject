@@ -1,0 +1,193 @@
+{
+  "agra": {
+    "reach": "Agra (Middle Yamuna Development)",
+    "total_valid_cells": 315240,
+    "total_area_ha": 28371.6,
+    "flood_detected_cells": 6025,
+    "flood_detected_ha": 542.25,
+    "landcover_summary": {
+      "Tree Cover": {
+        "code": 10,
+        "cells": 24861,
+        "area_ha": 2237.49,
+        "percentage": 7.886372287780738
+      },
+      "Shrubland": {
+        "code": 20,
+        "cells": 10,
+        "area_ha": 0.8999999999999999,
+        "percentage": 0.00317218627077782
+      },
+      "Grassland": {
+        "code": 30,
+        "cells": 44803,
+        "area_ha": 4032.27,
+        "percentage": 14.212346148965867
+      },
+      "Cropland": {
+        "code": 40,
+        "cells": 179402,
+        "area_ha": 16146.18,
+        "percentage": 56.90965613500825
+      },
+      "Built-up": {
+        "code": 50,
+        "cells": 56874,
+        "area_ha": 5118.66,
+        "percentage": 18.041492196421775
+      },
+      "Bare / Sparse Vegetation": {
+        "code": 60,
+        "cells": 3390,
+        "area_ha": 305.09999999999997,
+        "percentage": 1.075371145793681
+      },
+      "Permanent Water": {
+        "code": 80,
+        "cells": 5865,
+        "area_ha": 527.85,
+        "percentage": 1.8604872478111916
+      },
+      "Herbaceous Wetland": {
+        "code": 90,
+        "cells": 35,
+        "area_ha": 3.15,
+        "percentage": 0.011102651947722371
+      }
+    },
+    "ahp_exposure_ha": {
+      "Very Low": {
+        "total_ha": 772.29,
+        "Cropland": 356.13,
+        "Built-up": 267.84,
+        "Tree Cover": 65.61
+      },
+      "Low": {
+        "total_ha": 8507.07,
+        "Cropland": 5030.46,
+        "Built-up": 1575.72,
+        "Tree Cover": 682.11
+      },
+      "Moderate": {
+        "total_ha": 10631.52,
+        "Cropland": 6118.65,
+        "Built-up": 1801.35,
+        "Tree Cover": 902.61
+      },
+      "High": {
+        "total_ha": 6983.009999999999,
+        "Cropland": 3893.49,
+        "Built-up": 1359.8999999999999,
+        "Tree Cover": 538.74
+      },
+      "Very High": {
+        "total_ha": 1477.71,
+        "Cropland": 747.4499999999999,
+        "Built-up": 113.85,
+        "Tree Cover": 48.42
+      }
+    },
+    "flood_by_landcover_ha": {
+      "Tree Cover": 1.44,
+      "Shrubland": 0.0,
+      "Grassland": 63.9,
+      "Cropland": 251.28,
+      "Built-up": 0.27,
+      "Bare / Sparse Vegetation": 36.269999999999996,
+      "Permanent Water": 187.47,
+      "Herbaceous Wetland": 1.6199999999999999
+    }
+  },
+  "kalpi": {
+    "reach": "Kalpi (Lower Yamuna Holdout)",
+    "total_valid_cells": 73621,
+    "total_area_ha": 6625.889999999999,
+    "flood_detected_cells": 773,
+    "flood_detected_ha": 69.57,
+    "landcover_summary": {
+      "Tree Cover": {
+        "code": 10,
+        "cells": 16684,
+        "area_ha": 1501.56,
+        "percentage": 22.662012197606664
+      },
+      "Shrubland": {
+        "code": 20,
+        "cells": 38,
+        "area_ha": 3.42,
+        "percentage": 0.05161570747476943
+      },
+      "Grassland": {
+        "code": 30,
+        "cells": 13143,
+        "area_ha": 1182.87,
+        "percentage": 17.852243245813014
+      },
+      "Cropland": {
+        "code": 40,
+        "cells": 33718,
+        "area_ha": 3034.62,
+        "percentage": 45.79943222721778
+      },
+      "Built-up": {
+        "code": 50,
+        "cells": 4407,
+        "area_ha": 396.63,
+        "percentage": 5.986063758981812
+      },
+      "Bare / Sparse Vegetation": {
+        "code": 60,
+        "cells": 728,
+        "area_ha": 65.52,
+        "percentage": 0.9888482905692669
+      },
+      "Permanent Water": {
+        "code": 80,
+        "cells": 4903,
+        "area_ha": 441.27,
+        "percentage": 6.659784572336698
+      }
+    },
+    "ahp_exposure_ha": {
+      "Very Low": {
+        "total_ha": 0.0,
+        "Cropland": 0.0,
+        "Built-up": 0.0,
+        "Tree Cover": 0.0
+      },
+      "Low": {
+        "total_ha": 0.27,
+        "Cropland": 0.0,
+        "Built-up": 0.0,
+        "Tree Cover": 0.0
+      },
+      "Moderate": {
+        "total_ha": 1534.1399999999999,
+        "Cropland": 469.53,
+        "Built-up": 71.73,
+        "Tree Cover": 778.14
+      },
+      "High": {
+        "total_ha": 4295.61,
+        "Cropland": 2247.39,
+        "Built-up": 300.69,
+        "Tree Cover": 692.28
+      },
+      "Very High": {
+        "total_ha": 795.87,
+        "Cropland": 317.7,
+        "Built-up": 24.21,
+        "Tree Cover": 31.14
+      }
+    },
+    "flood_by_landcover_ha": {
+      "Tree Cover": 0.0,
+      "Shrubland": 0.0,
+      "Grassland": 0.09,
+      "Cropland": 11.07,
+      "Built-up": 0.0,
+      "Bare / Sparse Vegetation": 2.88,
+      "Permanent Water": 55.53
+    }
+  }
+}

@@ -1,0 +1,6 @@
+<graph id="Agra"><version>1.0</version>
+<node id="Read"><operator>Read</operator><parameters><file>${scene}</file></parameters></node>
+<node id="Subset"><operator>Subset</operator><sources><sourceProduct refid="Read" /></sources><parameters><geoRegion>POLYGON ((78.48 26.849999999999998, 78.67 26.849999999999998, 78.67 27.03, 78.48 27.03, 78.48 26.849999999999998))</geoRegion><copyMetadata>true</copyMetadata></parameters></node>
+<node id="Calibrate"><operator>Calibration</operator><sources><sourceProduct refid="Subset" /></sources><parameters><selectedPolarisations>VV</selectedPolarisations><outputSigmaBand>true</outputSigmaBand></parameters></node>
+<node id="Correct"><operator>Terrain-Correction</operator><sources><sourceProduct refid="Calibrate" /></sources><parameters><demName>External DEM</demName><externalDEMFile>${height}</externalDEMFile><externalDEMNoDataValue>-32767</externalDEMNoDataValue><externalDEMApplyEGM>true</externalDEMApplyEGM><pixelSpacingInMeter>20</pixelSpacingInMeter><mapProjection>EPSG:32644</mapProjection></parameters></node>
+<node id="Write"><operator>Write</operator><sources><sourceProduct refid="Correct" /></sources><parameters><file>${output}</file><formatName>GeoTIFF</formatName></parameters></node></graph>

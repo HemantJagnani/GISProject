@@ -21,7 +21,7 @@ STAGES = (
     "network_evacuation_routing.py",
     "compute_exposure.py",
     "generate_probe_grids.py",
-    "build_interactive_map.py",
+    "build_all_reaches_map.py",
     "update_qgis_projects.py",
     "verify_outputs.py"
 )

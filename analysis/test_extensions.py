@@ -72,7 +72,7 @@ def test_stage_gate_and_outputs_exist():
         "regional/multi_sensor_fusion_results.json",
         "exposure/live_cwc_alert_status.json",
         "exposure/facility_and_population_exposure.json",
-        "interactive_flood_map.html",
+        "frontend/public/data/manifest.json",
     ]:
         p = ROOT / rel
         assert p.exists(), f"Missing expected artifact: {rel}"

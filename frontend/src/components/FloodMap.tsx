@@ -20,7 +20,7 @@ interface FloodMapProps {
   onProbe: (res: ProbeResult) => void;
 }
 
-const BASEMAP_URLS: Record<BasemapKey, { url: string; attr: string }> = {
+const BASEMAP_URLS: Record<BasemapKey, { url: string; attr: string; className?: string }> = {
   sat: {
     url: 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
     attr: 'Esri World Imagery',
@@ -30,8 +30,9 @@ const BASEMAP_URLS: Record<BasemapKey, { url: string; attr: string }> = {
     attr: 'OpenStreetMap',
   },
   dark: {
-    url: 'https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png',
-    attr: 'CartoDB Dark Matter',
+    url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+    attr: 'OpenStreetMap (Dark)',
+    className: 'dark-basemap-tiles',
   },
 };
 
@@ -136,7 +137,10 @@ export function FloodMap({
     if (!map) return;
     if (tileRef.current) map.removeLayer(tileRef.current);
     const cfg = BASEMAP_URLS[basemap];
-    const tl = L.tileLayer(cfg.url, { attribution: cfg.attr }).addTo(map);
+    const tl = L.tileLayer(cfg.url, {
+      attribution: cfg.attr,
+      className: cfg.className ?? '',
+    }).addTo(map);
     tl.bringToBack();
     tileRef.current = tl;
   }, [basemap]);
@@ -171,6 +175,9 @@ export function FloodMap({
       style: () => ({ color: '#f43f5e', weight: 1, fillOpacity: 0.28 }),
     });
 
+    const escapeHtml = (s: string) =>
+      s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+
     const markers = reach.facilities.map((f) => {
       const isMed = /hospital|clinic|doctors|pharmacy/.test(f.category);
       const isEdu = /school|college|university/.test(f.category);
@@ -183,7 +190,7 @@ export function FloodMap({
         fillOpacity: 0.95,
       });
       marker.bindPopup(
-        `<b>${f.name}</b><br>Type: ${f.category}<br>SAR 2023: ${f.sar_hit ? 'YES' : 'No'} | Top-5km²: ${f.top5_hit ? 'YES' : 'No'}${f.ahp_tier ? ` | AHP Tier: ${f.ahp_tier}` : ''}`
+        `<b>${escapeHtml(f.name)}</b><br>Type: ${escapeHtml(f.category)}<br>SAR 2023: ${f.sar_hit ? 'YES' : 'No'} | Top-5km²: ${f.top5_hit ? 'YES' : 'No'}${f.ahp_tier ? ` | AHP Tier: ${f.ahp_tier}` : ''}`
       );
       return marker;
     });
@@ -239,6 +246,9 @@ export function FloodMap({
     const ev = reach.events[currentEvent];
     if (ev && layers.sar) {
       sarRef.current = L.imageOverlay(ev.sar_png, b, { opacity: 0.9 }).addTo(map);
+    }
+    if (stageRef.current) {
+      stageRef.current.bringToFront();
     }
   }, [reach, currentModel, currentEvent, layers.sar]);
 

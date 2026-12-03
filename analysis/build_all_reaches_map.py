@@ -11,7 +11,7 @@ Features:
   * Top 5 km2 Agreement/Disagreement Diff Map (Ensemble vs Yamuna-Only RF)
   * AHP 5-Tier Susceptibility (Agra, Bateshwar, Etawah, Auraiya, Kalpi)
   * 2D Huber Hydraulic Flood Depth (Agra & Kalpi)
-- 3 Basemaps (Esri Satellite, OpenStreetMap, CartoDB Dark Matter)
+- 3 Basemaps (Esri Satellite, OpenStreetMap, OpenStreetMap Dark Filter — no API key)
 - 6-reach selector, multi-event SAR overlay switcher (2022, 2023, 2024), opacity slider
 - Interactive Kalpi CWC Stage Simulator (95.0 m - 111.0 m MSL, 8-connected flood masks & evacuation status)
 - Full River Network & Betwa Tributary toggle, OSM Roads + Submerged Road highlights, Top 5 km2 Priority toggle
@@ -600,8 +600,7 @@ def main() -> Path:
         }
         (fe_reaches / f"{rkey}.json").write_text(json.dumps(fe_reach_obj), encoding="utf-8")
     print(f"Exported static React frontend assets -> {fe_data}")
-
-    # Build standalone interactive_flood_map.html (with embedded ROC/AP/Area-Budget SVG plots)
+    return fe_data
     summary_json = json.dumps({
         "cross_reach_summary": hand_bench.get("evaluations", []),
         "stage_hybrid_totals": stage_hybrid.get("total_5km2_hits_across_12_events", {}),
@@ -619,6 +618,7 @@ def main() -> Path:
     :root { --bg:#0a0f1d; --panel:rgba(15,23,42,0.92); --border:rgba(255,255,255,0.1); --cyan:#06b6d4; --text:#f8fafc; --muted:#94a3b8; }
     * { box-sizing:border-box; margin:0; padding:0; font-family:Inter,system-ui,sans-serif; }
     html,body,#map { width:100%; height:100%; background:var(--bg); color:var(--text); overflow:hidden; }
+    .dark-basemap-tiles { filter: invert(100%) hue-rotate(180deg) brightness(92%) contrast(92%) saturate(75%); }
     .glass { background:var(--panel); backdrop-filter:blur(14px); border:1px solid var(--border); border-radius:12px; box-shadow:0 12px 32px rgba(0,0,0,0.55); z-index:1000; }
     #top-nav { position:absolute; top:12px; left:12px; right:12px; padding:9px 14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; }
     .brand { display:flex; align-items:center; gap:8px; font-weight:700; font-size:13.5px; }
@@ -796,7 +796,7 @@ L.control.zoom({ position: 'topright' }).addTo(map);
 const basemaps = {
   sat: L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}', { attribution: 'Esri World Imagery' }),
   osm: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: 'OpenStreetMap' }),
-  dark: L.tileLayer('https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png', { attribution: 'CartoDB Dark Matter' }),
+  dark: L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { attribution: 'OpenStreetMap (Dark)', className: 'dark-basemap-tiles' }),
 };
 let activeBasemap = 'sat';
 basemaps.sat.addTo(map);

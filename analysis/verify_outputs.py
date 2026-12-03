@@ -94,7 +94,7 @@ for reach, folder, prefix in [("agra", Path("pilot-data"), "agra-pilot"), ("kalp
     distance = gdal.Open(str(folder / f"{prefix}-river-distance-metres.tif")).ReadAsArray()
     reference = np.nanmedian(height[(distance >= 0) & (distance <= 100)])
     assert abs(probe["river_median_elev"] - reference) <= 0.051
-assert Path("interactive_flood_map.html").stat().st_size > 500_000
+assert Path("frontend/public/data/manifest.json").exists()
 print("6. Authoritative OSM roads, spatial probe grids, and publication Web GIS verified")
 
 

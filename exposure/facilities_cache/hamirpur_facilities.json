@@ -1,0 +1,23 @@
+[
+  {
+    "id": "node/7030406318",
+    "category": "amenity:hospital",
+    "name": "District Hospital Hamirpur",
+    "lon": 80.1452288,
+    "lat": 25.9574948
+  },
+  {
+    "id": "node/7038714389",
+    "category": "amenity:clinic",
+    "name": "Alok Nursing Home",
+    "lon": 80.1533988,
+    "lat": 25.9509525
+  },
+  {
+    "id": "node/7173328791",
+    "category": "amenity:hospital",
+    "name": "District Women Hospital Hamirpur",
+    "lon": 80.1446414,
+    "lat": 25.9572127
+  }
+]

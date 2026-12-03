@@ -1,0 +1,177 @@
+{
+  "sentinel1_dual_pol_archive_audit": [
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20230625T004451_20230625T004516_049135_05E88F_CB00.zip",
+      "folder": "pilot-data",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20230719T004452_20230719T004517_049485_05F352_4F3D.zip",
+      "folder": "pilot-data",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20240701T004451_20240701T004516_054560_06A401_16E4.zip",
+      "folder": "pilot-data",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20240713T004451_20240713T004516_054735_06AA12_099D.zip",
+      "folder": "pilot-data",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20220809T124642_20220809T124711_044476_054EB7_806F.zip",
+      "folder": "regional",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20220821T124643_20220821T124712_044651_05549B_DB70.zip",
+      "folder": "regional",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20230617T124644_20230617T124713_049026_05E54A_A1BB.zip",
+      "folder": "regional",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    },
+    {
+      "archive": "S1A_IW_GRDH_1SDV_20230711T124645_20230711T124714_049376_05F006_75FC.zip",
+      "folder": "regional",
+      "has_vv": true,
+      "has_vh": true,
+      "dual_pol_ready": true
+    }
+  ],
+  "dual_pol_snap_graph": "analysis/dual-pol-radar.xml",
+  "permanent_water_cleanup": {
+    "description": "ESA WorldCover Class 80 permanent-water label audit and training cleanup",
+    "agra_training_removed_perm_water_cells": 5865,
+    "agra_training_removed_perm_water_positives": 2083,
+    "evaluations": [
+      {
+        "event": "agra_2023",
+        "raw_positives": 6025,
+        "positives_inside_class80_perm_water": 2083,
+        "pct_positives_in_perm_water": 34.57,
+        "floodplain_land_positives": 3942,
+        "floodplain_land_cells": 309375,
+        "unmasked_rf_on_land": {
+          "roc_auc": 0.9969,
+          "average_precision": 0.7237,
+          "hits_5km2": 3467,
+          "recall_5km2": 0.8795
+        },
+        "cleaned_rf_on_land": {
+          "roc_auc": 0.9972,
+          "average_precision": 0.7745,
+          "hits_5km2": 3455,
+          "recall_5km2": 0.8765
+        }
+      },
+      {
+        "event": "agra_2024",
+        "raw_positives": 93,
+        "positives_inside_class80_perm_water": 79,
+        "pct_positives_in_perm_water": 84.95,
+        "floodplain_land_positives": 14,
+        "floodplain_land_cells": 309375,
+        "unmasked_rf_on_land": {
+          "roc_auc": 0.9104,
+          "average_precision": 0.0014,
+          "hits_5km2": 10,
+          "recall_5km2": 0.7143
+        },
+        "cleaned_rf_on_land": {
+          "roc_auc": 0.9107,
+          "average_precision": 0.0015,
+          "hits_5km2": 9,
+          "recall_5km2": 0.6429
+        }
+      },
+      {
+        "event": "kalpi_2023",
+        "raw_positives": 773,
+        "positives_inside_class80_perm_water": 617,
+        "pct_positives_in_perm_water": 79.82,
+        "floodplain_land_positives": 156,
+        "floodplain_land_cells": 68718,
+        "unmasked_rf_on_land": {
+          "roc_auc": 0.992,
+          "average_precision": 0.1654,
+          "hits_5km2": 156,
+          "recall_5km2": 1.0
+        },
+        "cleaned_rf_on_land": {
+          "roc_auc": 0.9887,
+          "average_precision": 0.1371,
+          "hits_5km2": 155,
+          "recall_5km2": 0.9936
+        }
+      },
+      {
+        "event": "kalpi_2022",
+        "raw_positives": 881,
+        "positives_inside_class80_perm_water": 106,
+        "pct_positives_in_perm_water": 12.03,
+        "floodplain_land_positives": 775,
+        "floodplain_land_cells": 68718,
+        "unmasked_rf_on_land": {
+          "roc_auc": 0.9615,
+          "average_precision": 0.2466,
+          "hits_5km2": 737,
+          "recall_5km2": 0.951
+        },
+        "cleaned_rf_on_land": {
+          "roc_auc": 0.9424,
+          "average_precision": 0.2575,
+          "hits_5km2": 705,
+          "recall_5km2": 0.9097
+        }
+      }
+    ]
+  },
+  "dem_canopy_urban_bias_audit": {
+    "description": "Copernicus 30m DSM canopy/urban elevation bias audit and FABDEM readiness",
+    "fabdem_tiles_found": [],
+    "fabdem_status": "ready_for_drop_in_tiles_at_regional/fabdem/*.tif",
+    "reaches": {
+      "agra": {
+        "total_valid_cells": 317552,
+        "tree_cover_pct": 7.86,
+        "built_up_pct": 18.03,
+        "combined_non_bare_pct": 25.89,
+        "high_risk_cells_with_tree_or_builtup": 22899,
+        "median_tree_dsm_offset_vs_bare_neighbors_m": 1.224,
+        "p90_tree_dsm_offset_m": 5.497,
+        "median_builtup_dsm_offset_vs_bare_neighbors_m": 1.256,
+        "p90_builtup_dsm_offset_m": 3.443
+      },
+      "kalpi": {
+        "total_valid_cells": 75375,
+        "tree_cover_pct": 22.75,
+        "built_up_pct": 5.95,
+        "combined_non_bare_pct": 28.7,
+        "high_risk_cells_with_tree_or_builtup": 11648,
+        "median_tree_dsm_offset_vs_bare_neighbors_m": 0.59,
+        "p90_tree_dsm_offset_m": 4.815,
+        "median_builtup_dsm_offset_vs_bare_neighbors_m": 2.463,
+        "p90_builtup_dsm_offset_m": 5.951
+      }
+    }
+  }
+}

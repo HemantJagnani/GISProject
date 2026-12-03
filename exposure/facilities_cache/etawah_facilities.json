@@ -1,0 +1,114 @@
+[
+  {
+    "id": "node/7024841679",
+    "category": "amenity:clinic",
+    "name": "Duveep Kiran Dispensary",
+    "lon": 78.9973367,
+    "lat": 26.7870421
+  },
+  {
+    "id": "node/7024906927",
+    "category": "amenity:hospital",
+    "name": "Chandrakiran Hospital",
+    "lon": 79.0144675,
+    "lat": 26.7811071
+  },
+  {
+    "id": "node/7025117454",
+    "category": "amenity:hospital",
+    "name": "Shivjyoti Mahila Chikitsalaya and Maternity Home",
+    "lon": 79.0259515,
+    "lat": 26.7736677
+  },
+  {
+    "id": "node/7030406300",
+    "category": "amenity:hospital",
+    "name": "Aditya Hospital and Heart Care Centre",
+    "lon": 79.0079936,
+    "lat": 26.7816376
+  },
+  {
+    "id": "node/7031022658",
+    "category": "amenity:hospital",
+    "name": "D.M.C. Hospital",
+    "lon": 79.0132049,
+    "lat": 26.7908389
+  },
+  {
+    "id": "node/7035511686",
+    "category": "amenity:hospital",
+    "name": "Surya Serical and Maternity Centre",
+    "lon": 79.0054013,
+    "lat": 26.8020009
+  },
+  {
+    "id": "node/7038389769",
+    "category": "amenity:hospital",
+    "name": "Manju Vision and Eye Care Centre Pvt. Ltd.",
+    "lon": 79.014952,
+    "lat": 26.7811551
+  },
+  {
+    "id": "node/7191515613",
+    "category": "amenity:hospital",
+    "name": "District Women Hospital Etawah",
+    "lon": 79.0061831,
+    "lat": 26.7879984
+  },
+  {
+    "id": "way/701671473",
+    "category": "amenity:school",
+    "name": "G.I.C Etawah",
+    "lon": 79.022685,
+    "lat": 26.783962
+  },
+  {
+    "id": "way/737745526",
+    "category": "amenity:college",
+    "name": "College of Dairy Technology, Etawah",
+    "lon": 79.002182,
+    "lat": 26.787261
+  },
+  {
+    "id": "way/955275043",
+    "category": "amenity:school",
+    "name": "G.G.I.C etawah",
+    "lon": 79.014673,
+    "lat": 26.783655
+  },
+  {
+    "id": "way/955281030",
+    "category": "amenity:college",
+    "name": "K.K.D.C",
+    "lon": 79.011835,
+    "lat": 26.780398
+  },
+  {
+    "id": "way/955281033",
+    "category": "amenity:school",
+    "name": "St. Mary's Inter College Etawah",
+    "lon": 79.008433,
+    "lat": 26.790363
+  },
+  {
+    "id": "way/955284027",
+    "category": "amenity:school",
+    "name": "K.K. Inter College",
+    "lon": 79.014364,
+    "lat": 26.77748
+  },
+  {
+    "id": "way/1425908251",
+    "category": "amenity:school",
+    "name": "madyvik vidhyalaya",
+    "lon": 79.038515,
+    "lat": 26.769308
+  },
+  {
+    "id": "way/1531621753",
+    "category": "amenity:hospital",
+    "name": "amenity:hospital",
+    "lon": 79.005944,
+    "lat": 26.784729
+  }
+]

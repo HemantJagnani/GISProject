@@ -1,0 +1,150 @@
+{
+  "checked_at_ist": "2026-12-03T18:47:17.429739+05:30",
+  "rise_trigger_threshold_m": 0.5,
+  "stations": {
+    "agra": {
+      "station_code": "001-LYDAGRA",
+      "station_name": "Agra",
+      "warning_level_m": 151.4,
+      "danger_level_m": 152.4,
+      "telemetry": {
+        "status": "live",
+        "latest_timestamp_ist": "2026-12-03T08:00:00+05:30",
+        "latest_level_m": 146.82,
+        "rise_24h_m": -0.2,
+        "rise_72h_m": -0.3,
+        "rise_12d_m": -0.52,
+        "record_count": 175563
+      },
+      "alert_status": "NORMAL",
+      "recent_sentinel1_passes": [],
+      "priority_5km2_export": {
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "geojson_blocks": 813,
+        "path": "exposure\\priority_5km2_agra.geojson",
+        "stage_gate_terrain_weight": 0.0082
+      }
+    },
+    "bateshwar": {
+      "station_code": "033-LYDAGRA",
+      "station_name": "Bateshwar",
+      "warning_level_m": null,
+      "danger_level_m": null,
+      "telemetry": {
+        "status": "live",
+        "latest_timestamp_ist": "2026-12-03T08:00:00+05:30",
+        "latest_level_m": 128.16,
+        "rise_24h_m": -0.02,
+        "rise_72h_m": -0.02,
+        "rise_12d_m": -0.18,
+        "record_count": 34724
+      },
+      "alert_status": "NORMAL",
+      "recent_sentinel1_passes": [],
+      "priority_5km2_export": {
+        "flagged_cells": 5641,
+        "flagged_km2": 5.0769,
+        "geojson_blocks": 1058,
+        "path": "exposure\\priority_5km2_bateshwar.geojson",
+        "stage_gate_terrain_weight": 0.0166
+      }
+    },
+    "etawah": {
+      "station_code": "002-LYDAGRA",
+      "station_name": "Etawah",
+      "warning_level_m": 120.92,
+      "danger_level_m": 121.92,
+      "telemetry": {
+        "status": "live",
+        "latest_timestamp_ist": "2026-12-03T08:00:00+05:30",
+        "latest_level_m": 116.2,
+        "rise_24h_m": 0.04,
+        "rise_72h_m": -0.04,
+        "rise_12d_m": -0.13,
+        "record_count": 211231
+      },
+      "alert_status": "NORMAL",
+      "recent_sentinel1_passes": [],
+      "priority_5km2_export": {
+        "flagged_cells": 5758,
+        "flagged_km2": 5.1822,
+        "geojson_blocks": 968,
+        "path": "exposure\\priority_5km2_etawah.geojson",
+        "stage_gate_terrain_weight": 0.021
+      }
+    },
+    "auraiya": {
+      "station_code": "005-LYDAGRA",
+      "station_name": "Auraiya",
+      "warning_level_m": 112.0,
+      "danger_level_m": 113.0,
+      "telemetry": {
+        "status": "live",
+        "latest_timestamp_ist": "2026-12-03T08:00:00+05:30",
+        "latest_level_m": 100.95,
+        "rise_24h_m": -0.03,
+        "rise_72h_m": -0.12,
+        "rise_12d_m": -0.22,
+        "record_count": 188774
+      },
+      "alert_status": "NORMAL",
+      "recent_sentinel1_passes": [],
+      "priority_5km2_export": {
+        "flagged_cells": 5572,
+        "flagged_km2": 5.0148,
+        "geojson_blocks": 748,
+        "path": "exposure\\priority_5km2_auraiya.geojson",
+        "stage_gate_terrain_weight": 0.016
+      }
+    },
+    "kalpi": {
+      "station_code": "006-LYDAGR",
+      "station_name": "Kalpi",
+      "warning_level_m": 107.0,
+      "danger_level_m": 108.0,
+      "telemetry": {
+        "status": "live",
+        "latest_timestamp_ist": "2026-12-03T08:00:00+05:30",
+        "latest_level_m": 95.1,
+        "rise_24h_m": -0.06,
+        "rise_72h_m": -0.17,
+        "rise_12d_m": -0.27,
+        "record_count": 168174
+      },
+      "alert_status": "NORMAL",
+      "recent_sentinel1_passes": [],
+      "priority_5km2_export": {
+        "flagged_cells": 5556,
+        "flagged_km2": 5.0004,
+        "geojson_blocks": 720,
+        "path": "exposure\\priority_5km2_kalpi.geojson",
+        "stage_gate_terrain_weight": 0.0142
+      }
+    },
+    "hamirpur": {
+      "station_code": "016-LYDAGRA",
+      "station_name": "Hamirpur",
+      "warning_level_m": 102.63,
+      "danger_level_m": 103.63,
+      "telemetry": {
+        "status": "live",
+        "latest_timestamp_ist": "2026-12-03T08:00:00+05:30",
+        "latest_level_m": 89.12,
+        "rise_24h_m": -0.04,
+        "rise_72h_m": -0.1,
+        "rise_12d_m": -0.3,
+        "record_count": 228665
+      },
+      "alert_status": "NORMAL",
+      "recent_sentinel1_passes": [],
+      "priority_5km2_export": {
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "geojson_blocks": 1029,
+        "path": "exposure\\priority_5km2_hamirpur.geojson",
+        "stage_gate_terrain_weight": 0.0154
+      }
+    }
+  }
+}

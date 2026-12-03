@@ -1,0 +1,87 @@
+{
+  "description": "Critical Facility and Built-up Population-Proxy Exposure across Lower Yamuna Reaches",
+  "worldpop_raster_present": false,
+  "population_estimation_basis": "ESA WorldCover Class 50 Built-up proxy (65.0 persons/ha; uncalibrated scenario)",
+  "reaches": {
+    "agra": {
+      "total_osm_facilities": 0,
+      "facility_categories": {},
+      "facilities_in_sar_2023": 0,
+      "facilities_in_top_5km2_rf": 0,
+      "facilities_in_ahp_high_risk": 0,
+      "sample_exposed_facilities": [],
+      "builtup_population_proxy": {
+        "total_builtup_ha": 5152.32,
+        "sar_2023_flooded_builtup_ha": 0.27,
+        "ahp_high_risk_builtup_ha": 1473.75,
+        "top_5km2_rf_builtup_ha": 2.97,
+        "est_pop_in_ahp_high_risk_proxy": 95794,
+        "est_pop_in_top_5km2_rf_proxy": 193,
+        "est_pop_in_sar_2023_proxy": 18
+      }
+    },
+    "bateshwar": {
+      "total_osm_facilities": 0,
+      "facility_categories": {},
+      "facilities_in_sar_2023": 0,
+      "facilities_in_top_5km2_rf": 0,
+      "facilities_in_ahp_high_risk": 0,
+      "sample_exposed_facilities": [],
+      "builtup_population_proxy": null
+    },
+    "etawah": {
+      "total_osm_facilities": 16,
+      "facility_categories": {
+        "amenity:clinic": 1,
+        "amenity:hospital": 8,
+        "amenity:school": 5,
+        "amenity:college": 2
+      },
+      "facilities_in_sar_2023": 0,
+      "facilities_in_top_5km2_rf": 0,
+      "facilities_in_ahp_high_risk": 0,
+      "sample_exposed_facilities": [],
+      "builtup_population_proxy": null
+    },
+    "auraiya": {
+      "total_osm_facilities": 2,
+      "facility_categories": {
+        "amenity:hospital": 2
+      },
+      "facilities_in_sar_2023": 0,
+      "facilities_in_top_5km2_rf": 0,
+      "facilities_in_ahp_high_risk": 0,
+      "sample_exposed_facilities": [],
+      "builtup_population_proxy": null
+    },
+    "kalpi": {
+      "total_osm_facilities": 0,
+      "facility_categories": {},
+      "facilities_in_sar_2023": 0,
+      "facilities_in_top_5km2_rf": 0,
+      "facilities_in_ahp_high_risk": 0,
+      "sample_exposed_facilities": [],
+      "builtup_population_proxy": {
+        "total_builtup_ha": 403.65,
+        "sar_2023_flooded_builtup_ha": 0.0,
+        "ahp_high_risk_builtup_ha": 324.9,
+        "top_5km2_rf_builtup_ha": 0.63,
+        "est_pop_in_ahp_high_risk_proxy": 21118,
+        "est_pop_in_top_5km2_rf_proxy": 41,
+        "est_pop_in_sar_2023_proxy": 0
+      }
+    },
+    "hamirpur": {
+      "total_osm_facilities": 3,
+      "facility_categories": {
+        "amenity:hospital": 2,
+        "amenity:clinic": 1
+      },
+      "facilities_in_sar_2023": 0,
+      "facilities_in_top_5km2_rf": 0,
+      "facilities_in_ahp_high_risk": 0,
+      "sample_exposed_facilities": [],
+      "builtup_population_proxy": null
+    }
+  }
+}

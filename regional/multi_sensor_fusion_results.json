@@ -1,0 +1,96 @@
+{
+  "description": "Multi-Sensor Temporal Gap Analysis and SAR + Optical Fusion Results",
+  "sentinel1_temporal_gaps": {
+    "001-LYDAGRA": {
+      "passes_count": 4,
+      "pass_dates_ist": [
+        "2023-06-25",
+        "2023-07-19",
+        "2024-07-01",
+        "2024-07-13"
+      ],
+      "inter_pass_gaps_days": [
+        24.0,
+        348.0,
+        12.0
+      ],
+      "min_monsoon_revisit_days": 12.0
+    },
+    "006-LYDAGR": {
+      "passes_count": 4,
+      "pass_dates_ist": [
+        "2022-08-09",
+        "2022-08-21",
+        "2023-06-17",
+        "2023-07-11"
+      ],
+      "inter_pass_gaps_days": [
+        12.0,
+        300.0,
+        24.0
+      ],
+      "min_monsoon_revisit_days": 12.0
+    }
+  },
+  "hamirpur_sar_optical_fusion": [
+    {
+      "valid_sar_cells": 194290,
+      "sar_positive_cells": 1037,
+      "tier1_high_conf_sar_and_optical_new_water": 201,
+      "tier2_sar_only_optical_unresolved": 807,
+      "tier3_optical_only_radar_missed_new_water": 242,
+      "tier4_preexisting_permanent_water": 1310,
+      "tier5_sar_pos_contradicted_by_clear_dry_optical": 6,
+      "combined_union_new_water_cells": 1250,
+      "gain_over_sar_only_pct": 23.34,
+      "episode": "July 2023 (Primary)",
+      "optical_pair": [
+        "S2B_44RMP_20230617_0_L2A_SCL.tif",
+        "S2A_44RMP_20230712_0_L2A_SCL.tif"
+      ]
+    },
+    {
+      "valid_sar_cells": 194497,
+      "sar_positive_cells": 3269,
+      "tier1_high_conf_sar_and_optical_new_water": 4,
+      "tier2_sar_only_optical_unresolved": 3194,
+      "tier3_optical_only_radar_missed_new_water": 79,
+      "tier4_preexisting_permanent_water": 259,
+      "tier5_sar_pos_contradicted_by_clear_dry_optical": 58,
+      "combined_union_new_water_cells": 3277,
+      "gain_over_sar_only_pct": 2.42,
+      "episode": "August 2022 (Sensitivity -55h)",
+      "optical_pair": [
+        "S2A_44RMP_20220809_0_L2A_SCL.tif",
+        "S2A_44RMP_20220819_0_L2A_SCL.tif"
+      ]
+    }
+  ],
+  "external_fusion_sensors_supported": {
+    "sentinel1_c_band": {
+      "revisit_days": 12,
+      "resolution_m": 20,
+      "cloud_penetrating": true,
+      "status": "active"
+    },
+    "sentinel2_l2a_optical": {
+      "revisit_days": 5,
+      "resolution_m": 20,
+      "cloud_penetrating": false,
+      "status": "active_at_hamirpur"
+    },
+    "modis_viirs_daily_nrt": {
+      "revisit_days": 1,
+      "resolution_m": 250,
+      "cloud_penetrating": false,
+      "status": "ready_at_regional/multi_sensor/"
+    },
+    "nisar_l_s_band": {
+      "revisit_days": 12,
+      "resolution_m": 10,
+      "cloud_penetrating": true,
+      "status": "ready_at_regional/multi_sensor/"
+    }
+  },
+  "external_layers_detected": []
+}

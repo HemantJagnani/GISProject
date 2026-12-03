@@ -1,0 +1,613 @@
+{
+  "description": "Stage-Conditioned Hybrid Model blending Bank-Proximity (low rise) and Multi-Reach HAND RF (high rise) under strict Leave-One-Reach-Out validation",
+  "total_5km2_hits_across_12_events": {
+    "nearest_yamuna": 6114,
+    "nearest_full_rivers": 5257,
+    "agra_hand_rf": 14741,
+    "loro_hand_rf": 13853,
+    "hybrid_fixed_gate": 14160,
+    "hybrid_loro_gate": 14092
+  },
+  "evaluations": [
+    {
+      "reach": "agra",
+      "episode": "July 2023",
+      "gauge_rise_m": 5.48,
+      "positives": 6025,
+      "fixed_gate_terrain_weight": 1.0,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.4,
+        "terrain_weight": 1.0
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9704,
+          "average_precision": 0.2603,
+          "hits_5km2": 1651,
+          "recall_5km2": 0.274
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9179,
+          "average_precision": 0.2321,
+          "hits_5km2": 1709,
+          "recall_5km2": 0.2837
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9959,
+          "average_precision": 0.7621,
+          "hits_5km2": 4128,
+          "recall_5km2": 0.6851
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9701,
+          "average_precision": 0.5804,
+          "hits_5km2": 3767,
+          "recall_5km2": 0.6252
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9701,
+          "average_precision": 0.5804,
+          "hits_5km2": 3767,
+          "recall_5km2": 0.6252
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9701,
+          "average_precision": 0.5779,
+          "hits_5km2": 3767,
+          "recall_5km2": 0.6252
+        }
+      }
+    },
+    {
+      "reach": "agra",
+      "episode": "July 2024",
+      "gauge_rise_m": 0.17,
+      "positives": 93,
+      "fixed_gate_terrain_weight": 0.0349,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.4,
+        "terrain_weight": 0.1715
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9524,
+          "average_precision": 0.0159,
+          "hits_5km2": 78,
+          "recall_5km2": 0.8387
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9114,
+          "average_precision": 0.0107,
+          "hits_5km2": 67,
+          "recall_5km2": 0.7204
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9484,
+          "average_precision": 0.0052,
+          "hits_5km2": 31,
+          "recall_5km2": 0.3333
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9443,
+          "average_precision": 0.0066,
+          "hits_5km2": 38,
+          "recall_5km2": 0.4086
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9152,
+          "average_precision": 0.0111,
+          "hits_5km2": 67,
+          "recall_5km2": 0.7204
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9292,
+          "average_precision": 0.0123,
+          "hits_5km2": 67,
+          "recall_5km2": 0.7204
+        }
+      }
+    },
+    {
+      "reach": "bateshwar",
+      "episode": "July 2023",
+      "gauge_rise_m": 6.0,
+      "positives": 5669,
+      "fixed_gate_terrain_weight": 1.0,
+      "loro_gate_params": {
+        "h0_m": 1.2,
+        "scale_m": 0.15,
+        "terrain_weight": 1.0
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.948,
+          "average_precision": 0.2105,
+          "hits_5km2": 802,
+          "recall_5km2": 0.1415
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9483,
+          "average_precision": 0.2176,
+          "hits_5km2": 525,
+          "recall_5km2": 0.0926
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9868,
+          "average_precision": 0.7158,
+          "hits_5km2": 3778,
+          "recall_5km2": 0.6664
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9875,
+          "average_precision": 0.6755,
+          "hits_5km2": 3856,
+          "recall_5km2": 0.6802
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9875,
+          "average_precision": 0.6755,
+          "hits_5km2": 3856,
+          "recall_5km2": 0.6802
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9875,
+          "average_precision": 0.6755,
+          "hits_5km2": 3856,
+          "recall_5km2": 0.6802
+        }
+      }
+    },
+    {
+      "reach": "bateshwar",
+      "episode": "July 2024",
+      "gauge_rise_m": 0.55,
+      "positives": 560,
+      "fixed_gate_terrain_weight": 0.1419,
+      "loro_gate_params": {
+        "h0_m": 1.2,
+        "scale_m": 0.15,
+        "terrain_weight": 0.013
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9785,
+          "average_precision": 0.0625,
+          "hits_5km2": 382,
+          "recall_5km2": 0.6821
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9783,
+          "average_precision": 0.0636,
+          "hits_5km2": 307,
+          "recall_5km2": 0.5482
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9688,
+          "average_precision": 0.0411,
+          "hits_5km2": 245,
+          "recall_5km2": 0.4375
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9652,
+          "average_precision": 0.0379,
+          "hits_5km2": 197,
+          "recall_5km2": 0.3518
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9806,
+          "average_precision": 0.0668,
+          "hits_5km2": 409,
+          "recall_5km2": 0.7304
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9792,
+          "average_precision": 0.0646,
+          "hits_5km2": 385,
+          "recall_5km2": 0.6875
+        }
+      }
+    },
+    {
+      "reach": "bateshwar",
+      "episode": "August 2022",
+      "gauge_rise_m": 0.21,
+      "positives": 19,
+      "fixed_gate_terrain_weight": 0.0407,
+      "loro_gate_params": {
+        "h0_m": 1.2,
+        "scale_m": 0.15,
+        "terrain_weight": 0.0014
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9779,
+          "average_precision": 0.0029,
+          "hits_5km2": 15,
+          "recall_5km2": 0.7895
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9772,
+          "average_precision": 0.0023,
+          "hits_5km2": 11,
+          "recall_5km2": 0.5789
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9301,
+          "average_precision": 0.001,
+          "hits_5km2": 5,
+          "recall_5km2": 0.2632
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9536,
+          "average_precision": 0.001,
+          "hits_5km2": 4,
+          "recall_5km2": 0.2105
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9774,
+          "average_precision": 0.0023,
+          "hits_5km2": 15,
+          "recall_5km2": 0.7895
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9766,
+          "average_precision": 0.0023,
+          "hits_5km2": 15,
+          "recall_5km2": 0.7895
+        }
+      }
+    },
+    {
+      "reach": "etawah",
+      "episode": "July 2023",
+      "gauge_rise_m": 5.49,
+      "positives": 5312,
+      "fixed_gate_terrain_weight": 1.0,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.4,
+        "terrain_weight": 1.0
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.8043,
+          "average_precision": 0.2044,
+          "hits_5km2": 1416,
+          "recall_5km2": 0.2666
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9549,
+          "average_precision": 0.2499,
+          "hits_5km2": 838,
+          "recall_5km2": 0.1578
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9852,
+          "average_precision": 0.6213,
+          "hits_5km2": 3513,
+          "recall_5km2": 0.6613
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9797,
+          "average_precision": 0.4487,
+          "hits_5km2": 2708,
+          "recall_5km2": 0.5098
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9797,
+          "average_precision": 0.4487,
+          "hits_5km2": 2708,
+          "recall_5km2": 0.5098
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9797,
+          "average_precision": 0.4478,
+          "hits_5km2": 2708,
+          "recall_5km2": 0.5098
+        }
+      }
+    },
+    {
+      "reach": "auraiya",
+      "episode": "July 2023",
+      "gauge_rise_m": 1.55,
+      "positives": 1379,
+      "fixed_gate_terrain_weight": 0.9002,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.25,
+        "terrain_weight": 0.9526
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.8627,
+          "average_precision": 0.0595,
+          "hits_5km2": 346,
+          "recall_5km2": 0.2509
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.8636,
+          "average_precision": 0.0605,
+          "hits_5km2": 315,
+          "recall_5km2": 0.2284
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9168,
+          "average_precision": 0.1306,
+          "hits_5km2": 759,
+          "recall_5km2": 0.5504
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9446,
+          "average_precision": 0.125,
+          "hits_5km2": 751,
+          "recall_5km2": 0.5446
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9414,
+          "average_precision": 0.1068,
+          "hits_5km2": 797,
+          "recall_5km2": 0.578
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9432,
+          "average_precision": 0.108,
+          "hits_5km2": 773,
+          "recall_5km2": 0.5606
+        }
+      }
+    },
+    {
+      "reach": "auraiya",
+      "episode": "August 2022",
+      "gauge_rise_m": 4.55,
+      "positives": 1331,
+      "fixed_gate_terrain_weight": 1.0,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.25,
+        "terrain_weight": 1.0
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9614,
+          "average_precision": 0.0831,
+          "hits_5km2": 533,
+          "recall_5km2": 0.4005
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9615,
+          "average_precision": 0.0835,
+          "hits_5km2": 525,
+          "recall_5km2": 0.3944
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.976,
+          "average_precision": 0.1604,
+          "hits_5km2": 693,
+          "recall_5km2": 0.5207
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9792,
+          "average_precision": 0.1904,
+          "hits_5km2": 770,
+          "recall_5km2": 0.5785
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9792,
+          "average_precision": 0.1904,
+          "hits_5km2": 770,
+          "recall_5km2": 0.5785
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9792,
+          "average_precision": 0.1904,
+          "hits_5km2": 770,
+          "recall_5km2": 0.5785
+        }
+      }
+    },
+    {
+      "reach": "kalpi",
+      "episode": "July 2023",
+      "gauge_rise_m": 1.62,
+      "positives": 773,
+      "fixed_gate_terrain_weight": 0.9227,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.4,
+        "terrain_weight": 0.8859
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9414,
+          "average_precision": 0.0818,
+          "hits_5km2": 502,
+          "recall_5km2": 0.6494
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9414,
+          "average_precision": 0.0826,
+          "hits_5km2": 494,
+          "recall_5km2": 0.6391
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9736,
+          "average_precision": 0.2157,
+          "hits_5km2": 697,
+          "recall_5km2": 0.9017
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9687,
+          "average_precision": 0.1532,
+          "hits_5km2": 728,
+          "recall_5km2": 0.9418
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9681,
+          "average_precision": 0.148,
+          "hits_5km2": 726,
+          "recall_5km2": 0.9392
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9677,
+          "average_precision": 0.1464,
+          "hits_5km2": 711,
+          "recall_5km2": 0.9198
+        }
+      }
+    },
+    {
+      "reach": "kalpi",
+      "episode": "August 2022",
+      "gauge_rise_m": 5.25,
+      "positives": 881,
+      "fixed_gate_terrain_weight": 1.0,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.4,
+        "terrain_weight": 1.0
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.9093,
+          "average_precision": 0.0565,
+          "hits_5km2": 260,
+          "recall_5km2": 0.2951
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.9094,
+          "average_precision": 0.0569,
+          "hits_5km2": 251,
+          "recall_5km2": 0.2849
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.9218,
+          "average_precision": 0.0746,
+          "hits_5km2": 352,
+          "recall_5km2": 0.3995
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.9386,
+          "average_precision": 0.0818,
+          "hits_5km2": 515,
+          "recall_5km2": 0.5846
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.9386,
+          "average_precision": 0.0818,
+          "hits_5km2": 515,
+          "recall_5km2": 0.5846
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.9386,
+          "average_precision": 0.0814,
+          "hits_5km2": 515,
+          "recall_5km2": 0.5846
+        }
+      }
+    },
+    {
+      "reach": "hamirpur",
+      "episode": "August 2022",
+      "gauge_rise_m": 6.63,
+      "positives": 3269,
+      "fixed_gate_terrain_weight": 1.0,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.25,
+        "terrain_weight": 1.0
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.558,
+          "average_precision": 0.0199,
+          "hits_5km2": 18,
+          "recall_5km2": 0.0055
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.8553,
+          "average_precision": 0.0511,
+          "hits_5km2": 72,
+          "recall_5km2": 0.022
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.8847,
+          "average_precision": 0.0721,
+          "hits_5km2": 200,
+          "recall_5km2": 0.0612
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.8833,
+          "average_precision": 0.0717,
+          "hits_5km2": 152,
+          "recall_5km2": 0.0465
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.8833,
+          "average_precision": 0.0717,
+          "hits_5km2": 152,
+          "recall_5km2": 0.0465
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.8833,
+          "average_precision": 0.0717,
+          "hits_5km2": 152,
+          "recall_5km2": 0.0465
+        }
+      }
+    },
+    {
+      "reach": "hamirpur",
+      "episode": "July 2023",
+      "gauge_rise_m": 1.68,
+      "positives": 1037,
+      "fixed_gate_terrain_weight": 0.9382,
+      "loro_gate_params": {
+        "h0_m": 0.8,
+        "scale_m": 0.25,
+        "terrain_weight": 0.9713
+      },
+      "models": {
+        "nearest_yamuna": {
+          "roc_auc": 0.5501,
+          "average_precision": 0.0077,
+          "hits_5km2": 111,
+          "recall_5km2": 0.107
+        },
+        "nearest_full_rivers": {
+          "roc_auc": 0.77,
+          "average_precision": 0.029,
+          "hits_5km2": 143,
+          "recall_5km2": 0.1379
+        },
+        "agra_hand_rf": {
+          "roc_auc": 0.8316,
+          "average_precision": 0.0445,
+          "hits_5km2": 340,
+          "recall_5km2": 0.3279
+        },
+        "loro_hand_rf": {
+          "roc_auc": 0.8508,
+          "average_precision": 0.0469,
+          "hits_5km2": 367,
+          "recall_5km2": 0.3539
+        },
+        "hybrid_fixed_gate": {
+          "roc_auc": 0.8487,
+          "average_precision": 0.0478,
+          "hits_5km2": 378,
+          "recall_5km2": 0.3645
+        },
+        "hybrid_loro_gate": {
+          "roc_auc": 0.8499,
+          "average_precision": 0.0476,
+          "hits_5km2": 373,
+          "recall_5km2": 0.3597
+        }
+      }
+    }
+  ]
+}

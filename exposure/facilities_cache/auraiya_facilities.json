@@ -1,0 +1,16 @@
+[
+  {
+    "id": "node/7018342609",
+    "category": "amenity:hospital",
+    "name": "District Hospital",
+    "lon": 79.5078394,
+    "lat": 26.4626254
+  },
+  {
+    "id": "node/7027903596",
+    "category": "amenity:hospital",
+    "name": "Arya physiotherapy clinic",
+    "lon": 79.5140433,
+    "lat": 26.4637101
+  }
+]

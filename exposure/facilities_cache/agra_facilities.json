@@ -1,0 +1,842 @@
+[
+  {
+    "id": "node/1669045647",
+    "category": "amenity:police",
+    "name": "Jeoni Mandi Police Station",
+    "lon": 78.024886,
+    "lat": 27.197098
+  },
+  {
+    "id": "node/3077874325",
+    "category": "amenity:hospital",
+    "name": "Vishwani Hospital",
+    "lon": 78.02253,
+    "lat": 27.209635
+  },
+  {
+    "id": "node/3077874795",
+    "category": "amenity:hospital",
+    "name": "ojas hospital",
+    "lon": 78.023136,
+    "lat": 27.209797
+  },
+  {
+    "id": "node/3079651928",
+    "category": "amenity:hospital",
+    "name": "shyamlal hospital",
+    "lon": 78.0219,
+    "lat": 27.208609
+  },
+  {
+    "id": "node/3079660909",
+    "category": "amenity:hospital",
+    "name": "amret shri hospitel at tej nager crosing",
+    "lon": 78.025322,
+    "lat": 27.214551
+  },
+  {
+    "id": "node/3079684168",
+    "category": "amenity:school",
+    "name": "agra vansthali school",
+    "lon": 78.078643,
+    "lat": 27.215926
+  },
+  {
+    "id": "node/3079692487",
+    "category": "amenity:hospital",
+    "name": "bharadwaj hospital",
+    "lon": 78.048228,
+    "lat": 27.207937
+  },
+  {
+    "id": "node/3079695304",
+    "category": "amenity:hospital",
+    "name": "ambey hospital",
+    "lon": 78.050933,
+    "lat": 27.205694
+  },
+  {
+    "id": "node/3079695447",
+    "category": "amenity:hospital",
+    "name": "Chehak Hospital",
+    "lon": 78.050826,
+    "lat": 27.205898
+  },
+  {
+    "id": "node/3092630422",
+    "category": "amenity:hospital",
+    "name": "Goyal City Hospital, Agra",
+    "lon": 78.045936,
+    "lat": 27.203504
+  },
+  {
+    "id": "node/3092632882",
+    "category": "amenity:hospital",
+    "name": "Sri Krishan Hospital",
+    "lon": 78.047033,
+    "lat": 27.203997
+  },
+  {
+    "id": "node/3092637211",
+    "category": "amenity:hospital",
+    "name": "amenity:hospital",
+    "lon": 78.042659,
+    "lat": 27.202952
+  },
+  {
+    "id": "node/3101539653",
+    "category": "amenity:hospital",
+    "name": "wel fare",
+    "lon": 78.061434,
+    "lat": 27.213822
+  },
+  {
+    "id": "node/3113320367",
+    "category": "amenity:hospital",
+    "name": "National Jalma Institute for Leprosy",
+    "lon": 78.050919,
+    "lat": 27.168752
+  },
+  {
+    "id": "node/3762133832",
+    "category": "amenity:hospital",
+    "name": "Agarwal Hospital",
+    "lon": 78.026055,
+    "lat": 27.2079
+  },
+  {
+    "id": "node/3763711729",
+    "category": "amenity:hospital",
+    "name": "sanjeevni hospital",
+    "lon": 78.042091,
+    "lat": 27.202744
+  },
+  {
+    "id": "node/3770023999",
+    "category": "amenity:hospital",
+    "name": "ramdevi cheritable hospital,jalesar road",
+    "lon": 78.04931,
+    "lat": 27.231172
+  },
+  {
+    "id": "node/3776103730",
+    "category": "amenity:hospital",
+    "name": "Amit Jaggi Memorial Hospital",
+    "lon": 78.03443,
+    "lat": 27.158206
+  },
+  {
+    "id": "node/3874263157",
+    "category": "amenity:hospital",
+    "name": "Dixit Hospital",
+    "lon": 78.039799,
+    "lat": 27.162286
+  },
+  {
+    "id": "node/3874318657",
+    "category": "amenity:hospital",
+    "name": "Carewell Hospital",
+    "lon": 78.044724,
+    "lat": 27.203554
+  },
+  {
+    "id": "node/4582476290",
+    "category": "amenity:school",
+    "name": "Kids paradise play school",
+    "lon": 78.031693,
+    "lat": 27.213741
+  },
+  {
+    "id": "node/5167016326",
+    "category": "amenity:hospital",
+    "name": "Shanti Mangalick Hospital",
+    "lon": 78.056171,
+    "lat": 27.157519
+  },
+  {
+    "id": "node/6802375785",
+    "category": "amenity:pharmacy",
+    "name": "Good Will Pharmacy",
+    "lon": 78.053717,
+    "lat": 27.164146
+  },
+  {
+    "id": "node/6805063586",
+    "category": "amenity:pharmacy",
+    "name": "amenity:pharmacy",
+    "lon": 78.038807,
+    "lat": 27.163819
+  },
+  {
+    "id": "node/7018033062",
+    "category": "amenity:hospital",
+    "name": "Ram Tej Hospital",
+    "lon": 78.034156,
+    "lat": 27.159782
+  },
+  {
+    "id": "node/7018342499",
+    "category": "amenity:hospital",
+    "name": "Dr Arti Manoj Hospital",
+    "lon": 78.034495,
+    "lat": 27.153813
+  },
+  {
+    "id": "node/7019130170",
+    "category": "amenity:hospital",
+    "name": "Sarita Medicare and Maternity Home",
+    "lon": 78.016559,
+    "lat": 27.215582
+  },
+  {
+    "id": "node/7020365842",
+    "category": "amenity:clinic",
+    "name": "Gangaram Nursing Home",
+    "lon": 78.048298,
+    "lat": 27.205409
+  },
+  {
+    "id": "node/7020560266",
+    "category": "amenity:hospital",
+    "name": "Vivekanand Hospital, Agra",
+    "lon": 78.030644,
+    "lat": 27.214551
+  },
+  {
+    "id": "node/7020813907",
+    "category": "amenity:clinic",
+    "name": "Sarthak Nursing Home",
+    "lon": 78.026425,
+    "lat": 27.207885
+  },
+  {
+    "id": "node/7020925902",
+    "category": "amenity:hospital",
+    "name": "Sadana Fracture and Medical Centre",
+    "lon": 78.039278,
+    "lat": 27.201815
+  },
+  {
+    "id": "node/7021016291",
+    "category": "amenity:hospital",
+    "name": "Priya Hospital, Agra",
+    "lon": 78.046391,
+    "lat": 27.207072
+  },
+  {
+    "id": "node/7021126757",
+    "category": "amenity:hospital",
+    "name": "Upadhyay Hospital, Agra",
+    "lon": 78.034052,
+    "lat": 27.154749
+  },
+  {
+    "id": "node/7021128427",
+    "category": "amenity:hospital",
+    "name": "Shubham Hospital, Agra",
+    "lon": 78.045063,
+    "lat": 27.203973
+  },
+  {
+    "id": "node/7024837645",
+    "category": "amenity:hospital",
+    "name": "Modern Hospital, Agra",
+    "lon": 78.03558,
+    "lat": 27.150214
+  },
+  {
+    "id": "node/7025018092",
+    "category": "amenity:hospital",
+    "name": "Ahuja Hospitals",
+    "lon": 78.043346,
+    "lat": 27.203234
+  },
+  {
+    "id": "node/7025113056",
+    "category": "amenity:hospital",
+    "name": "R K Hospital and Maternity Hospital",
+    "lon": 78.038859,
+    "lat": 27.163876
+  },
+  {
+    "id": "node/7025407263",
+    "category": "amenity:clinic",
+    "name": "Sri Daudayal Ji Ortho Care Centre",
+    "lon": 78.04997,
+    "lat": 27.206175
+  },
+  {
+    "id": "node/7025915636",
+    "category": "amenity:hospital",
+    "name": "Om Laxmi Hospital and Maternity Centre",
+    "lon": 78.038225,
+    "lat": 27.153856
+  },
+  {
+    "id": "node/7025928174",
+    "category": "amenity:hospital",
+    "name": "Sangeeta Ram Lavania Hospital",
+    "lon": 78.052646,
+    "lat": 27.160133
+  },
+  {
+    "id": "node/7027683496",
+    "category": "amenity:hospital",
+    "name": "B. M Hospital",
+    "lon": 78.025047,
+    "lat": 27.212232
+  },
+  {
+    "id": "node/7027743593",
+    "category": "amenity:hospital",
+    "name": "Kapoor Orthopaedic Centre",
+    "lon": 78.037757,
+    "lat": 27.149154
+  },
+  {
+    "id": "node/7029095106",
+    "category": "amenity:hospital",
+    "name": "J.D.Hospital, Agra",
+    "lon": 78.037808,
+    "lat": 27.153492
+  },
+  {
+    "id": "node/7030415518",
+    "category": "amenity:hospital",
+    "name": "Singh Medicare Centre",
+    "lon": 78.024425,
+    "lat": 27.210041
+  },
+  {
+    "id": "node/7030633273",
+    "category": "amenity:hospital",
+    "name": "Prakash Eye Centre",
+    "lon": 78.01839,
+    "lat": 27.209345
+  },
+  {
+    "id": "node/7030846742",
+    "category": "amenity:doctors",
+    "name": "Dr Manoj Jain",
+    "lon": 78.050802,
+    "lat": 27.205861
+  },
+  {
+    "id": "node/7030903335",
+    "category": "amenity:clinic",
+    "name": "Goyal Nursing Home, Agra",
+    "lon": 78.019204,
+    "lat": 27.215013
+  },
+  {
+    "id": "node/7030955318",
+    "category": "amenity:hospital",
+    "name": "Microsurgery Centre",
+    "lon": 78.020078,
+    "lat": 27.200156
+  },
+  {
+    "id": "node/7031589787",
+    "category": "amenity:hospital",
+    "name": "Happy Home Hospital",
+    "lon": 78.036387,
+    "lat": 27.155166
+  },
+  {
+    "id": "node/7031697484",
+    "category": "amenity:hospital",
+    "name": "Ishwari Devi Hospital",
+    "lon": 78.034019,
+    "lat": 27.154271
+  },
+  {
+    "id": "node/7031997853",
+    "category": "amenity:hospital",
+    "name": "Amarnath Hospital",
+    "lon": 78.050977,
+    "lat": 27.205994
+  },
+  {
+    "id": "node/7034817274",
+    "category": "amenity:hospital",
+    "name": "Sarang Children Hospital",
+    "lon": 78.025884,
+    "lat": 27.212176
+  },
+  {
+    "id": "node/7035115023",
+    "category": "amenity:hospital",
+    "name": "Chandra Hospital, Agra",
+    "lon": 78.053462,
+    "lat": 27.160686
+  },
+  {
+    "id": "node/7035483141",
+    "category": "amenity:hospital",
+    "name": "Life Care Hospital, Agra",
+    "lon": 78.044689,
+    "lat": 27.202965
+  },
+  {
+    "id": "node/7036413746",
+    "category": "amenity:hospital",
+    "name": "Tyagi Hospital, Agra",
+    "lon": 78.024975,
+    "lat": 27.216135
+  },
+  {
+    "id": "node/7038115439",
+    "category": "amenity:hospital",
+    "name": "Mishra Hospital, Agra",
+    "lon": 78.052942,
+    "lat": 27.160753
+  },
+  {
+    "id": "node/7038345890",
+    "category": "amenity:clinic",
+    "name": "Vandana Nursing Home",
+    "lon": 78.04758,
+    "lat": 27.204311
+  },
+  {
+    "id": "node/7511120021",
+    "category": "amenity:hospital",
+    "name": "Navjeevan Hospital",
+    "lon": 78.040431,
+    "lat": 27.145463
+  },
+  {
+    "id": "node/7511120025",
+    "category": "amenity:hospital",
+    "name": "Pathak Hospital",
+    "lon": 78.054115,
+    "lat": 27.155963
+  },
+  {
+    "id": "node/7511120032",
+    "category": "amenity:hospital",
+    "name": "Shri Paras Hospital",
+    "lon": 78.016841,
+    "lat": 27.209083
+  },
+  {
+    "id": "node/7511120041",
+    "category": "amenity:hospital",
+    "name": "G M Hospital",
+    "lon": 78.070761,
+    "lat": 27.104326
+  },
+  {
+    "id": "node/7511120042",
+    "category": "amenity:hospital",
+    "name": "ESI Hospital, Chipitola",
+    "lon": 78.048073,
+    "lat": 27.159339
+  },
+  {
+    "id": "node/7511120046",
+    "category": "amenity:hospital",
+    "name": "G B Hospital",
+    "lon": 78.044796,
+    "lat": 27.139479
+  },
+  {
+    "id": "node/7511120052",
+    "category": "amenity:hospital",
+    "name": "R M Hospital",
+    "lon": 78.036717,
+    "lat": 27.148418
+  },
+  {
+    "id": "node/7511120058",
+    "category": "amenity:hospital",
+    "name": "Public Welfare Hospital",
+    "lon": 78.043529,
+    "lat": 27.146193
+  },
+  {
+    "id": "node/7511120059",
+    "category": "amenity:hospital",
+    "name": "Kailash Hospital",
+    "lon": 78.020032,
+    "lat": 27.124869
+  },
+  {
+    "id": "node/7511120060",
+    "category": "amenity:hospital",
+    "name": "Pengoria Hospital",
+    "lon": 78.03432,
+    "lat": 27.153423
+  },
+  {
+    "id": "node/7511120063",
+    "category": "amenity:hospital",
+    "name": "R J Hospital",
+    "lon": 78.037811,
+    "lat": 27.150023
+  },
+  {
+    "id": "node/7511120064",
+    "category": "amenity:hospital",
+    "name": "Shree Dharamroop Hospital",
+    "lon": 78.017865,
+    "lat": 27.120415
+  },
+  {
+    "id": "node/7511120065",
+    "category": "amenity:hospital",
+    "name": "Radhika Hospital",
+    "lon": 78.019866,
+    "lat": 27.124116
+  },
+  {
+    "id": "node/7511120075",
+    "category": "amenity:hospital",
+    "name": "Dr. I. A. Khan Modern Hospital",
+    "lon": 78.035403,
+    "lat": 27.160166
+  },
+  {
+    "id": "node/7511120076",
+    "category": "amenity:hospital",
+    "name": "Dr. Harendra Mohaniya Child Hospital",
+    "lon": 78.037774,
+    "lat": 27.14942
+  },
+  {
+    "id": "node/7511120077",
+    "category": "amenity:hospital",
+    "name": "Kamala Devi Hospital",
+    "lon": 78.045049,
+    "lat": 27.136768
+  },
+  {
+    "id": "node/7511120081",
+    "category": "amenity:hospital",
+    "name": "Shanti Ved Hospital",
+    "lon": 78.018881,
+    "lat": 27.203984
+  },
+  {
+    "id": "node/7511120098",
+    "category": "amenity:hospital",
+    "name": "Garima Hospital and Maternity Centre",
+    "lon": 78.037621,
+    "lat": 27.152518
+  },
+  {
+    "id": "node/7511120109",
+    "category": "amenity:hospital",
+    "name": "G.R. Hospital & Research Centre",
+    "lon": 78.052569,
+    "lat": 27.12984
+  },
+  {
+    "id": "node/7511120126",
+    "category": "amenity:hospital",
+    "name": "Kailash Kant Hospital",
+    "lon": 78.037777,
+    "lat": 27.149656
+  },
+  {
+    "id": "node/7511120127",
+    "category": "amenity:hospital",
+    "name": "Jai Narayan Hospital",
+    "lon": 78.021311,
+    "lat": 27.119285
+  },
+  {
+    "id": "node/8277106452",
+    "category": "amenity:clinic",
+    "name": "Dr. Abhay Goyal's SKOP center",
+    "lon": 78.020408,
+    "lat": 27.21469
+  },
+  {
+    "id": "node/8973692763",
+    "category": "amenity:clinic",
+    "name": "NRS Arthritis and Rheumatology Medicare clinic",
+    "lon": 78.050273,
+    "lat": 27.135213
+  },
+  {
+    "id": "node/10902115957",
+    "category": "amenity:hospital",
+    "name": "Vedant Hospital",
+    "lon": 78.03785,
+    "lat": 27.151203
+  },
+  {
+    "id": "node/11399991669",
+    "category": "amenity:school",
+    "name": "John's Marry School",
+    "lon": 78.042569,
+    "lat": 27.204335
+  },
+  {
+    "id": "node/11400975369",
+    "category": "amenity:school",
+    "name": "John's Marry School",
+    "lon": 78.042649,
+    "lat": 27.204775
+  },
+  {
+    "id": "node/11400986569",
+    "category": "amenity:school",
+    "name": "Saraswati Shishu Mandir",
+    "lon": 78.020651,
+    "lat": 27.213927
+  },
+  {
+    "id": "node/11403347069",
+    "category": "amenity:school",
+    "name": "Ace Concept Classes",
+    "lon": 78.052119,
+    "lat": 27.205943
+  },
+  {
+    "id": "node/11435399869",
+    "category": "amenity:hospital",
+    "name": "Homeo Clinic",
+    "lon": 78.020075,
+    "lat": 27.217653
+  },
+  {
+    "id": "node/11694338220",
+    "category": "amenity:pharmacy",
+    "name": "Dev Pharmacy",
+    "lon": 78.016772,
+    "lat": 27.222999
+  },
+  {
+    "id": "node/11694522601",
+    "category": "amenity:hospital",
+    "name": "Satyam Hospital",
+    "lon": 78.018215,
+    "lat": 27.215355
+  },
+  {
+    "id": "node/11694522604",
+    "category": "amenity:police",
+    "name": "Kamla Nagar Police Choki",
+    "lon": 78.017365,
+    "lat": 27.211733
+  },
+  {
+    "id": "node/11694522605",
+    "category": "amenity:doctors",
+    "name": "Arihant Hospital",
+    "lon": 78.01708,
+    "lat": 27.210731
+  },
+  {
+    "id": "node/12351360511",
+    "category": "amenity:police",
+    "name": "amenity:police",
+    "lon": 78.041343,
+    "lat": 27.168983
+  },
+  {
+    "id": "node/12351360516",
+    "category": "amenity:school",
+    "name": "St. Merry",
+    "lon": 78.044586,
+    "lat": 27.167483
+  },
+  {
+    "id": "node/12351376610",
+    "category": "amenity:pharmacy",
+    "name": "amenity:pharmacy",
+    "lon": 78.043684,
+    "lat": 27.165376
+  },
+  {
+    "id": "node/12357927601",
+    "category": "amenity:hospital",
+    "name": "Mahajan",
+    "lon": 78.018705,
+    "lat": 27.167464
+  },
+  {
+    "id": "node/12593113330",
+    "category": "amenity:school",
+    "name": "Vivekanand public school",
+    "lon": 78.016199,
+    "lat": 27.144402
+  },
+  {
+    "id": "node/12645361692",
+    "category": "amenity:police",
+    "name": "Saheed Nagar Police Station",
+    "lon": 78.037357,
+    "lat": 27.148668
+  },
+  {
+    "id": "node/12647696346",
+    "category": "amenity:school",
+    "name": "Gyan Bharti Girls Inter College",
+    "lon": 78.033586,
+    "lat": 27.148579
+  },
+  {
+    "id": "node/12647705369",
+    "category": "amenity:school",
+    "name": "Indian Era Public School",
+    "lon": 78.041655,
+    "lat": 27.135912
+  },
+  {
+    "id": "node/12647737022",
+    "category": "amenity:school",
+    "name": "Raj Inter College",
+    "lon": 78.040909,
+    "lat": 27.135635
+  },
+  {
+    "id": "node/12749054818",
+    "category": "amenity:police",
+    "name": "amenity:police",
+    "lon": 78.017948,
+    "lat": 27.185793
+  },
+  {
+    "id": "way/259792118",
+    "category": "amenity:school",
+    "name": "John Milton Public School",
+    "lon": 78.049452,
+    "lat": 27.145048
+  },
+  {
+    "id": "way/303165616",
+    "category": "amenity:school",
+    "name": "st. columbas public school ground",
+    "lon": 78.020324,
+    "lat": 27.22678
+  },
+  {
+    "id": "way/303335566",
+    "category": "amenity:school",
+    "name": "prelude public school",
+    "lon": 78.019424,
+    "lat": 27.237144
+  },
+  {
+    "id": "way/303428710",
+    "category": "amenity:college",
+    "name": "R B college mudi crossing",
+    "lon": 78.080866,
+    "lat": 27.280818
+  },
+  {
+    "id": "way/303430386",
+    "category": "amenity:school",
+    "name": "Saraswati Vidya Mandir",
+    "lon": 78.020651,
+    "lat": 27.21339
+  },
+  {
+    "id": "way/303446917",
+    "category": "amenity:college",
+    "name": "G.I.T.I. Balkeshwar, Agra",
+    "lon": 78.031486,
+    "lat": 27.210001
+  },
+  {
+    "id": "way/303577286",
+    "category": "amenity:college",
+    "name": "s.s.d.girls inter college",
+    "lon": 78.027431,
+    "lat": 27.209956
+  },
+  {
+    "id": "way/303577724",
+    "category": "amenity:hospital",
+    "name": "amenity:hospital",
+    "lon": 78.025394,
+    "lat": 27.214586
+  },
+  {
+    "id": "way/303579070",
+    "category": "amenity:hospital",
+    "name": "bm hospital",
+    "lon": 78.025398,
+    "lat": 27.212208
+  },
+  {
+    "id": "way/303580960",
+    "category": "amenity:college",
+    "name": "Gopal singh inter college",
+    "lon": 78.083911,
+    "lat": 27.283768
+  },
+  {
+    "id": "way/303581236",
+    "category": "amenity:college",
+    "name": "santram degree college",
+    "lon": 78.029801,
+    "lat": 27.209254
+  },
+  {
+    "id": "way/304764716",
+    "category": "amenity:college",
+    "name": "amit memorial inter college",
+    "lon": 78.079368,
+    "lat": 27.282477
+  },
+  {
+    "id": "way/304764781",
+    "category": "amenity:police",
+    "name": "police chauki",
+    "lon": 78.082461,
+    "lat": 27.283366
+  },
+  {
+    "id": "way/304938438",
+    "category": "amenity:college",
+    "name": "Ram Swaroop Singhal Girls Inter College",
+    "lon": 78.016644,
+    "lat": 27.182941
+  },
+  {
+    "id": "way/305103477",
+    "category": "amenity:school",
+    "name": "St. George's school Unit 1",
+    "lon": 78.016715,
+    "lat": 27.165453
+  },
+  {
+    "id": "way/305103699",
+    "category": "amenity:school",
+    "name": "b.d.jain",
+    "lon": 78.018499,
+    "lat": 27.161017
+  },
+  {
+    "id": "way/305410169",
+    "category": "amenity:school",
+    "name": "Little Angel's School",
+    "lon": 78.049779,
+    "lat": 27.207196
+  },
+  {
+    "id": "way/308225758",
+    "category": "amenity:college",
+    "name": "Jagdamba Digree, College",
+    "lon": 78.037018,
+    "lat": 27.224374
+  },
+  {
+    "id": "way/767634595",
+    "category": "amenity:hospital",
+    "name": "PHC Baroli Ahir",
+    "lon": 78.059328,
+    "lat": 27.121021
+  },
+  {
+    "id": "way/892920353",
+    "category": "amenity:school",
+    "name": "St. Andrews Public School",
+    "lon": 78.061666,
+    "lat": 27.116715
+  }
+]

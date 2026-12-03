@@ -14,12 +14,15 @@ import math
 from pathlib import Path
 
 import numpy as np
+from scipy.ndimage import gaussian_filter
 from scipy.stats import rankdata
 from sklearn.ensemble import RandomForestClassifier
 from sklearn.metrics import average_precision_score, roc_auc_score
+import lightgbm as lgb
+import xgboost as xgb
 
 from analysis.geo_io import area_limited_recall, read_geotiff
-from analysis.hand_and_tributaries import _load_reach_terrain
+from analysis.hand_and_tributaries import _load_reach_terrain, extract_portable_features
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -59,16 +62,19 @@ def run_stage_hybrid_benchmark() -> dict:
     reaches = ["agra", "bateshwar", "etawah", "auraiya", "kalpi", "hamirpur"]
     terrains = {r: _load_reach_terrain(r) for r in reaches}
 
-    # Build base feature matrices & labels for each episode
+    # Build base & 11-feature portable morphometric matrices for each episode
     ep_cache = []
+    port_grids = {r: extract_portable_features(terrains[r]) for r in reaches}
     for reach, ep, rise, mask_path in EPISODES:
         tr = terrains[reach]
+        Xp_grid = port_grids[reach]
         labels = read_geotiff(mask_path, as_float=False)["array"]
         v = (
             np.isfinite(tr["hand_river"])
             & np.isfinite(tr["hand_d8"])
             & np.isfinite(tr["dist_full_rivers"])
             & np.isfinite(tr["slope"])
+            & np.isfinite(Xp_grid).all(axis=-1)
             & np.isin(labels, [0, 1])
         )
         X = np.column_stack([
@@ -77,6 +83,7 @@ def run_stage_hybrid_benchmark() -> dict:
             np.log1p(np.maximum(tr["dist_full_rivers"][v], 0.0)),
             np.log1p(np.maximum(tr["slope"][v], 0.0)),
         ])
+        Xp = Xp_grid[v]
         y = (labels[v] == 1).astype(int)
         bank_rank = _pct_rank(-tr["dist_full_rivers"][v])
         yam_rank = _pct_rank(-tr["yamuna_dist"][v])
@@ -84,23 +91,32 @@ def run_stage_hybrid_benchmark() -> dict:
             "reach": reach,
             "episode": ep,
             "rise": rise,
+            "shape": tr["shape"],
+            "valid_mask": v,
             "area": tr["cell_area_km2"],
             "X": X,
+            "Xp": Xp,
             "y": y,
             "bank_rank": bank_rank,
             "yam_rank": yam_rank,
         })
 
-    # Pre-train Agra July 2023 model (used for non-Agra reaches, plus LORO multi-reach model!)
+    # Pre-train Agra July 2023 models (4-feat RF + 11-feat Portable Morphometry Ensemble)
     agra_tr = [e for e in ep_cache if e["reach"] == "agra" and e["episode"] == "July 2023"][0]
     rf_agra = RandomForestClassifier(**rf_params, class_weight="balanced", random_state=seed, n_jobs=-1)
     rf_agra.fit(agra_tr["X"], agra_tr["y"])
 
-    # Also train Leave-One-Reach-Out (LORO) multi-reach HAND RF models (sampled 8:1 per reach-episode to balance)
+    pw_ag = float((agra_tr["y"] == 0).sum() / max(agra_tr["y"].sum(), 1))
+    rf_port_ag = RandomForestClassifier(n_estimators=100, max_depth=12, class_weight="balanced", random_state=seed, n_jobs=-1).fit(agra_tr["Xp"], agra_tr["y"])
+    lgb_port_ag = lgb.LGBMClassifier(n_estimators=200, learning_rate=0.04, num_leaves=24, min_child_samples=50, scale_pos_weight=pw_ag, subsample=0.8, colsample_bytree=0.8, random_state=seed, n_jobs=-1, verbose=-1).fit(agra_tr["Xp"], agra_tr["y"])
+    xgb_port_ag = xgb.XGBClassifier(n_estimators=200, learning_rate=0.04, max_depth=5, min_child_weight=20, scale_pos_weight=pw_ag, subsample=0.8, colsample_bytree=0.8, random_state=seed, n_jobs=-1, eval_metric="logloss").fit(agra_tr["Xp"], agra_tr["y"])
+
+    # Train Leave-One-Reach-Out (LORO) models (8:1 sampling per reach-episode)
     rng = np.random.default_rng(seed)
     loro_models = {}
+    loro_port_models = {}
     for held_reach in reaches:
-        Xs, ys = [], []
+        Xs, Xps, ys = [], [], []
         for e in ep_cache:
             if e["reach"] == held_reach:
                 continue
@@ -109,31 +125,62 @@ def run_stage_hybrid_benchmark() -> dict:
             n_neg = min(len(neg_i), max(len(pos_i) * 8, 500))
             sel = np.concatenate([pos_i, rng.choice(neg_i, size=n_neg, replace=False)])
             Xs.append(e["X"][sel])
+            Xps.append(e["Xp"][sel])
             ys.append(e["y"][sel])
+        y_stack = np.concatenate(ys)
+        Xp_stack = np.vstack(Xps)
+        pw_l = float((y_stack == 0).sum() / max(y_stack.sum(), 1))
+
         m = RandomForestClassifier(**rf_params, class_weight="balanced", random_state=seed, n_jobs=-1)
-        m.fit(np.vstack(Xs), np.concatenate(ys))
+        m.fit(np.vstack(Xs), y_stack)
         loro_models[held_reach] = m
 
-    # First pass: collect base scores for each episode to allow LORO tuning of (H0, scale) too
+        m_rf = RandomForestClassifier(n_estimators=100, max_depth=12, class_weight="balanced", random_state=seed, n_jobs=-1).fit(Xp_stack, y_stack)
+        m_lgb = lgb.LGBMClassifier(n_estimators=200, learning_rate=0.04, num_leaves=24, min_child_samples=50, scale_pos_weight=pw_l, subsample=0.8, colsample_bytree=0.8, random_state=seed, n_jobs=-1, verbose=-1).fit(Xp_stack, y_stack)
+        m_xgb = xgb.XGBClassifier(n_estimators=200, learning_rate=0.04, max_depth=5, min_child_weight=20, scale_pos_weight=pw_l, subsample=0.8, colsample_bytree=0.8, random_state=seed, n_jobs=-1, eval_metric="logloss").fit(Xp_stack, y_stack)
+        loro_port_models[held_reach] = (m_rf, m_lgb, m_xgb)
+
+    def _smooth_rank(arr: np.ndarray, shape: tuple[int, int], valid_mask: np.ndarray, sigma: float = 0.7) -> np.ndarray:
+        grid = np.zeros(shape, dtype=np.float32)
+        grid[valid_mask] = arr
+        sm = gaussian_filter(grid, sigma=sigma)
+        return _pct_rank(sm[valid_mask])
+
+    # First pass: collect base scores for each episode
     scored_eps = []
     for e in ep_cache:
-        # Strict out-of-reach prediction for terrain RF: LORO model for held-out reach
         rf_loro = loro_models[e["reach"]]
         p_loro = rf_loro.predict_proba(e["X"])[:, 1]
         p_agra = rf_agra.predict_proba(e["X"])[:, 1]
+
+        ens_ag = (_pct_rank(rf_port_ag.predict_proba(e["Xp"])[:, 1]) + _pct_rank(lgb_port_ag.predict_proba(e["Xp"])[:, 1]) + _pct_rank(xgb_port_ag.predict_proba(e["Xp"])[:, 1])) / 3.0
+        l_rf, l_lgb, l_xgb = loro_port_models[e["reach"]]
+        ens_loro = (_pct_rank(l_rf.predict_proba(e["Xp"])[:, 1]) + _pct_rank(l_lgb.predict_proba(e["Xp"])[:, 1]) + _pct_rank(l_xgb.predict_proba(e["Xp"])[:, 1])) / 3.0
+
         scored_eps.append({
             **e,
             "loro_rank": _pct_rank(p_loro),
             "agra_rank": _pct_rank(p_agra),
             "p_loro": p_loro,
             "p_agra": p_agra,
+            "ens_ag": ens_ag,
+            "ens_ag_sm_rank": _smooth_rank(ens_ag, e["shape"], e["valid_mask"]),
+            "ens_loro": ens_loro,
+            "ens_loro_sm_rank": _smooth_rank(ens_loro, e["shape"], e["valid_mask"]),
         })
 
     # Tune (H0, scale) via Leave-One-Reach-Out maximizing total 5 km2 hits across training reaches
     grid_h0 = [0.6, 0.8, 1.0, 1.2, 1.5]
     grid_s = [0.15, 0.25, 0.4]
     evaluations = []
-    totals = {"nearest_yamuna": 0, "nearest_full_rivers": 0, "agra_hand_rf": 0, "loro_hand_rf": 0, "hybrid_fixed_gate": 0, "hybrid_loro_gate": 0}
+    totals = {
+        "nearest_yamuna": 0, "nearest_full_rivers": 0,
+        "agra_hand_rf": 0, "loro_hand_rf": 0,
+        "hybrid_fixed_gate": 0, "hybrid_loro_gate": 0,
+        "agra_morph_ensemble": 0, "loro_morph_ensemble": 0,
+        "hybrid_agra_morph_fixed_gate": 0, "hybrid_loro_morph_fixed_gate": 0,
+        "hybrid_loro_morph_loro_gate": 0,
+    }
 
     for e in scored_eps:
         best_cfg = (1.0, 0.25)
@@ -157,6 +204,10 @@ def run_stage_hybrid_benchmark() -> dict:
         s_hybrid_fixed = (1.0 - w_fixed) * e["bank_rank"] + w_fixed * e["loro_rank"]
         s_hybrid_loro = (1.0 - w_loro) * e["bank_rank"] + w_loro * e["loro_rank"]
 
+        s_hyb_ag_morph_fixed = (1.0 - w_fixed) * e["bank_rank"] + w_fixed * e["ens_ag_sm_rank"]
+        s_hyb_loro_morph_fixed = (1.0 - w_fixed) * e["bank_rank"] + w_fixed * e["ens_loro_sm_rank"]
+        s_hyb_loro_morph_loro = (1.0 - w_loro) * e["bank_rank"] + w_loro * e["ens_loro_sm_rank"]
+
         candidates = {
             "nearest_yamuna": e["yam_rank"],
             "nearest_full_rivers": e["bank_rank"],
@@ -164,6 +215,11 @@ def run_stage_hybrid_benchmark() -> dict:
             "loro_hand_rf": e["p_loro"],
             "hybrid_fixed_gate": s_hybrid_fixed,
             "hybrid_loro_gate": s_hybrid_loro,
+            "agra_morph_ensemble": e["ens_ag"],
+            "loro_morph_ensemble": e["ens_loro"],
+            "hybrid_agra_morph_fixed_gate": s_hyb_ag_morph_fixed,
+            "hybrid_loro_morph_fixed_gate": s_hyb_loro_morph_fixed,
+            "hybrid_loro_morph_loro_gate": s_hyb_loro_morph_loro,
         }
         m_out = {}
         for cname, sc_arr in candidates.items():
@@ -197,12 +253,13 @@ def run_stage_hybrid_benchmark() -> dict:
 if __name__ == "__main__":
     res = run_stage_hybrid_benchmark()
     print("Total 5 km2 Hits across all 12 reach-episodes:", res["total_5km2_hits_across_12_events"])
-    print(f"{'Reach':10s} | {'Episode':11s} | {'Rise':6s} | {'GateW':5s} | {'NearFull':8s} | {'AgraHAND':8s} | {'LOROHAND':8s} | {'HybFixed':8s} | {'HybLORO':8s}")
-    print("-" * 92)
+    print(f"{'Reach':10s} | {'Episode':11s} | {'Rise':6s} | {'GateW':5s} | {'NearFull':8s} | {'AgraHAND':8s} | {'HybFixed':8s} | {'AgMorph':8s} | {'HybAgMrp':8s} | {'HybLoroM':8s}")
+    print("-" * 112)
     for ev in res["evaluations"]:
         m = ev["models"]
         print(
             f"{ev['reach']:10s} | {ev['episode']:11s} | {ev['gauge_rise_m']:+5.2f}m | {ev['fixed_gate_terrain_weight']:.2f}  | "
             f"{m['nearest_full_rivers']['hits_5km2']:8d} | {m['agra_hand_rf']['hits_5km2']:8d} | "
-            f"{m['loro_hand_rf']['hits_5km2']:8d} | {m['hybrid_fixed_gate']['hits_5km2']:8d} | {m['hybrid_loro_gate']['hits_5km2']:8d}"
+            f"{m['hybrid_fixed_gate']['hits_5km2']:8d} | {m['agra_morph_ensemble']['hits_5km2']:8d} | "
+            f"{m['hybrid_agra_morph_fixed_gate']['hits_5km2']:8d} | {m['hybrid_loro_morph_fixed_gate']['hits_5km2']:8d}"
         )

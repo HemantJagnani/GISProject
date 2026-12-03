@@ -1,5 +1,5 @@
 {
-  "checked_at_ist": "2026-12-03T18:47:17.429739+05:30",
+  "checked_at_ist": "2026-12-03T20:12:30.626163+05:30",
   "rise_trigger_threshold_m": 0.5,
   "stations": {
     "agra": {
@@ -21,9 +21,10 @@
       "priority_5km2_export": {
         "flagged_cells": 5555,
         "flagged_km2": 4.9995,
-        "geojson_blocks": 813,
+        "geojson_blocks": 817,
         "path": "exposure\\priority_5km2_agra.geojson",
-        "stage_gate_terrain_weight": 0.0082
+        "stage_gate_terrain_weight": 0.0082,
+        "model": "stage_hybrid_portable_morph_ensemble"
       }
     },
     "bateshwar": {
@@ -43,11 +44,12 @@
       "alert_status": "NORMAL",
       "recent_sentinel1_passes": [],
       "priority_5km2_export": {
-        "flagged_cells": 5641,
-        "flagged_km2": 5.0769,
-        "geojson_blocks": 1058,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "geojson_blocks": 1046,
         "path": "exposure\\priority_5km2_bateshwar.geojson",
-        "stage_gate_terrain_weight": 0.0166
+        "stage_gate_terrain_weight": 0.0166,
+        "model": "stage_hybrid_portable_morph_ensemble"
       }
     },
     "etawah": {
@@ -67,11 +69,12 @@
       "alert_status": "NORMAL",
       "recent_sentinel1_passes": [],
       "priority_5km2_export": {
-        "flagged_cells": 5758,
-        "flagged_km2": 5.1822,
-        "geojson_blocks": 968,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "geojson_blocks": 962,
         "path": "exposure\\priority_5km2_etawah.geojson",
-        "stage_gate_terrain_weight": 0.021
+        "stage_gate_terrain_weight": 0.021,
+        "model": "stage_hybrid_portable_morph_ensemble"
       }
     },
     "auraiya": {
@@ -91,11 +94,12 @@
       "alert_status": "NORMAL",
       "recent_sentinel1_passes": [],
       "priority_5km2_export": {
-        "flagged_cells": 5572,
-        "flagged_km2": 5.0148,
-        "geojson_blocks": 748,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "geojson_blocks": 737,
         "path": "exposure\\priority_5km2_auraiya.geojson",
-        "stage_gate_terrain_weight": 0.016
+        "stage_gate_terrain_weight": 0.016,
+        "model": "stage_hybrid_portable_morph_ensemble"
       }
     },
     "kalpi": {
@@ -115,11 +119,12 @@
       "alert_status": "NORMAL",
       "recent_sentinel1_passes": [],
       "priority_5km2_export": {
-        "flagged_cells": 5556,
-        "flagged_km2": 5.0004,
-        "geojson_blocks": 720,
+        "flagged_cells": 5555,
+        "flagged_km2": 4.9995,
+        "geojson_blocks": 724,
         "path": "exposure\\priority_5km2_kalpi.geojson",
-        "stage_gate_terrain_weight": 0.0142
+        "stage_gate_terrain_weight": 0.0142,
+        "model": "stage_hybrid_portable_morph_ensemble"
       }
     },
     "hamirpur": {
@@ -143,7 +148,8 @@
         "flagged_km2": 4.9995,
         "geojson_blocks": 1029,
         "path": "exposure\\priority_5km2_hamirpur.geojson",
-        "stage_gate_terrain_weight": 0.0154
+        "stage_gate_terrain_weight": 0.0154,
+        "model": "stage_hybrid_portable_morph_ensemble"
       }
     }
   }

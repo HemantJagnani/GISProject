@@ -14,11 +14,14 @@ from pathlib import Path
 
 import numpy as np
 import requests
+from scipy.ndimage import gaussian_filter
 from scipy.stats import rankdata
 from sklearn.ensemble import RandomForestClassifier
+import lightgbm as lgb
+import xgboost as xgb
 
 from analysis.geo_io import utm44n_to_wgs84
-from analysis.hand_and_tributaries import _load_reach_terrain
+from analysis.hand_and_tributaries import _load_reach_terrain, extract_portable_features, pct_rank
 from analysis.stage_hybrid_model import logistic_gate
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -158,15 +161,21 @@ def run_monitor(rise_trigger_m: float = 0.5, query_asf: bool = True, export_prio
     from analysis.geo_io import read_geotiff
 
     settings = json.loads((ROOT / "analysis/model-settings.json").read_text())
-    # Train portable Agra HAND RF once if exporting priority GeoJSONs
-    rf_hand = None
+    # Train portable Agra Morphometry Ensemble (RF + LightGBM + XGBoost) once if exporting priority GeoJSONs
+    ens_models = None
     if export_priority:
         t_agra = _load_reach_terrain("agra")
         y_agra = read_geotiff(ROOT / "pilot-data/agra-possible-new-water.tif", as_float=False)["array"]
-        v = np.isfinite(t_agra["hand_river"]) & np.isfinite(t_agra["hand_d8"]) & np.isfinite(t_agra["dist_full_rivers"]) & np.isfinite(t_agra["slope"]) & np.isin(y_agra, [0, 1])
-        X_tr = np.column_stack([t_agra["hand_river"][v], t_agra["hand_d8"][v], np.log1p(np.maximum(t_agra["dist_full_rivers"][v], 0)), np.log1p(np.maximum(t_agra["slope"][v], 0))])
-        rf_hand = RandomForestClassifier(**settings["random_forest"], class_weight="balanced", random_state=settings["seed"], n_jobs=-1)
-        rf_hand.fit(X_tr, (y_agra[v] == 1).astype(int))
+        X_ag_grid = extract_portable_features(t_agra)
+        v = np.isfinite(X_ag_grid).all(axis=-1) & np.isin(y_agra, [0, 1])
+        X_tr = X_ag_grid[v]
+        y_tr = (y_agra[v] == 1).astype(int)
+        pw = float((y_tr == 0).sum() / max(y_tr.sum(), 1))
+        seed = settings["seed"]
+        m_rf = RandomForestClassifier(n_estimators=100, max_depth=12, class_weight="balanced", random_state=seed, n_jobs=-1).fit(X_tr, y_tr)
+        m_lgb = lgb.LGBMClassifier(n_estimators=200, learning_rate=0.04, num_leaves=24, min_child_samples=50, scale_pos_weight=pw, subsample=0.8, colsample_bytree=0.8, random_state=seed, n_jobs=-1, verbose=-1).fit(X_tr, y_tr)
+        m_xgb = xgb.XGBClassifier(n_estimators=200, learning_rate=0.04, max_depth=5, min_child_weight=20, scale_pos_weight=pw, subsample=0.8, colsample_bytree=0.8, random_state=seed, n_jobs=-1, eval_metric="logloss").fit(X_tr, y_tr)
+        ens_models = (m_rf, m_lgb, m_xgb)
 
     report = {
         "checked_at_ist": datetime.now(IST).isoformat(),
@@ -201,20 +210,25 @@ def run_monitor(rise_trigger_m: float = 0.5, query_asf: bool = True, export_prio
                 asf_scenes = [{"error": str(exc)}]
 
         priority_export = None
-        if export_priority and rf_hand is not None:
+        if export_priority and ens_models is not None:
             tr = _load_reach_terrain(reach)
             h, w = tr["shape"]
-            v = np.isfinite(tr["hand_river"]) & np.isfinite(tr["hand_d8"]) & np.isfinite(tr["dist_full_rivers"]) & np.isfinite(tr["slope"])
-            X_r = np.column_stack([tr["hand_river"][v], tr["hand_d8"][v], np.log1p(np.maximum(tr["dist_full_rivers"][v], 0)), np.log1p(np.maximum(tr["slope"][v], 0))])
-            rf_p = rf_hand.predict_proba(X_r)[:, 1]
-            rf_rank = (rankdata(rf_p) - 1.0) / max(len(rf_p) - 1.0, 1.0)
-            bank_rank = (rankdata(-tr["dist_full_rivers"][v]) - 1.0) / max(len(rf_p) - 1.0, 1.0)
+            X_r_grid = extract_portable_features(tr)
+            v = np.isfinite(X_r_grid).all(axis=-1)
+            X_r = X_r_grid[v]
+            m_rf, m_lgb, m_xgb = ens_models
+            ens_v = (pct_rank(m_rf.predict_proba(X_r)[:, 1]) + pct_rank(m_lgb.predict_proba(X_r)[:, 1]) + pct_rank(m_xgb.predict_proba(X_r)[:, 1])) / 3.0
+            ens_grid = np.zeros((h, w), dtype=np.float32)
+            ens_grid[v] = ens_v
+            rf_rank = pct_rank(gaussian_filter(ens_grid, sigma=0.7)[v])
+            bank_rank = pct_rank(-tr["dist_full_rivers"][v])
             gate_w = logistic_gate(max_rise, h0=1.0, scale=0.25)
             comb = np.full((h, w), np.nan, dtype=np.float32)
             comb[v] = (1.0 - gate_w) * bank_rank + gate_w * rf_rank
             out_gj = ROOT / "exposure" / f"priority_5km2_{reach}.geojson"
             priority_export = export_top_5km2_priority_geojson(reach, tr, comb, out_gj, 5.0)
             priority_export["stage_gate_terrain_weight"] = round(gate_w, 4)
+            priority_export["model"] = "stage_hybrid_portable_morph_ensemble"
 
         report["stations"][reach] = {
             "station_code": cfg["station"],

@@ -4,12 +4,221 @@
   "population_estimation_basis": "ESA WorldCover Class 50 Built-up proxy (65.0 persons/ha; uncalibrated scenario)",
   "reaches": {
     "agra": {
-      "total_osm_facilities": 0,
-      "facility_categories": {},
+      "total_osm_facilities": 120,
+      "facility_categories": {
+        "amenity:police": 6,
+        "amenity:hospital": 74,
+        "amenity:school": 19,
+        "amenity:pharmacy": 4,
+        "amenity:clinic": 7,
+        "amenity:doctors": 2,
+        "amenity:college": 8
+      },
       "facilities_in_sar_2023": 0,
       "facilities_in_top_5km2_rf": 0,
-      "facilities_in_ahp_high_risk": 0,
-      "sample_exposed_facilities": [],
+      "facilities_in_ahp_high_risk": 23,
+      "sample_exposed_facilities": [
+        {
+          "id": "node/1669045647",
+          "category": "amenity:police",
+          "name": "Jeoni Mandi Police Station",
+          "lon": 78.024886,
+          "lat": 27.197098,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/3077874325",
+          "category": "amenity:hospital",
+          "name": "Vishwani Hospital",
+          "lon": 78.02253,
+          "lat": 27.209635,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/3079660909",
+          "category": "amenity:hospital",
+          "name": "amret shri hospitel at tej nager crosing",
+          "lon": 78.025322,
+          "lat": 27.214551,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/3092637211",
+          "category": "amenity:hospital",
+          "name": "amenity:hospital",
+          "lon": 78.042659,
+          "lat": 27.202952,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/3101539653",
+          "category": "amenity:hospital",
+          "name": "wel fare",
+          "lon": 78.061434,
+          "lat": 27.213822,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/3763711729",
+          "category": "amenity:hospital",
+          "name": "sanjeevni hospital",
+          "lon": 78.042091,
+          "lat": 27.202744,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/4582476290",
+          "category": "amenity:school",
+          "name": "Kids paradise play school",
+          "lon": 78.031693,
+          "lat": 27.213741,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/7020560266",
+          "category": "amenity:hospital",
+          "name": "Vivekanand Hospital, Agra",
+          "lon": 78.030644,
+          "lat": 27.214551,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/7020925902",
+          "category": "amenity:hospital",
+          "name": "Sadana Fracture and Medical Centre",
+          "lon": 78.039278,
+          "lat": 27.201815,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/7027683496",
+          "category": "amenity:hospital",
+          "name": "B. M Hospital",
+          "lon": 78.025047,
+          "lat": 27.212232,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/7031997853",
+          "category": "amenity:hospital",
+          "name": "Amarnath Hospital",
+          "lon": 78.050977,
+          "lat": 27.205994,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/7034817274",
+          "category": "amenity:hospital",
+          "name": "Sarang Children Hospital",
+          "lon": 78.025884,
+          "lat": 27.212176,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/7511120042",
+          "category": "amenity:hospital",
+          "name": "ESI Hospital, Chipitola",
+          "lon": 78.048073,
+          "lat": 27.159339,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/8277106452",
+          "category": "amenity:clinic",
+          "name": "Dr. Abhay Goyal's SKOP center",
+          "lon": 78.020408,
+          "lat": 27.21469,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/11403347069",
+          "category": "amenity:school",
+          "name": "Ace Concept Classes",
+          "lon": 78.052119,
+          "lat": 27.205943,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/11694522601",
+          "category": "amenity:hospital",
+          "name": "Satyam Hospital",
+          "lon": 78.018215,
+          "lat": 27.215355,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/11694522604",
+          "category": "amenity:police",
+          "name": "Kamla Nagar Police Choki",
+          "lon": 78.017365,
+          "lat": 27.211733,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "node/12351360511",
+          "category": "amenity:police",
+          "name": "amenity:police",
+          "lon": 78.041343,
+          "lat": 27.168983,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "way/303165616",
+          "category": "amenity:school",
+          "name": "st. columbas public school ground",
+          "lon": 78.020324,
+          "lat": 27.22678,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        },
+        {
+          "id": "way/303446917",
+          "category": "amenity:college",
+          "name": "G.I.T.I. Balkeshwar, Agra",
+          "lon": 78.031486,
+          "lat": 27.210001,
+          "sar_2023_hit": false,
+          "top_5km2_rf_hit": false,
+          "ahp_high_risk": true
+        }
+      ],
       "builtup_population_proxy": {
         "total_builtup_ha": 5152.32,
         "sar_2023_flooded_builtup_ha": 0.27,

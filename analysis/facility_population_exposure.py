@@ -9,8 +9,9 @@ Combines:
 """
 from __future__ import annotations
 
+import argparse
 import json
-import xml.etree.ElementTree as ET
+import time
 from pathlib import Path
 
 import numpy as np
@@ -19,6 +20,12 @@ import requests
 from analysis.geo_io import read_geotiff, wgs84_to_utm44n
 
 ROOT = Path(__file__).resolve().parents[1]
+
+OVERPASS_ENDPOINTS = (
+    "https://overpass-api.de/api/interpreter",
+    "https://overpass.kumi.systems/api/interpreter",
+    "https://lz4.overpass-api.de/api/interpreter",
+)
 
 FACILITY_KEYS = {
     "amenity": {"hospital", "clinic", "doctors", "pharmacy", "school", "college", "university", "police", "fire_station", "shelter", "community_centre", "townhall"},
@@ -36,41 +43,72 @@ REACH_WINDOWS = {
 }
 
 
-def fetch_osm_facilities(reach: str, bounds: list[float], cache_path: Path) -> list[dict]:
-    """Fetch critical facilities from OpenStreetMap v0.6 API (with local cache)."""
-    if cache_path.exists():
-        return json.loads(cache_path.read_text(encoding="utf-8"))
+def fetch_osm_facilities(reach: str, bounds: list[float], cache_path: Path, refresh: bool = False) -> list[dict]:
+    """Fetch critical facilities from OpenStreetMap Overpass API (`out center tags;`) with local cache."""
+    if not refresh and cache_path.exists():
+        cached = json.loads(cache_path.read_text(encoding="utf-8"))
+        # Reuse valid caches (including genuinely empty rural bboxes `[]`) unless an error was recorded
+        if isinstance(cached, list) and not any("error" in item for item in cached):
+            return cached
 
     w, s, e, n = bounds
-    url = f"https://api.openstreetmap.org/api/0.6/map?bbox={w:.4f},{s:.4f},{e:.4f},{n:.4f}"
-    facilities = []
-    try:
-        resp = requests.get(url, headers={"User-Agent": "LowerYamunaFloodAnalysis/1.0"}, timeout=35)
-        resp.raise_for_status()
-        root_xml = ET.fromstring(resp.content)
-        nodes = {}
-        for nd in root_xml.findall("node"):
-            nid = nd.get("id")
-            lon, lat = float(nd.get("lon")), float(nd.get("lat"))
-            nodes[nid] = (lon, lat)
-            tags = {t.get("k"): t.get("v") for t in nd.findall("tag")}
-            cat = _match_facility_tag(tags)
-            if cat:
-                facilities.append({"id": f"node/{nid}", "category": cat, "name": tags.get("name") or tags.get("name:en") or cat, "lon": lon, "lat": lat})
-        for way in root_xml.findall("way"):
-            tags = {t.get("k"): t.get("v") for t in way.findall("tag")}
-            cat = _match_facility_tag(tags)
-            if cat:
-                pts = [nodes[nd.get("ref")] for nd in way.findall("nd") if nd.get("ref") in nodes]
-                if pts:
-                    lon = sum(p[0] for p in pts) / len(pts)
-                    lat = sum(p[1] for p in pts) / len(pts)
-                    facilities.append({"id": f"way/{way.get('id')}", "category": cat, "name": tags.get("name") or tags.get("name:en") or cat, "lon": round(lon, 6), "lat": round(lat, 6)})
-        cache_path.parent.mkdir(parents=True, exist_ok=True)
-        cache_path.write_text(json.dumps(facilities, indent=2), encoding="utf-8")
-    except Exception as exc:
-        return [{"error": str(exc)}]
-    return facilities
+    query = (
+        f"[out:json][timeout:30];\n"
+        f"(\n"
+        f'  nwr["amenity"~"^(hospital|clinic|doctors|pharmacy|school|college|university|police|fire_station|shelter|community_centre|townhall)$"]({s:.5f},{w:.5f},{n:.5f},{e:.5f});\n'
+        f'  nwr["emergency"~"^(assembly_point|shelter)$"]({s:.5f},{w:.5f},{n:.5f},{e:.5f});\n'
+        f'  nwr["social_facility"="shelter"]({s:.5f},{w:.5f},{n:.5f},{e:.5f});\n'
+        f");\n"
+        f"out center tags;"
+    )
+
+    last_err = None
+    for endpoint in OVERPASS_ENDPOINTS:
+        try:
+            resp = requests.post(
+                endpoint,
+                data={"data": query},
+                headers={"User-Agent": "LowerYamunaFloodAnalysis/2.0"},
+                timeout=15,
+            )
+            resp.raise_for_status()
+            payload = resp.json()
+            facilities = []
+            seen_ids = set()
+            for el in payload.get("elements", []):
+                eid = f"{el.get('type')}/{el.get('id')}"
+                if eid in seen_ids:
+                    continue
+                tags = el.get("tags", {})
+                cat = _match_facility_tag(tags)
+                if not cat:
+                    continue
+                lon = el.get("lon")
+                lat = el.get("lat")
+                if lon is None or lat is None:
+                    center = el.get("center") or {}
+                    lon = center.get("lon")
+                    lat = center.get("lat")
+                if lon is None or lat is None:
+                    continue
+                seen_ids.add(eid)
+                facilities.append({
+                    "id": eid,
+                    "category": cat,
+                    "name": tags.get("name") or tags.get("name:en") or cat,
+                    "lon": round(float(lon), 6),
+                    "lat": round(float(lat), 6),
+                })
+            cache_path.parent.mkdir(parents=True, exist_ok=True)
+            cache_path.write_text(json.dumps(facilities, indent=2), encoding="utf-8")
+            return facilities
+        except Exception as exc:
+            last_err = exc
+            time.sleep(1.0)
+
+    if cache_path.exists():
+        return json.loads(cache_path.read_text(encoding="utf-8"))
+    return [{"error": str(last_err)}]
 
 
 def _match_facility_tag(tags: dict) -> str | None:
@@ -81,7 +119,7 @@ def _match_facility_tag(tags: dict) -> str | None:
     return None
 
 
-def evaluate_exposure(fetch_live_osm: bool = True) -> dict:
+def evaluate_exposure(fetch_live_osm: bool = True, refresh_osm: bool = False) -> dict:
     cache_dir = ROOT / "exposure/facilities_cache"
     cache_dir.mkdir(parents=True, exist_ok=True)
     worldpop_dir = ROOT / "regional/worldpop"
@@ -141,9 +179,28 @@ def evaluate_exposure(fetch_live_osm: bool = True) -> dict:
 
         cpath = cache_dir / f"{reach}_facilities.json"
         if fetch_live_osm or cpath.exists():
-            facs = fetch_osm_facilities(reach, cfg["bounds"], cpath)
+            facs = fetch_osm_facilities(reach, cfg["bounds"], cpath, refresh=refresh_osm)
+            if refresh_osm:
+                time.sleep(1.0)
         else:
             facs = []
+
+        # If a reach lacks a dedicated *-terrain-rf-prob.tif (e.g. Etawah), also check priority_5km2_<reach>.geojson blocks
+        prio_path = ROOT / "exposure" / f"priority_5km2_{reach}.geojson"
+        if rf_arr is None and prio_path.exists():
+            prio_gj = json.loads(prio_path.read_text(encoding="utf-8"))
+            for feat in prio_gj.get("features", []):
+                ring = feat.get("geometry", {}).get("coordinates", [[]])[0]
+                if len(ring) >= 4:
+                    lons = [p[0] for p in ring]
+                    lats = [p[1] for p in ring]
+                    ux0, uy0 = wgs84_to_utm44n(min(lons), max(lats))
+                    ux1, uy1 = wgs84_to_utm44n(max(lons), min(lats))
+                    c0 = max(0, int(np.floor((ux0 - x0) / dx)))
+                    c1 = min(w, int(np.ceil((ux1 - x0) / dx)))
+                    r0 = max(0, int(np.floor((uy0 - y0) / dy)))
+                    r1 = min(h, int(np.ceil((uy1 - y0) / dy)))
+                    top5_mask[r0:r1, c0:c1] = True
 
         valid_facs = [f for f in facs if "lon" in f and "lat" in f]
         in_sar = 0
@@ -188,7 +245,11 @@ def evaluate_exposure(fetch_live_osm: bool = True) -> dict:
 
 
 if __name__ == "__main__":
-    res = evaluate_exposure(fetch_live_osm=True)
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--refresh", action="store_true", help="Force re-fetch OSM facilities via Overpass API")
+    parser.add_argument("--offline", action="store_true", help="Use cached facilities only")
+    args = parser.parse_args()
+    res = evaluate_exposure(fetch_live_osm=not args.offline, refresh_osm=args.refresh)
     for reach, d in res["reaches"].items():
         bp = d["builtup_population_proxy"]
         pop_str = f"AHP_High_Pop~{bp['est_pop_in_ahp_high_risk_proxy']:,}, Top5_Pop~{bp['est_pop_in_top_5km2_rf_proxy']:,}" if bp else "No WorldCover TIF"

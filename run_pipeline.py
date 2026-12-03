@@ -22,6 +22,8 @@ STAGES = (
     "compute_exposure.py",
     "generate_probe_grids.py",
     "build_all_reaches_map.py",
+    "build_kalpi_response.py",
+    "build_response_queues.py",
     "update_qgis_projects.py",
     "verify_outputs.py"
 )
@@ -52,7 +54,8 @@ if __name__ == "__main__":
         subprocess.run(
             command,
             cwd=ROOT,
-            env={**os.environ, "PYTHONIOENCODING": "utf-8"},
+            env={**os.environ, "PYTHONIOENCODING": "utf-8",
+                 "PYTHONPATH": os.pathsep.join(filter(None, (str(ROOT), os.environ.get("PYTHONPATH"))))},
             check=True
         )
 

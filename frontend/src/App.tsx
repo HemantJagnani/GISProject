@@ -1,152 +1,287 @@
-import { useEffect, useState } from 'react';
-import { AnalyticsPanel } from './components/AnalyticsPanel';
-import { ExposureCard } from './components/ExposureCard';
-import { FloodMap } from './components/FloodMap';
-import { LegendCard } from './components/LegendCard';
-import { PixelProbeCard } from './components/PixelProbeCard';
-import { SidebarControls } from './components/SidebarControls';
-import { TopNavbar } from './components/TopNavbar';
-import { useAtlasManifest, useReachPayload } from './hooks/useFloodData';
-import type { BasemapKey, ModelOverlayKey, ProbeResult, ReachKey } from './types/flood';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { WORKSPACES } from './data/catalog';
+import {
+  useAtlasManifest,
+  useReachPayload,
+  useResearchAtlas,
+  useResponseExercise,
+} from './hooks/useFloodData';
+import type {
+  BasemapKey,
+  ModelOverlayKey,
+  ReachEventData,
+  ReachKey,
+  WorkspaceId,
+} from './types/flood';
+import { AtlasHeader } from './components/shell/AtlasHeader';
+import { StateNotice } from './components/ui/AtlasPrimitives';
+import { OverviewView } from './components/views/OverviewView';
+import { FloodAtlasWorkbench } from './components/views/FloodAtlasWorkbench';
+import { ResearchFindingsView } from './components/views/ResearchFindingsView';
+import { ResponseWorkbench } from './components/views/ResponseWorkbench';
+import { MethodologyView } from './components/views/MethodologyView';
 
 export default function App() {
-  const { manifest, error: manifestErr } = useAtlasManifest();
-  const [currentReach, setCurrentReach] = useState<ReachKey>('kalpi');
-  const { data: reachData, loading, error: reachErr } = useReachPayload(currentReach);
+  const { manifest, error: manifestError } = useAtlasManifest();
+  const { atlas, loading: atlasLoading, error: atlasError } = useResearchAtlas();
 
+  const [activeWorkspace, setActiveWorkspace] = useState<WorkspaceId>('overview');
+  const [currentReach, setCurrentReach] = useState<ReachKey>('kalpi');
   const [currentEvent, setCurrentEvent] = useState<string>('2023');
   const [currentModel, setCurrentModel] = useState<ModelOverlayKey>('morph_ens');
   const [basemap, setBasemap] = useState<BasemapKey>('sat');
-  const [opacity, setOpacity] = useState<number>(0.78);
-  const [layers, setLayers] = useState({
-    sar: true,
-    rivers: true,
-    priority: false,
-    roads: true,
-    facilities: true,
-  });
-  const [stageEnabled, setStageEnabled] = useState<boolean>(false);
-  const [stageIndex, setStageIndex] = useState<number>(1);
-  const [showAnalytics, setShowAnalytics] = useState<boolean>(false);
-  const [probeResult, setProbeResult] = useState<ProbeResult | null>(null);
+  const [episodeNotice, setEpisodeNotice] = useState<string | null>(null);
+
+  const mainRef = useRef<HTMLElement | null>(null);
+
+  const reachesList = useMemo(() => {
+    if (manifest?.reaches?.length) return manifest.reaches;
+    if (atlas?.study_reaches?.length) {
+      return atlas.study_reaches.map((r) => ({
+        key: r.key,
+        shortLabel: r.shortLabel,
+        station: r.station,
+      }));
+    }
+    return [];
+  }, [manifest, atlas]);
 
   useEffect(() => {
-    if (!reachData) return;
-    setCurrentEvent(reachData.default_event);
-    setStageEnabled(false);
-    setProbeResult(null);
-    if (!reachData.overlays[currentModel]) {
+    if (!reachesList.length) return;
+    if (!reachesList.some((r) => r.key === currentReach)) {
+      setCurrentReach(reachesList[0].key);
+    }
+  }, [reachesList, currentReach]);
+
+  const { data: reachPayload, loading: reachLoading, error: reachError } =
+    useReachPayload(currentReach);
+
+  // Maintain valid event mapping during async loads
+  const availableEvents: Record<string, ReachEventData> = useMemo(() => {
+    if (reachPayload?.key === currentReach) {
+      return reachPayload.events;
+    }
+    const stub: Record<string, ReachEventData> = {};
+    if (atlas) {
+      for (const ep of atlas.episodes) {
+        if (ep.reach === currentReach) {
+          stub[ep.event_key] = {
+            label: ep.episode_label,
+            sar_png: '',
+            pos_cells: ep.radar_positive_cells,
+            pos_ha: ep.possible_water_ha,
+            prevalence: ep.prevalence_pct,
+            metrics: null,
+            curves: null,
+          };
+        }
+      }
+    }
+    return stub;
+  }, [reachPayload, atlas, currentReach]);
+
+  const resolvedEvent = useMemo(() => {
+    const keys = Object.keys(availableEvents);
+    if (!keys.length) return currentEvent;
+    if (keys.includes(currentEvent)) return currentEvent;
+    if (reachPayload?.key === currentReach && reachPayload.default_event) {
+      return reachPayload.default_event;
+    }
+    return keys[keys.length - 1];
+  }, [availableEvents, currentEvent, reachPayload, currentReach]);
+
+  useEffect(() => {
+    if (resolvedEvent && resolvedEvent !== currentEvent) {
+      setCurrentEvent(resolvedEvent);
+    }
+  }, [resolvedEvent, currentEvent]);
+
+  // Guard overlay model when switching to a reach lacking AHP or 2D depth
+  useEffect(() => {
+    if (reachPayload?.key !== currentReach) return;
+    if (!reachPayload.overlays[currentModel]) {
       setCurrentModel('morph_ens');
     }
-  }, [reachData]);
+  }, [reachPayload, currentReach, currentModel]);
 
-  const handleToggleLayer = (key: keyof typeof layers) => {
-    setLayers((prev) => ({ ...prev, [key]: !prev[key] }));
-  };
+  const {
+    exercise,
+    loading: exerciseLoading,
+    error: exerciseError,
+  } = useResponseExercise(currentReach, resolvedEvent, activeWorkspace === 'response');
 
-  const handleJumpStage = (targetStageM: number) => {
-    const frames = reachData?.stage_sim?.frames;
-    if (!frames) return;
-    let bestIdx = 0;
-    let bestDiff = 1e9;
-    frames.forEach((fr, idx) => {
-      const d = Math.abs(fr.stage_m - targetStageM);
-      if (d < bestDiff) {
-        bestDiff = d;
-        bestIdx = idx;
+  function handleSelectReach(nextReach: ReachKey, explicitReason?: string) {
+    if (nextReach === currentReach && !explicitReason) return;
+    const prevEventLabel = availableEvents[resolvedEvent]?.label ?? currentEvent;
+    setCurrentReach(nextReach);
+
+    const meta = atlas?.study_reaches.find((r) => r.key === nextReach);
+    if (meta) {
+      if (!meta.event_keys.includes(currentEvent) && meta.event_keys.length > 0) {
+        const fallbackKey = meta.event_keys.includes('2023')
+          ? '2023'
+          : meta.event_keys[meta.event_keys.length - 1];
+        const fallbackLabel =
+          atlas?.episodes.find((e) => e.reach === nextReach && e.event_key === fallbackKey)
+            ?.episode_label ?? fallbackKey;
+        setCurrentEvent(fallbackKey);
+        setEpisodeNotice(
+          `${prevEventLabel} is unavailable for ${meta.shortLabel} — switched to ${fallbackLabel}.`
+        );
+      } else {
+        setEpisodeNotice(explicitReason ?? null);
       }
-    });
-    setStageIndex(bestIdx);
-    setStageEnabled(true);
-  };
 
-  const reachesNav = manifest?.reaches ?? [
-    { key: 'agra', shortLabel: 'Agra', title: 'Agra', station: '001-LYDAGRA' },
-    { key: 'bateshwar', shortLabel: 'Bateshwar', title: 'Bateshwar', station: '033-LYDAGRA' },
-    { key: 'etawah', shortLabel: 'Etawah', title: 'Etawah', station: '002-LYDAGRA' },
-    { key: 'auraiya', shortLabel: 'Auraiya', title: 'Auraiya', station: '005-LYDAGRA' },
-    { key: 'kalpi', shortLabel: 'Kalpi', title: 'Kalpi', station: '006-LYDAGR' },
-    { key: 'hamirpur', shortLabel: 'Hamirpur (Betwa)', title: 'Hamirpur', station: '016-LYDAGRA' },
-  ];
+      if (!meta.overlays_available[currentModel]) {
+        setCurrentModel('morph_ens');
+      }
+    } else if (explicitReason) {
+      setEpisodeNotice(explicitReason);
+    }
+  }
+
+  function handleSelectEvent(evKey: string) {
+    setCurrentEvent(evKey);
+    setEpisodeNotice(null);
+  }
+
+  function handleSelectEpisode(nextReach: ReachKey, nextEvent: string) {
+    setCurrentReach(nextReach);
+    setCurrentEvent(nextEvent);
+    setEpisodeNotice(null);
+    const meta = atlas?.study_reaches.find((r) => r.key === nextReach);
+    if (meta && !meta.overlays_available[currentModel]) {
+      setCurrentModel('morph_ens');
+    }
+  }
+
+  function handleNavigate(ws: WorkspaceId) {
+    setActiveWorkspace(ws);
+    mainRef.current?.scrollTo({ top: 0 });
+    window.scrollTo({ top: 0 });
+  }
+
+  const workspaceMeta = WORKSPACES.find((w) => w.id === activeWorkspace);
+  const showContextBar = activeWorkspace !== 'methodology';
+  const showEventSelector = activeWorkspace !== 'methodology';
+
+  if ((manifestError || atlasError) && !atlas) {
+    return (
+      <div className="page-container">
+        <StateNotice
+          title="Atlas datasets failed to load"
+          message={manifestError || atlasError || 'Unknown data loading error.'}
+          tone="danger"
+        />
+      </div>
+    );
+  }
 
   return (
-    <div className="app-shell">
-      <TopNavbar
-        reaches={reachesNav}
+    <div className={`atlas-shell ${workspaceMeta?.mapDriven ? 'map-locked' : 'doc-scroll'}`}>
+      <AtlasHeader
+        activeWorkspace={activeWorkspace}
+        onSelectWorkspace={handleNavigate}
+        reaches={reachesList}
+        studyReaches={atlas?.study_reaches}
         currentReach={currentReach}
-        onSelectReach={(r) => setCurrentReach(r)}
-        events={reachData?.events ?? {}}
-        currentEvent={currentEvent}
-        onSelectEvent={(ev) => setCurrentEvent(ev)}
-        basemap={basemap}
-        onSelectBasemap={(bm) => setBasemap(bm)}
-        showAnalytics={showAnalytics}
-        onToggleAnalytics={() => setShowAnalytics((v) => !v)}
+        onSelectReach={handleSelectReach}
+        events={availableEvents}
+        currentEvent={resolvedEvent}
+        onSelectEvent={handleSelectEvent}
+        showContextBar={showContextBar}
+        showEventSelector={showEventSelector}
+        episodeNotice={episodeNotice}
+        onDismissNotice={() => setEpisodeNotice(null)}
       />
 
-      <main className="workspace">
-        <FloodMap
-          reach={reachData}
-          currentEvent={currentEvent}
-          currentModel={currentModel}
-          basemap={basemap}
-          opacity={opacity}
-          layers={layers}
-          stageEnabled={stageEnabled}
-          stageIndex={stageIndex}
-          onProbe={setProbeResult}
-        />
-
-        <aside className="left-drawer glass">
-          {(manifestErr || reachErr) && (
-            <div className="card" style={{ borderColor: '#ef4444', color: '#fecaca', fontSize: 12 }}>
-              Error loading static data: {manifestErr || reachErr}. Run{' '}
-              <code>python -m analysis.build_all_reaches_map</code> from the repo root.
-            </div>
-          )}
-
-          {loading || !reachData ? (
-            <div className="card" style={{ fontSize: 12, color: 'var(--muted)' }}>
-              Loading {currentReach} reach telemetry &amp; raster overlays...
-            </div>
+      <main ref={mainRef} className="atlas-main">
+        {activeWorkspace === 'overview' &&
+          (atlas ? (
+            <OverviewView
+              atlas={atlas}
+              currentReach={currentReach}
+              currentEvent={resolvedEvent}
+              onSelectReach={handleSelectReach}
+              onSelectEpisode={(r, ev) => {
+                handleSelectEpisode(r, ev);
+                handleNavigate('atlas');
+              }}
+              onNavigate={handleNavigate}
+            />
           ) : (
-            <>
-              <SidebarControls
-                reach={reachData}
-                currentModel={currentModel}
-                onSelectModel={setCurrentModel}
-                opacity={opacity}
-                onChangeOpacity={setOpacity}
-                layers={layers}
-                onToggleLayer={handleToggleLayer}
-                stageEnabled={stageEnabled}
-                onToggleStage={setStageEnabled}
-                stageIndex={stageIndex}
-                onChangeStageIndex={setStageIndex}
-                onJumpStage={handleJumpStage}
+            <div className="page-container">
+              <StateNotice
+                title={atlasLoading ? 'Loading Lower Yamuna Flood Atlas…' : 'Initializing workspace'}
+                message="Reading study corridor index, archived episodes, and evaluation benchmarks."
               />
+            </div>
+          ))}
 
-              <ExposureCard
-                reach={reachData}
-                currentEvent={currentEvent}
-                onOpenAnalytics={() => setShowAnalytics(true)}
-              />
-
-              <LegendCard currentModel={currentModel} />
-            </>
-          )}
-        </aside>
-
-        {!showAnalytics && <PixelProbeCard probeResult={probeResult} />}
-
-        {showAnalytics && reachData && (
-          <AnalyticsPanel
-            manifest={manifest}
-            reach={reachData}
-            currentEvent={currentEvent}
-            onClose={() => setShowAnalytics(false)}
+        {activeWorkspace === 'atlas' && (
+          <FloodAtlasWorkbench
+            atlas={atlas}
+            reach={reachPayload}
+            loading={reachLoading}
+            error={reachError}
+            currentEvent={resolvedEvent}
+            currentModel={currentModel}
+            onSelectModel={setCurrentModel}
+            basemap={basemap}
+            onSelectBasemap={setBasemap}
+            onOpenFindings={() => handleNavigate('findings')}
           />
         )}
+
+        {activeWorkspace === 'findings' &&
+          (atlas ? (
+            <ResearchFindingsView
+              atlas={atlas}
+              reach={reachPayload}
+              currentReach={currentReach}
+              currentEvent={resolvedEvent}
+            />
+          ) : (
+            <div className="page-container">
+              <StateNotice
+                title="Loading research benchmarks…"
+                message="Preparing inspection-budget evaluations, Hamirpur tributary results, and optical audits."
+              />
+            </div>
+          ))}
+
+        {activeWorkspace === 'response' && (
+          <ResponseWorkbench
+            atlas={atlas}
+            reach={reachPayload}
+            exercise={exercise}
+            loading={exerciseLoading}
+            error={exerciseError}
+            currentReach={currentReach}
+            currentEvent={resolvedEvent}
+            basemap={basemap}
+            onSelectBasemap={setBasemap}
+            onSelectReach={handleSelectReach}
+          />
+        )}
+
+        {activeWorkspace === 'methodology' &&
+          (atlas ? (
+            <MethodologyView
+              atlas={atlas}
+              onSelectEpisode={(r, ev) => {
+                handleSelectEpisode(r, ev);
+                handleNavigate('atlas');
+              }}
+            />
+          ) : (
+            <div className="page-container">
+              <StateNotice
+                title="Loading methodology reference…"
+                message="Fetching study grid dimensions, historical pass inventory, and sensor audits."
+              />
+            </div>
+          ))}
       </main>
     </div>
   );

@@ -56,7 +56,7 @@
     },
     "terrain": {
       "average_precision": 0.2824778855429017,
-      "roc_auc": 0.969576598699303,
+      "roc_auc": 0.9695765986993029,
       "cutoff_sweep": [
         {
           "threshold": 0.3,
@@ -135,7 +135,7 @@
         },
         {
           "area_limit_km2": 10.0,
-          "threshold": 0.7217266698087272,
+          "threshold": 0.721726669808727,
           "hits": 3162,
           "flagged_cells": 11111,
           "flagged_km2": 9.9999,
@@ -153,7 +153,7 @@
     },
     "terrain_and_gauge": {
       "average_precision": 0.24105793376873397,
-      "roc_auc": 0.9677432255672459,
+      "roc_auc": 0.9677432255672458,
       "cutoff_sweep": [
         {
           "threshold": 0.3,
@@ -216,7 +216,7 @@
         },
         {
           "area_limit_km2": 2.0,
-          "threshold": 0.8847735923359329,
+          "threshold": 0.8847735923359327,
           "hits": 461,
           "flagged_cells": 2222,
           "flagged_km2": 1.9998,
@@ -418,7 +418,7 @@
       "area_limited_recall": [
         {
           "area_limit_km2": 1.0,
-          "threshold": 0.961183374880236,
+          "threshold": 0.9611833748802358,
           "hits": 123,
           "flagged_cells": 1110,
           "flagged_km2": 0.999,
@@ -426,7 +426,7 @@
         },
         {
           "area_limit_km2": 2.0,
-          "threshold": 0.9158280677187506,
+          "threshold": 0.9158280677187508,
           "hits": 242,
           "flagged_cells": 2221,
           "flagged_km2": 1.9989,
@@ -434,7 +434,7 @@
         },
         {
           "area_limit_km2": 5.0,
-          "threshold": 0.46657710372873673,
+          "threshold": 0.4665771037287368,
           "hits": 548,
           "flagged_cells": 5555,
           "flagged_km2": 4.9995,
@@ -515,7 +515,7 @@
       "area_limited_recall": [
         {
           "area_limit_km2": 1.0,
-          "threshold": 0.8980263440300784,
+          "threshold": 0.8980263440300785,
           "hits": 3,
           "flagged_cells": 1111,
           "flagged_km2": 0.9999,
@@ -733,7 +733,7 @@
         },
         {
           "area_limit_km2": 2.0,
-          "threshold": 0.9299978997983827,
+          "threshold": 0.929997899798383,
           "hits": 169,
           "flagged_cells": 2222,
           "flagged_km2": 1.9998,
@@ -978,7 +978,7 @@
     },
     "terrain": {
       "average_precision": 0.00691495598136508,
-      "roc_auc": 0.9480656253570829,
+      "roc_auc": 0.9480656253570828,
       "cutoff_sweep": [
         {
           "threshold": 0.3,
@@ -1033,7 +1033,7 @@
       "area_limited_recall": [
         {
           "area_limit_km2": 1.0,
-          "threshold": 0.9820003056744981,
+          "threshold": 0.982000305674498,
           "hits": 9,
           "flagged_cells": 1111,
           "flagged_km2": 0.9999,
@@ -1041,7 +1041,7 @@
         },
         {
           "area_limit_km2": 2.0,
-          "threshold": 0.9803167297716722,
+          "threshold": 0.9803167297716721,
           "hits": 22,
           "flagged_cells": 2220,
           "flagged_km2": 1.998,
@@ -1057,7 +1057,7 @@
         },
         {
           "area_limit_km2": 10.0,
-          "threshold": 0.851854459250348,
+          "threshold": 0.8518544592503481,
           "hits": 75,
           "flagged_cells": 11109,
           "flagged_km2": 9.998099999999999,

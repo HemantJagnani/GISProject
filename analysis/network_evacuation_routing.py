@@ -6,11 +6,47 @@ import geopandas as gpd
 from osgeo import gdal
 import networkx as nx
 from shapely.geometry import Point
+from shapely.ops import transform
+
+if __package__:
+    from .geo_io import utm44n_to_wgs84
+else:
+    from geo_io import utm44n_to_wgs84
 
 root = Path(__file__).resolve().parents[1]
 regional = root / "regional"
 exposure_dir = root / "exposure"
 exposure_dir.mkdir(exist_ok=True)
+
+
+def shortest_road_route(graph, origin, destination):
+    """Return the selected edges, including the specific parallel edge used."""
+    try:
+        nodes = nx.shortest_path(graph, origin, destination, weight="weight")
+    except (nx.NetworkXNoPath, nx.NodeNotFound):
+        return None
+    return [
+        min(graph[u][v].values(), key=lambda edge: (edge["weight"], edge["edge_id"]))
+        for u, v in zip(nodes, nodes[1:])
+    ]
+
+
+def route_geometry(edges):
+    return {
+        "type": "FeatureCollection",
+        "features": [
+            {
+                "type": "Feature",
+                "properties": {
+                    "edge_id": edge["edge_id"],
+                    "name": edge["name"],
+                    "blocked_from_m": edge["h_crit"],
+                },
+                "geometry": transform(utm44n_to_wgs84, edge["geometry"]).__geo_interface__,
+            }
+            for edge in edges
+        ],
+    }
 
 def build_evacuation_graph():
     print("\n=======================================================")
@@ -110,7 +146,7 @@ def build_evacuation_graph():
     # Origin: Tari Bulanda hamlet in active meander (approx UTM 374960, 2891400)
     origin_pt = Point(374960, 2891400)
     
-    # Destination Safe Haven: Kalpi Tehsil HQ / High Bluff (approx UTM 373500, 2893500)
+    # Candidate destination near Kalpi Tehsil HQ (approx UTM 373500, 2893500).
     shelter_pt = Point(373500, 2893500)
     
     # Find nearest nodes in graph
@@ -119,17 +155,12 @@ def build_evacuation_graph():
     shelter_node = min(nodes, key=lambda n: (n[0]-shelter_pt.x)**2 + (n[1]-shelter_pt.y)**2)
     
     print(f"Origin Node (Tari Bulanda Hamlet) : {origin_node}")
-    print(f"Safe Haven Node (Kalpi Tehsil HQ) : {shelter_node}")
+    print(f"Candidate destination road node (Kalpi Tehsil) : {shelter_node}")
     
     # Baseline Dry Shortest Path
-    try:
-        baseline_path = nx.shortest_path(G, origin_node, shelter_node, weight='weight')
-        baseline_dist_m = nx.shortest_path_length(G, origin_node, shelter_node, weight='weight')
-        print(f"Baseline Shortest Evacuation Path: {baseline_dist_m/1000:.2f} km ({len(baseline_path)} nodes)")
-    except nx.NetworkXNoPath:
-        baseline_path = []
-        baseline_dist_m = 0.0
-        print("Warning: Disconnected graph components.")
+    baseline_route = shortest_road_route(G, origin_node, shelter_node)
+    baseline_dist_m = sum(edge["weight"] for edge in baseline_route or [])
+    print(f"Baseline graph route: {baseline_dist_m / 1000:.2f} km")
 
     # 4. Simulate Evacuation Routing Across Rising Flood Stages
     stages = np.arange(95.0, 111.5, 0.5)
@@ -144,20 +175,12 @@ def build_evacuation_graph():
         ]
         
         G_sub = nx.MultiGraph()
-        for u, v, d in passable_edges:
-            G_sub.add_edge(u, v, weight=d['weight'])
-            
-        is_connected = False
-        evac_dist_m = float('inf')
-        detour_pct = float('inf')
-        
-        if G_sub.has_node(origin_node) and G_sub.has_node(shelter_node):
-            try:
-                evac_dist_m = nx.shortest_path_length(G_sub, origin_node, shelter_node, weight='weight')
-                is_connected = True
-                detour_pct = ((evac_dist_m - baseline_dist_m) / baseline_dist_m) * 100.0 if baseline_dist_m > 0 else 0.0
-            except nx.NetworkXNoPath:
-                is_connected = False
+        G_sub.add_nodes_from((origin_node, shelter_node))
+        G_sub.add_edges_from(passable_edges)
+        route = shortest_road_route(G_sub, origin_node, shelter_node)
+        is_connected = route is not None
+        evac_dist_m = sum(edge["weight"] for edge in route or [])
+        detour_pct = 100 * (evac_dist_m / baseline_dist_m - 1) if baseline_dist_m else 0.0
                 
         if baseline_dist_m > 0 and not is_connected and critical_severance_stage is None:
             critical_severance_stage = round(float(h_stage), 2)
@@ -168,7 +191,8 @@ def build_evacuation_graph():
             "failed_edges": len(G.edges) - len(passable_edges),
             "is_reachable": is_connected,
             "evacuation_distance_m": round(evac_dist_m, 1) if is_connected else None,
-            "detour_penalty_pct": round(detour_pct, 1) if is_connected else None
+            "detour_penalty_pct": round(detour_pct, 1) if is_connected else None,
+            "route": route_geometry(route) if is_connected else None,
         })
 
     # A failure at the first sampled stage only gives an upper bound.
@@ -184,12 +208,15 @@ def build_evacuation_graph():
             "total_nodes": G.number_of_nodes(),
             "total_edges": G.number_of_edges(),
             "origin_settlement": "Tari Bulanda Hamlet",
-            "destination_shelter": "Kalpi Tehsil Emergency Hub",
+            "destination_checkpoint": "Kalpi Tehsil approach",
             "baseline_evac_distance_km": round(baseline_dist_m / 1000.0, 2) if baseline_dist_m > 0 else None,
             "critical_severance_stage_m": critical_severance_stage,
             "first_blocked_test_stage_m": first_blocked,
             "origin_snap_distance_m": origin_pt.distance(Point(origin_node)),
             "destination_snap_distance_m": shelter_pt.distance(Point(shelter_node)),
+            "origin_network_lonlat": utm44n_to_wgs84(*origin_node),
+            "destination_network_lonlat": utm44n_to_wgs84(*shelter_node),
+            "baseline_route": route_geometry(baseline_route or []),
             "edges": edge_records,
             "evacuation_simulation": routing_timeline
         }, f, indent=2)

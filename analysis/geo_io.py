@@ -67,13 +67,14 @@ def read_geotiff(path: str | Path, as_float: bool = True) -> dict:
     h, w = out.shape[:2]
     gt = (x0, dx, 0.0, y0, 0.0, dy)
     bounds_utm = (x0, y0 + h * dy, x0 + w * dx, y0)
-    lon_ul, lat_ul = utm44n_to_wgs84(x0, y0)
-    lon_lr, lat_lr = utm44n_to_wgs84(x0 + w * dx, y0 + h * dy)
+    outline_wgs84 = utm_outline_wgs84(gt, (h, w))
+    lats = [pt[0] for pt in outline_wgs84[:-1]]
+    lons = [pt[1] for pt in outline_wgs84[:-1]]
     bounds_wgs84 = [
-        round(min(lat_ul, lat_lr), 5),
-        round(min(lon_ul, lon_lr), 5),
-        round(max(lat_ul, lat_lr), 5),
-        round(max(lon_ul, lon_lr), 5),
+        round(min(lats), 6),
+        round(min(lons), 6),
+        round(max(lats), 6),
+        round(max(lons), 6),
     ]
     return {
         "array": out,
@@ -83,7 +84,20 @@ def read_geotiff(path: str | Path, as_float: bool = True) -> dict:
         "pixel_area_km2": abs(dx * dy) / 1e6,
         "bounds_utm": bounds_utm,
         "bounds_wgs84": bounds_wgs84,
+        "utm_outline_wgs84": outline_wgs84,
     }
+
+
+def utm_outline_wgs84(gt: Tuple[float, ...], shape: Tuple[int, int]) -> list[list[float]]:
+    """Return closed [lat, lon] quad of the true rotated EPSG:32644 raster footprint."""
+    x0, dx, _, y0, _, dy = gt
+    h, w = shape[:2]
+    x1, y1 = x0 + w * dx, y0 + h * dy
+    corners_utm = [(x0, y0), (x1, y0), (x1, y1), (x0, y1), (x0, y0)]
+    return [
+        [round(float(lat), 6), round(float(lon), 6)]
+        for lon, lat in (utm44n_to_wgs84(cx, cy) for cx, cy in corners_utm)
+    ]
 
 
 def utm44n_to_wgs84(easting: np.ndarray | float, northing: np.ndarray | float) -> Tuple[np.ndarray | float, np.ndarray | float]:

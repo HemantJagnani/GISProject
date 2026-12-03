@@ -77,6 +77,32 @@ assert evac_data["first_blocked_test_stage_m"] == expected
 if expected == evac_data["evacuation_simulation"][0]["gauge_stage_m"]:
     expected = None
 assert evac_data["critical_severance_stage_m"] == expected
+
+from network_evacuation_routing import shortest_road_route
+import networkx as nx
+
+# Closing a short parallel edge should choose the longer edge before losing connectivity.
+fixture = nx.MultiGraph()
+fixture.add_edge("village", "junction", key="short", weight=10, edge_id=1)
+fixture.add_edge("village", "junction", key="long", weight=14, edge_id=2)
+fixture.add_edge("junction", "checkpoint", weight=5, edge_id=3)
+assert [edge["edge_id"] for edge in shortest_road_route(fixture, "village", "checkpoint")] == [1, 3]
+fixture.remove_edge("village", "junction", key="short")
+assert [edge["edge_id"] for edge in shortest_road_route(fixture, "village", "checkpoint")] == [2, 3]
+fixture.remove_edge("village", "junction", key="long")
+assert shortest_road_route(fixture, "village", "checkpoint") is None
+
+road_edges = {edge["edge_id"]: edge for edge in evac_data["edges"]}
+baseline_features = evac_data["baseline_route"]["features"]
+assert bool(baseline_features) == (evac_data["baseline_evac_distance_km"] is not None)
+assert abs(sum(road_edges[f["properties"]["edge_id"]]["length_m"] for f in baseline_features) -
+           (evac_data["baseline_evac_distance_km"] or 0) * 1000) < 6
+for stage in evac_data["evacuation_simulation"]:
+    assert (stage["route"] is not None) == stage["is_reachable"]
+    if stage["route"] is not None:
+        for feature in stage["route"]["features"]:
+            threshold = road_edges[feature["properties"]["edge_id"]]["h_crit_gauge_m"]
+            assert threshold > stage["gauge_stage_m"]
 print("5. Network evacuation graph topological routing and early severance passed")
 
 # 6. Web GIS probe grids and authoritative road integrity
@@ -258,3 +284,31 @@ from test_optical_corroboration import main as verify_optical_corroboration
 verify_optical_corroboration()
 
 
+
+from build_kalpi_response import OUTPUT as response_path, build_response
+assert json.loads(response_path.read_text(encoding="utf-8")) == json.loads(json.dumps(build_response()))
+print("Kalpi response exercise reproduces from the archived radar and road layers.")
+
+from build_response_queues import OUTPUT as queue_path, build_queues
+
+queue_pairs = set()
+for queue in build_queues():
+    pair = (queue["reach"], queue["event"])
+    file = queue_path / f"{pair[0]}-{pair[1]}.json"
+    assert json.loads(file.read_text(encoding="utf-8")) == json.loads(json.dumps(queue))
+    assert len({site["id"] for site in queue["sites"]}) == len(queue["sites"])
+    network = queue["access_network"]
+    assert all(0 <= edge["a"] < len(network["nodes"]) and 0 <= edge["b"] < len(network["nodes"])
+               and edge["metres"] > 0 for edge in network["edges"])
+    assert all(0 <= edge_id < len(network["edges"]) for edge_id in network["radar_overlap"])
+    for site in queue["sites"]:
+        assert 0 <= site["radar_cells"] <= site["observed_cells"] <= site["survey_cells"]
+        exposed = site["residents_exposed"]
+        if exposed is not None:
+            assert 0 <= exposed <= site["residents_in_search"]
+            assert site["observed_cells"] == site["survey_cells"]
+        if site["repeat_cells"] is not None:
+            assert 2 * site["repeat_cells"] <= sum(event["detections"] for event in site["historical_checks"])
+    queue_pairs.add(pair)
+assert len(queue_pairs) == 12 and len({reach for reach, _ in queue_pairs}) == 6
+print("Settlement queues reproduced for six reaches and all twelve archived reach-events.")

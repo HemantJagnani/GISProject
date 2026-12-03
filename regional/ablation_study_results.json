@@ -12,7 +12,7 @@
     "average_precision": 0.15014015285446
   },
   "full": {
-    "roc_auc": 0.9686731950899411,
-    "average_precision": 0.17657363667683604
+    "roc_auc": 0.968673221727482,
+    "average_precision": 0.17657474843976417
   }
 }

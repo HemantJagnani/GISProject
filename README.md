@@ -44,6 +44,8 @@ Every map uses a standardized **30 m × 30 m** pixel grid (`1 cell = 900 m² = 0
 - **Node.js 18+** & `npm` (for the interactive web app)
 
 ### Launch the Interactive Web Atlas (`frontend/`)
+
+The atlas opens on the July 2023 Kalpi response exercise. The reach and episode selectors cover twelve archived reach-events. Select a settlement to review radar evidence, modeled population overlap, mapped roads, and what a field team would need to verify. Choose **Explore maps** for the research layers and benchmark charts.
 ```powershell
 # 1. (Optional) Re-export static JSON & PNG overlays into frontend/public/data/
 python -m analysis.build_all_reaches_map

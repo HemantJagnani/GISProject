@@ -1,0 +1,3392 @@
+{
+  "source": "https://download.geonames.org/export/dump/IN.zip",
+  "license": "CC BY 4.0",
+  "reaches": {
+    "agra": [
+      {
+        "id": "1255232",
+        "name": "Tājganj",
+        "lat": 27.16069,
+        "lon": 78.04816,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "1262191",
+        "name": "Nagla Dhīmar",
+        "lat": 27.18304,
+        "lon": 78.03997,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "1264276",
+        "name": "Māīthan",
+        "lat": 27.18333,
+        "lon": 78.01667,
+        "feature_code": "PPLX"
+      },
+      {
+        "id": "1276559",
+        "name": "Belanganj",
+        "lat": 27.1934,
+        "lon": 78.02282,
+        "feature_code": "PPLX"
+      },
+      {
+        "id": "1279259",
+        "name": "Agra",
+        "lat": 27.18333,
+        "lon": 78.01667,
+        "feature_code": "PPLA2"
+      },
+      {
+        "id": "10451043",
+        "name": "Sarai Dairūpa",
+        "lat": 27.28905,
+        "lon": 78.01822,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451046",
+        "name": "Nagla Jurela",
+        "lat": 27.28924,
+        "lon": 78.04982,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451055",
+        "name": "Nekpur",
+        "lat": 27.2898,
+        "lon": 78.05663,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451067",
+        "name": "Mūndi Jahāngīrpur",
+        "lat": 27.28585,
+        "lon": 78.08875,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451068",
+        "name": "Fāzilpur",
+        "lat": 27.28732,
+        "lon": 78.10128,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451069",
+        "name": "Nagla Hulsa",
+        "lat": 27.28968,
+        "lon": 78.12433,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451083",
+        "name": "Chāwali",
+        "lat": 27.28993,
+        "lon": 78.14216,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451133",
+        "name": "Nagla Devirām",
+        "lat": 27.26239,
+        "lon": 78.15085,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451134",
+        "name": "Nagla Nisankh",
+        "lat": 27.25806,
+        "lon": 78.15065,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451135",
+        "name": "Bhains Garhi",
+        "lat": 27.26172,
+        "lon": 78.1398,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451136",
+        "name": "Garhi Bachhi",
+        "lat": 27.26401,
+        "lon": 78.14469,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451137",
+        "name": "Bās Burhia",
+        "lat": 27.26956,
+        "lon": 78.14932,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451140",
+        "name": "Burj Lāljīt",
+        "lat": 27.27759,
+        "lon": 78.15338,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451141",
+        "name": "Khemi Garhi",
+        "lat": 27.28539,
+        "lon": 78.14945,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451142",
+        "name": "Chhajīt Garhi",
+        "lat": 27.28184,
+        "lon": 78.14231,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451143",
+        "name": "Adol Garhi",
+        "lat": 27.27858,
+        "lon": 78.13982,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451144",
+        "name": "Bās Ratna",
+        "lat": 27.26796,
+        "lon": 78.13855,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451145",
+        "name": "Nagla Darwesh",
+        "lat": 27.26868,
+        "lon": 78.13169,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451146",
+        "name": "Nagla Lāle",
+        "lat": 27.26352,
+        "lon": 78.13029,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451147",
+        "name": "Bās Sobha",
+        "lat": 27.25732,
+        "lon": 78.12645,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451148",
+        "name": "Bās Tāli",
+        "lat": 27.26346,
+        "lon": 78.1207,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451149",
+        "name": "Nagla Bola",
+        "lat": 27.26785,
+        "lon": 78.12913,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451150",
+        "name": "Bās Bāla",
+        "lat": 27.27914,
+        "lon": 78.13068,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451151",
+        "name": "Bās Hīra",
+        "lat": 27.28247,
+        "lon": 78.13079,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451152",
+        "name": "Garhi Jassa",
+        "lat": 27.28251,
+        "lon": 78.13501,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451153",
+        "name": "Nagla Pem",
+        "lat": 27.28507,
+        "lon": 78.14578,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451154",
+        "name": "Bijaul Garhi",
+        "lat": 27.28856,
+        "lon": 78.14851,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451155",
+        "name": "Nagla Mohan",
+        "lat": 27.27683,
+        "lon": 78.11821,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451156",
+        "name": "Amraua Bās",
+        "lat": 27.27933,
+        "lon": 78.1154,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451157",
+        "name": "Bās Bādām",
+        "lat": 27.25831,
+        "lon": 78.11422,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451158",
+        "name": "Nagla Moja",
+        "lat": 27.273,
+        "lon": 78.10797,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451159",
+        "name": "Birāhimpur",
+        "lat": 27.2696,
+        "lon": 78.10652,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451160",
+        "name": "Sitehra",
+        "lat": 27.27816,
+        "lon": 78.10383,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451161",
+        "name": "Nizāmatpur",
+        "lat": 27.28392,
+        "lon": 78.10879,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451162",
+        "name": "Arela",
+        "lat": 27.28776,
+        "lon": 78.11458,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451163",
+        "name": "Garhi Gusāīn",
+        "lat": 27.27832,
+        "lon": 78.08486,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451164",
+        "name": "Nagla Gadarian",
+        "lat": 27.28099,
+        "lon": 78.06212,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451165",
+        "name": "Bās Inda",
+        "lat": 27.27362,
+        "lon": 78.05886,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451166",
+        "name": "Ābidgarh",
+        "lat": 27.26722,
+        "lon": 78.05272,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451167",
+        "name": "Pīli Pokhar",
+        "lat": 27.26517,
+        "lon": 78.04671,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451168",
+        "name": "Nagla Chandan",
+        "lat": 27.25777,
+        "lon": 78.05643,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451169",
+        "name": "Nagla Mahārām",
+        "lat": 27.27622,
+        "lon": 78.04852,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451170",
+        "name": "Bagal Mūsa",
+        "lat": 27.27589,
+        "lon": 78.03914,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451171",
+        "name": "Tarakpur",
+        "lat": 27.28161,
+        "lon": 78.04427,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451172",
+        "name": "Ujrai",
+        "lat": 27.28032,
+        "lon": 78.03264,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451173",
+        "name": "Khāri",
+        "lat": 27.2876,
+        "lon": 78.01656,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451177",
+        "name": "Poiya",
+        "lat": 27.25583,
+        "lon": 78.03139,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451178",
+        "name": "Bās Achlu",
+        "lat": 27.25598,
+        "lon": 78.03465,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451179",
+        "name": "Nagla Jār",
+        "lat": 27.25583,
+        "lon": 78.04869,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451180",
+        "name": "Nagla Lodha",
+        "lat": 27.25526,
+        "lon": 78.07169,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451181",
+        "name": "Garhi",
+        "lat": 27.25541,
+        "lon": 78.09085,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451182",
+        "name": "Gurha",
+        "lat": 27.25125,
+        "lon": 78.1066,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451183",
+        "name": "Naya Bās",
+        "lat": 27.25127,
+        "lon": 78.11946,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451184",
+        "name": "Nagla Tulsi",
+        "lat": 27.25506,
+        "lon": 78.12984,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451185",
+        "name": "Keripur",
+        "lat": 27.25579,
+        "lon": 78.13868,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451186",
+        "name": "Nagla Kesari",
+        "lat": 27.25247,
+        "lon": 78.15123,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451187",
+        "name": "Nagla Mani",
+        "lat": 27.25648,
+        "lon": 78.15231,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451197",
+        "name": "Nādau",
+        "lat": 27.27444,
+        "lon": 78.07051,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451198",
+        "name": "Hasanpur",
+        "lat": 27.28707,
+        "lon": 78.0689,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451199",
+        "name": "Bās Agaria",
+        "lat": 27.2647,
+        "lon": 78.07012,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451200",
+        "name": "Dhaurau",
+        "lat": 27.25989,
+        "lon": 78.07409,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451201",
+        "name": "Garhi Gowardhan",
+        "lat": 27.25617,
+        "lon": 78.06648,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451203",
+        "name": "Ujrai",
+        "lat": 27.28571,
+        "lon": 78.03802,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451600",
+        "name": "Khāspur",
+        "lat": 27.24391,
+        "lon": 78.02554,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451601",
+        "name": "Manoharpur",
+        "lat": 27.23076,
+        "lon": 78.02715,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451602",
+        "name": "Bāgh Bahor",
+        "lat": 27.22452,
+        "lon": 78.01778,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451604",
+        "name": "Nagla Bāgh",
+        "lat": 27.23189,
+        "lon": 78.04798,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451605",
+        "name": "Untu",
+        "lat": 27.22902,
+        "lon": 78.03712,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451607",
+        "name": "Nagla Kishanlāl",
+        "lat": 27.2232,
+        "lon": 78.05043,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451608",
+        "name": "Sarai Nāi",
+        "lat": 27.24003,
+        "lon": 78.05491,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451609",
+        "name": "Nagla Asārām",
+        "lat": 27.24385,
+        "lon": 78.0434,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451610",
+        "name": "Nandlālpur",
+        "lat": 27.24806,
+        "lon": 78.04846,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451611",
+        "name": "Chaugān",
+        "lat": 27.24251,
+        "lon": 78.10429,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451612",
+        "name": "Garhi Rāni",
+        "lat": 27.23541,
+        "lon": 78.11236,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451613",
+        "name": "Bangāra",
+        "lat": 27.22521,
+        "lon": 78.10695,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451614",
+        "name": "Chhalesar",
+        "lat": 27.22267,
+        "lon": 78.09726,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451615",
+        "name": "Nagla Chamārān Dharmshāla",
+        "lat": 27.22706,
+        "lon": 78.12191,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451616",
+        "name": "Garhi",
+        "lat": 27.24122,
+        "lon": 78.11975,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451617",
+        "name": "Bihāripur",
+        "lat": 27.24516,
+        "lon": 78.11891,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451618",
+        "name": "Gajju Garhi",
+        "lat": 27.2432,
+        "lon": 78.13399,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451619",
+        "name": "Bhāgupur",
+        "lat": 27.23265,
+        "lon": 78.13088,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451620",
+        "name": "Nagla Bhāgīrath",
+        "lat": 27.23021,
+        "lon": 78.13333,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451621",
+        "name": "Nagla Rāmbakhsh",
+        "lat": 27.22677,
+        "lon": 78.14163,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451622",
+        "name": "Nawalpur",
+        "lat": 27.23952,
+        "lon": 78.14234,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451624",
+        "name": "Nagla Jage",
+        "lat": 27.24258,
+        "lon": 78.14474,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451625",
+        "name": "Agwār",
+        "lat": 27.24829,
+        "lon": 78.14026,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451627",
+        "name": "Dhaura",
+        "lat": 27.22059,
+        "lon": 78.14289,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451672",
+        "name": "Bara Nagla",
+        "lat": 27.21342,
+        "lon": 78.14882,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451673",
+        "name": "Kharga",
+        "lat": 27.2113,
+        "lon": 78.14051,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451674",
+        "name": "Gadpura",
+        "lat": 27.19618,
+        "lon": 78.15357,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451675",
+        "name": "Nagla Sehu",
+        "lat": 27.20277,
+        "lon": 78.14043,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451676",
+        "name": "Nagla Sītārām",
+        "lat": 27.19167,
+        "lon": 78.14637,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451677",
+        "name": "Manoharpur",
+        "lat": 27.21345,
+        "lon": 78.13538,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451678",
+        "name": "Garhi Jagarnāth",
+        "lat": 27.21227,
+        "lon": 78.12612,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451679",
+        "name": "Dalelnagar",
+        "lat": 27.20954,
+        "lon": 78.1215,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451680",
+        "name": "Kuberpur",
+        "lat": 27.21714,
+        "lon": 78.117,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451681",
+        "name": "Chamārpura",
+        "lat": 27.19835,
+        "lon": 78.10308,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451682",
+        "name": "Rahn Kalān",
+        "lat": 27.18863,
+        "lon": 78.10758,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451683",
+        "name": "Nagla Mallu",
+        "lat": 27.20581,
+        "lon": 78.07892,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451684",
+        "name": "Bholāi Muhammadpur",
+        "lat": 27.20164,
+        "lon": 78.0632,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451685",
+        "name": "Nagla Tāndra",
+        "lat": 27.19886,
+        "lon": 78.07292,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451686",
+        "name": "Nagla Kanmana",
+        "lat": 27.19616,
+        "lon": 78.08289,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451687",
+        "name": "Shāhdara",
+        "lat": 27.21158,
+        "lon": 78.06522,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451688",
+        "name": "Nagla Rāmpāl",
+        "lat": 27.21536,
+        "lon": 78.0629,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451689",
+        "name": "Nunhai",
+        "lat": 27.20168,
+        "lon": 78.04817,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451692",
+        "name": "Jeoni Mandi",
+        "lat": 27.20015,
+        "lon": 78.02078,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451693",
+        "name": "Rauza Jafar Khan",
+        "lat": 27.20833,
+        "lon": 78.02981,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451694",
+        "name": "Rajwāra",
+        "lat": 27.21599,
+        "lon": 78.03338,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451695",
+        "name": "Nagla Jato",
+        "lat": 27.21242,
+        "lon": 78.04413,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451697",
+        "name": "Narāich",
+        "lat": 27.21025,
+        "lon": 78.0446,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451698",
+        "name": "Nagla Bālchand",
+        "lat": 27.19849,
+        "lon": 78.04588,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451699",
+        "name": "Chim Rauza",
+        "lat": 27.19901,
+        "lon": 78.03471,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451700",
+        "name": "Nawalganj",
+        "lat": 27.19691,
+        "lon": 78.04301,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451702",
+        "name": "Pīpal Mandi",
+        "lat": 27.18738,
+        "lon": 78.0175,
+        "feature_code": "PPLX"
+      },
+      {
+        "id": "10451704",
+        "name": "Garhi Husainpur",
+        "lat": 27.18813,
+        "lon": 78.05048,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451705",
+        "name": "Garhi Chāndni",
+        "lat": 27.18486,
+        "lon": 78.04718,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451706",
+        "name": "Garhi Bangash",
+        "lat": 27.18069,
+        "lon": 78.05239,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451709",
+        "name": "Boileauganj",
+        "lat": 27.16826,
+        "lon": 78.01576,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451710",
+        "name": "Bāgchi",
+        "lat": 27.15968,
+        "lon": 78.03668,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451711",
+        "name": "Nāharganj",
+        "lat": 27.16188,
+        "lon": 78.05084,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451712",
+        "name": "Basai Chhoti",
+        "lat": 27.15987,
+        "lon": 78.05091,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451713",
+        "name": "Dhāndupur",
+        "lat": 27.16915,
+        "lon": 78.06335,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451714",
+        "name": "Naya Nagla",
+        "lat": 27.1652,
+        "lon": 78.05808,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451715",
+        "name": "Nagla Pemraj",
+        "lat": 27.1858,
+        "lon": 78.06063,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451716",
+        "name": "Karbhāna",
+        "lat": 27.17952,
+        "lon": 78.07454,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451717",
+        "name": "Budhāna Khās",
+        "lat": 27.17707,
+        "lon": 78.09683,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451718",
+        "name": "Nagla Girdhāri",
+        "lat": 27.17484,
+        "lon": 78.09215,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451719",
+        "name": "Tora",
+        "lat": 27.15678,
+        "lon": 78.06957,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451720",
+        "name": "Kaua Khera",
+        "lat": 27.15714,
+        "lon": 78.08513,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451721",
+        "name": "Garhi Nawalia",
+        "lat": 27.1564,
+        "lon": 78.0899,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451722",
+        "name": "Nakta",
+        "lat": 27.18707,
+        "lon": 78.11596,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451723",
+        "name": "Natholi",
+        "lat": 27.18445,
+        "lon": 78.1204,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451724",
+        "name": "Garhi Sampat",
+        "lat": 27.18483,
+        "lon": 78.12425,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451725",
+        "name": "Raipura",
+        "lat": 27.18738,
+        "lon": 78.13013,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451726",
+        "name": "Garhi Mahāwan",
+        "lat": 27.17664,
+        "lon": 78.13376,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451727",
+        "name": "Nagla Budha",
+        "lat": 27.17269,
+        "lon": 78.14376,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451728",
+        "name": "Samogar",
+        "lat": 27.16986,
+        "lon": 78.14844,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451729",
+        "name": "Batīsa",
+        "lat": 27.16915,
+        "lon": 78.13579,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451730",
+        "name": "Madra",
+        "lat": 27.15869,
+        "lon": 78.12079,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451731",
+        "name": "Mahal",
+        "lat": 27.17874,
+        "lon": 78.11758,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451732",
+        "name": "Tāhar Nanwa",
+        "lat": 27.17375,
+        "lon": 78.13284,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451733",
+        "name": "Nagla Saola",
+        "lat": 27.15663,
+        "lon": 78.13517,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451778",
+        "name": "Nagla Dalsukha",
+        "lat": 27.12902,
+        "lon": 78.15354,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451779",
+        "name": "Nagla Sītārām",
+        "lat": 27.13003,
+        "lon": 78.15079,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451780",
+        "name": "Bijhāmai",
+        "lat": 27.13467,
+        "lon": 78.1415,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451783",
+        "name": "Sharbatpur",
+        "lat": 27.153,
+        "lon": 78.14526,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451784",
+        "name": "Nagla Gola",
+        "lat": 27.15107,
+        "lon": 78.13609,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451785",
+        "name": "Garhi Gayāparshād",
+        "lat": 27.13553,
+        "lon": 78.1082,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451786",
+        "name": "Iktara",
+        "lat": 27.13969,
+        "lon": 78.12974,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451787",
+        "name": "Iktara",
+        "lat": 27.1438,
+        "lon": 78.13019,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451788",
+        "name": "Hingot Kheria",
+        "lat": 27.14636,
+        "lon": 78.12187,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451789",
+        "name": "Mahua Khera",
+        "lat": 27.15365,
+        "lon": 78.10537,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451790",
+        "name": "Miānpur Salāh",
+        "lat": 27.14412,
+        "lon": 78.09503,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451791",
+        "name": "Miānpur",
+        "lat": 27.14067,
+        "lon": 78.08492,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451792",
+        "name": "Kalāl Kheria",
+        "lat": 27.14579,
+        "lon": 78.07722,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451793",
+        "name": "Nagla Rahar",
+        "lat": 27.13792,
+        "lon": 78.08681,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451794",
+        "name": "Lukāwali",
+        "lat": 27.13385,
+        "lon": 78.07527,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451795",
+        "name": "Chamrauli",
+        "lat": 27.14036,
+        "lon": 78.05479,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451796",
+        "name": "Nagla Mewāli",
+        "lat": 27.14852,
+        "lon": 78.05952,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451797",
+        "name": "Nagla Kāohhiān",
+        "lat": 27.15229,
+        "lon": 78.04908,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451798",
+        "name": "Sarai",
+        "lat": 27.15269,
+        "lon": 78.04303,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451799",
+        "name": "Astal",
+        "lat": 27.15714,
+        "lon": 78.0423,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451800",
+        "name": "Rājpur",
+        "lat": 27.14633,
+        "lon": 78.03869,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451801",
+        "name": "Koharāi",
+        "lat": 27.13574,
+        "lon": 78.04314,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451802",
+        "name": "Ukharra",
+        "lat": 27.14025,
+        "lon": 78.02984,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451803",
+        "name": "Kaulakha",
+        "lat": 27.12833,
+        "lon": 78.02825,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451804",
+        "name": "Nagla Kāli",
+        "lat": 27.12711,
+        "lon": 78.03217,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451805",
+        "name": "Bagda",
+        "lat": 27.12925,
+        "lon": 78.06833,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451807",
+        "name": "Takht Pahalwān",
+        "lat": 27.14235,
+        "lon": 78.01641,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451814",
+        "name": "Kotli",
+        "lat": 27.12856,
+        "lon": 78.01934,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451816",
+        "name": "Semri",
+        "lat": 27.11899,
+        "lon": 78.02593,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451817",
+        "name": "Rajrai",
+        "lat": 27.1193,
+        "lon": 78.04333,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451818",
+        "name": "Naubari",
+        "lat": 27.10849,
+        "lon": 78.04213,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451819",
+        "name": "Khera",
+        "lat": 27.10475,
+        "lon": 78.02269,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451821",
+        "name": "Pachgāin",
+        "lat": 27.10034,
+        "lon": 78.01659,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451823",
+        "name": "Barauli Ahīr",
+        "lat": 27.12253,
+        "lon": 78.0576,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451824",
+        "name": "Gutla",
+        "lat": 27.10402,
+        "lon": 78.05756,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451825",
+        "name": "Nagla Kanjar",
+        "lat": 27.11055,
+        "lon": 78.06471,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451826",
+        "name": "Akbarpur",
+        "lat": 27.11353,
+        "lon": 78.07496,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451827",
+        "name": "Nānpur",
+        "lat": 27.12673,
+        "lon": 78.08009,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451828",
+        "name": "Budhera",
+        "lat": 27.12543,
+        "lon": 78.08904,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451829",
+        "name": "Bīramnagar",
+        "lat": 27.11508,
+        "lon": 78.08281,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451830",
+        "name": "Garhi Akbarpur",
+        "lat": 27.10854,
+        "lon": 78.07751,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451831",
+        "name": "Shyāmo",
+        "lat": 27.1028,
+        "lon": 78.08571,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451834",
+        "name": "Janra",
+        "lat": 27.10432,
+        "lon": 78.12392,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451835",
+        "name": "Garhi Bindrāban",
+        "lat": 27.11166,
+        "lon": 78.10719,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451836",
+        "name": "Kachhpura",
+        "lat": 27.10725,
+        "lon": 78.10496,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451837",
+        "name": "Jārpura",
+        "lat": 27.11621,
+        "lon": 78.11825,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451838",
+        "name": "Kachhpura",
+        "lat": 27.11464,
+        "lon": 78.13701,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451839",
+        "name": "Nagla Gārhe",
+        "lat": 27.12251,
+        "lon": 78.12764,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451840",
+        "name": "Bamrauli Katāra",
+        "lat": 27.12491,
+        "lon": 78.10764,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451841",
+        "name": "Kāns",
+        "lat": 27.10217,
+        "lon": 78.13719,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451842",
+        "name": "Malahla",
+        "lat": 27.10784,
+        "lon": 78.13386,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451843",
+        "name": "Chamārpura",
+        "lat": 27.12295,
+        "lon": 78.153,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10451897",
+        "name": "Biseri Bhand",
+        "lat": 27.10054,
+        "lon": 78.11889,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "13427804",
+        "name": "Nagla",
+        "lat": 27.21584,
+        "lon": 78.05134,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "13427805",
+        "name": "Nagla",
+        "lat": 27.1442,
+        "lon": 78.04248,
+        "feature_code": "PPL"
+      }
+    ],
+    "bateshwar": [
+      {
+        "id": "1258404",
+        "name": "Rāpri",
+        "lat": 26.95703,
+        "lon": 78.58608,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "1276708",
+        "name": "Batesar",
+        "lat": 26.93673,
+        "lon": 78.5438,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498838",
+        "name": "Abbāspur",
+        "lat": 26.99649,
+        "lon": 78.51664,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498839",
+        "name": "Pokhra",
+        "lat": 26.98979,
+        "lon": 78.51525,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498842",
+        "name": "Samohān",
+        "lat": 26.97587,
+        "lon": 78.52399,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498843",
+        "name": "Nagla Hansrāj",
+        "lat": 26.98536,
+        "lon": 78.52309,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498844",
+        "name": "Harha",
+        "lat": 26.97044,
+        "lon": 78.51035,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498994",
+        "name": "Baurhera",
+        "lat": 26.96877,
+        "lon": 78.5227,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498995",
+        "name": "Asrauli",
+        "lat": 26.97487,
+        "lon": 78.54333,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498996",
+        "name": "Mubārakpur",
+        "lat": 26.98016,
+        "lon": 78.54109,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498997",
+        "name": "Tārtārpur",
+        "lat": 26.97945,
+        "lon": 78.54964,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498998",
+        "name": "Karanpur",
+        "lat": 26.99569,
+        "lon": 78.56487,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10498999",
+        "name": "Atāpur",
+        "lat": 26.9793,
+        "lon": 78.56309,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499000",
+        "name": "Nagla Tula",
+        "lat": 26.97882,
+        "lon": 78.57362,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499001",
+        "name": "Bara Bāgh",
+        "lat": 26.97702,
+        "lon": 78.58151,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499002",
+        "name": "Nasīrpur",
+        "lat": 26.99172,
+        "lon": 78.58072,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499003",
+        "name": "Dundpur",
+        "lat": 26.99218,
+        "lon": 78.58507,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499004",
+        "name": "Abābakarpur",
+        "lat": 26.9849,
+        "lon": 78.58369,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499005",
+        "name": "Godhi",
+        "lat": 26.97715,
+        "lon": 78.60051,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499006",
+        "name": "Gadrauli",
+        "lat": 26.98953,
+        "lon": 78.60473,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499007",
+        "name": "Mubārakpur Gudha",
+        "lat": 26.9961,
+        "lon": 78.606,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499008",
+        "name": "Gurha",
+        "lat": 26.98744,
+        "lon": 78.61959,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499009",
+        "name": "Thaher Bhagat",
+        "lat": 26.97043,
+        "lon": 78.62404,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499011",
+        "name": "Isahāqpur",
+        "lat": 26.99887,
+        "lon": 78.63241,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499014",
+        "name": "Fatehpur Nasīrpur",
+        "lat": 26.9796,
+        "lon": 78.63525,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499078",
+        "name": "Thaher Baljīt",
+        "lat": 26.95391,
+        "lon": 78.6359,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499079",
+        "name": "Thaher Girdhāri",
+        "lat": 26.95583,
+        "lon": 78.63287,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499080",
+        "name": "Mahaukepura",
+        "lat": 26.94365,
+        "lon": 78.62599,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499081",
+        "name": "Patna Karkha",
+        "lat": 26.95285,
+        "lon": 78.62428,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499082",
+        "name": "Mahmūdpur Nadai",
+        "lat": 26.96793,
+        "lon": 78.60964,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499083",
+        "name": "Rāni Baha",
+        "lat": 26.95048,
+        "lon": 78.61137,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499084",
+        "name": "Sansār",
+        "lat": 26.94346,
+        "lon": 78.61724,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499085",
+        "name": "Maidān",
+        "lat": 26.9524,
+        "lon": 78.58327,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499086",
+        "name": "Bahori Dānda",
+        "lat": 26.95298,
+        "lon": 78.58591,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499087",
+        "name": "Narangi Bāgh",
+        "lat": 26.94701,
+        "lon": 78.57493,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499088",
+        "name": "Thaher Durg",
+        "lat": 26.93932,
+        "lon": 78.59491,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499089",
+        "name": "Parauli",
+        "lat": 26.96086,
+        "lon": 78.58354,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499090",
+        "name": "Tonko",
+        "lat": 26.94236,
+        "lon": 78.57044,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499091",
+        "name": "Kalinjar",
+        "lat": 26.94659,
+        "lon": 78.56159,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499092",
+        "name": "Siyāich",
+        "lat": 26.95887,
+        "lon": 78.56429,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499093",
+        "name": "Kāchhiān",
+        "lat": 26.9558,
+        "lon": 78.56176,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499094",
+        "name": "Bhūr",
+        "lat": 26.95391,
+        "lon": 78.57098,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499095",
+        "name": "Pura Ahīrān",
+        "lat": 26.94758,
+        "lon": 78.5593,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499096",
+        "name": "Pura Makhan",
+        "lat": 26.94239,
+        "lon": 78.5609,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499097",
+        "name": "Pura Kāchhiān",
+        "lat": 26.94069,
+        "lon": 78.5525,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499098",
+        "name": "Kachhpura",
+        "lat": 26.96362,
+        "lon": 78.55441,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499099",
+        "name": "Pilua",
+        "lat": 26.96305,
+        "lon": 78.54963,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499100",
+        "name": "Rāmpur Chandar Seni",
+        "lat": 26.94094,
+        "lon": 78.51178,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499105",
+        "name": "Bhartar Muāfi",
+        "lat": 26.93131,
+        "lon": 78.53319,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499106",
+        "name": "Kalyānpur Muāfi",
+        "lat": 26.93443,
+        "lon": 78.52857,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499107",
+        "name": "Garhi Jhāre",
+        "lat": 26.91522,
+        "lon": 78.53323,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499108",
+        "name": "Bij Kauli",
+        "lat": 26.91624,
+        "lon": 78.54692,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499109",
+        "name": "Mai",
+        "lat": 26.93102,
+        "lon": 78.55827,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499110",
+        "name": "Madan Dānda",
+        "lat": 26.92972,
+        "lon": 78.56145,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499111",
+        "name": "Barwah",
+        "lat": 26.93235,
+        "lon": 78.58106,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499112",
+        "name": "Harbanspur",
+        "lat": 26.92096,
+        "lon": 78.58025,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499113",
+        "name": "Dhīmar Dānda",
+        "lat": 26.92377,
+        "lon": 78.58044,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499114",
+        "name": "Sidhauli",
+        "lat": 26.91808,
+        "lon": 78.58281,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499115",
+        "name": "Pura Rādhe",
+        "lat": 26.91347,
+        "lon": 78.591,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499116",
+        "name": "Kot",
+        "lat": 26.91687,
+        "lon": 78.59474,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499117",
+        "name": "Dandauli",
+        "lat": 26.9329,
+        "lon": 78.59859,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499118",
+        "name": "Shāhzādpur Dandauli",
+        "lat": 26.92811,
+        "lon": 78.60026,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499119",
+        "name": "Rudmuli",
+        "lat": 26.91356,
+        "lon": 78.59968,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499120",
+        "name": "Nagla Īnt",
+        "lat": 26.91164,
+        "lon": 78.60913,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499121",
+        "name": "Mansūrpura",
+        "lat": 26.91463,
+        "lon": 78.61256,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499122",
+        "name": "Ghāt",
+        "lat": 26.91153,
+        "lon": 78.62088,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499123",
+        "name": "Gullapura",
+        "lat": 26.9174,
+        "lon": 78.62311,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499124",
+        "name": "Punchha",
+        "lat": 26.93904,
+        "lon": 78.62742,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499125",
+        "name": "Marhaiyān Nand Rām",
+        "lat": 26.92811,
+        "lon": 78.63461,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499126",
+        "name": "Gudwapura",
+        "lat": 26.92558,
+        "lon": 78.63829,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499161",
+        "name": "Dhīmar Dānda",
+        "lat": 26.89003,
+        "lon": 78.63879,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499163",
+        "name": "Urāwar Mandra",
+        "lat": 26.89736,
+        "lon": 78.63791,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499164",
+        "name": "Kachhār",
+        "lat": 26.90067,
+        "lon": 78.62981,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499165",
+        "name": "Chauranga Behār",
+        "lat": 26.88577,
+        "lon": 78.62745,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499166",
+        "name": "Bikrampur",
+        "lat": 26.90814,
+        "lon": 78.6169,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499167",
+        "name": "Mansukhpura",
+        "lat": 26.89147,
+        "lon": 78.59728,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499168",
+        "name": "Aimanpura",
+        "lat": 26.88097,
+        "lon": 78.59414,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499169",
+        "name": "Mangadpur",
+        "lat": 26.88359,
+        "lon": 78.58837,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499170",
+        "name": "Khera Devi Dās",
+        "lat": 26.89277,
+        "lon": 78.57837,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499171",
+        "name": "Hingot Khera",
+        "lat": 26.88989,
+        "lon": 78.57144,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499172",
+        "name": "Pārbatīpura",
+        "lat": 26.89403,
+        "lon": 78.55476,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499173",
+        "name": "Pharaiyāpura",
+        "lat": 26.89084,
+        "lon": 78.55432,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499174",
+        "name": "Dīnpura",
+        "lat": 26.89847,
+        "lon": 78.54803,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499176",
+        "name": "Pharera",
+        "lat": 26.8912,
+        "lon": 78.53098,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499177",
+        "name": "Holīpura",
+        "lat": 26.9046,
+        "lon": 78.51735,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499178",
+        "name": "Phareri",
+        "lat": 26.90445,
+        "lon": 78.5145,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10499349",
+        "name": "Nagla Gunja",
+        "lat": 26.99901,
+        "lon": 78.57217,
+        "feature_code": "PPL"
+      }
+    ],
+    "etawah": [
+      {
+        "id": "1253954",
+        "name": "Ūdī",
+        "lat": 26.70486,
+        "lon": 78.94469,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "1271987",
+        "name": "Etāwah",
+        "lat": 26.77615,
+        "lon": 79.02133,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995667",
+        "name": "Sati ka Nagla",
+        "lat": 26.75997,
+        "lon": 79.04952,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995670",
+        "name": "Tharati Etawah",
+        "lat": 26.75824,
+        "lon": 79.01488,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995672",
+        "name": "Padrāya",
+        "lat": 26.75348,
+        "lon": 79.02193,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995675",
+        "name": "Dhumanpur",
+        "lat": 26.75843,
+        "lon": 79.01098,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995678",
+        "name": "Sultānpur Kalān",
+        "lat": 26.8076,
+        "lon": 79.01389,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995895",
+        "name": "Sarāi Arjun",
+        "lat": 26.7691,
+        "lon": 79.03994,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995897",
+        "name": "Nagla Pāi",
+        "lat": 26.7811,
+        "lon": 79.04725,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995898",
+        "name": "Adda Tīla",
+        "lat": 26.78249,
+        "lon": 79.03692,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995917",
+        "name": "Pachauli",
+        "lat": 26.80777,
+        "lon": 79.02628,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995927",
+        "name": "Datāoli",
+        "lat": 26.80462,
+        "lon": 79.04756,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995928",
+        "name": "Kokpur",
+        "lat": 26.79794,
+        "lon": 79.01368,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995929",
+        "name": "Adda Ūsara",
+        "lat": 26.80035,
+        "lon": 79.03045,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995931",
+        "name": "Rāmnagar",
+        "lat": 26.7931,
+        "lon": 79.0186,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995932",
+        "name": "Ajīt ka Adda",
+        "lat": 26.79056,
+        "lon": 79.02818,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995933",
+        "name": "Adda Tujsīrām",
+        "lat": 26.79308,
+        "lon": 79.03596,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995935",
+        "name": "Sirājmau",
+        "lat": 26.78971,
+        "lon": 79.04349,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995973",
+        "name": "Pīpal ka Adda",
+        "lat": 26.78948,
+        "lon": 79.00953,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995974",
+        "name": "Munni ka Adda",
+        "lat": 26.79671,
+        "lon": 79.00712,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995975",
+        "name": "Zālim ka Adda",
+        "lat": 26.80056,
+        "lon": 79.00644,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6995976",
+        "name": "Rāhatpur",
+        "lat": 26.79965,
+        "lon": 79.00025,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6996058",
+        "name": "Mānakpur Bisu",
+        "lat": 26.74847,
+        "lon": 79.03558,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "6996065",
+        "name": "Ghughalpir",
+        "lat": 26.8075,
+        "lon": 79.03223,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465951",
+        "name": "Partābner",
+        "lat": 26.79138,
+        "lon": 78.93019,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465952",
+        "name": "Chaugān",
+        "lat": 26.79709,
+        "lon": 78.95489,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465955",
+        "name": "Sarāi Ishuar",
+        "lat": 26.80942,
+        "lon": 78.97478,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465956",
+        "name": "Ālampur Hauz",
+        "lat": 26.80192,
+        "lon": 78.98416,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465957",
+        "name": "Kāndhāni",
+        "lat": 26.79853,
+        "lon": 78.98716,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465958",
+        "name": "Bulākipur Lahrua",
+        "lat": 26.78286,
+        "lon": 78.98257,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465959",
+        "name": "Sārangpur",
+        "lat": 26.78232,
+        "lon": 78.97143,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465960",
+        "name": "Tora",
+        "lat": 26.78148,
+        "lon": 78.95283,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465961",
+        "name": "Dhamna",
+        "lat": 26.76003,
+        "lon": 78.94032,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465986",
+        "name": "Bahori",
+        "lat": 26.75072,
+        "lon": 78.93836,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465996",
+        "name": "Nagla Kachnār",
+        "lat": 26.74937,
+        "lon": 78.95757,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465997",
+        "name": "Nagla Bīrpal",
+        "lat": 26.73579,
+        "lon": 78.95047,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465998",
+        "name": "Nagla Gaur",
+        "lat": 26.72947,
+        "lon": 78.96856,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10465999",
+        "name": "Hawelia",
+        "lat": 26.73549,
+        "lon": 78.96446,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466000",
+        "name": "Kamet",
+        "lat": 26.73863,
+        "lon": 78.97699,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466001",
+        "name": "Hawelia",
+        "lat": 26.72445,
+        "lon": 78.97405,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466002",
+        "name": "Bhatpura",
+        "lat": 26.72722,
+        "lon": 78.97974,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466003",
+        "name": "Gātī",
+        "lat": 26.69794,
+        "lon": 78.98289,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466004",
+        "name": "Pūth",
+        "lat": 26.70902,
+        "lon": 78.99021,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466005",
+        "name": "Paraulī",
+        "lat": 26.71892,
+        "lon": 78.98454,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466006",
+        "name": "Dabha",
+        "lat": 26.72144,
+        "lon": 78.97624,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466007",
+        "name": "Nagla Ajīt",
+        "lat": 26.71768,
+        "lon": 78.9653,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466008",
+        "name": "Nagla Bar",
+        "lat": 26.70999,
+        "lon": 78.97515,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466009",
+        "name": "Nagla Bhawānī Dās",
+        "lat": 26.70846,
+        "lon": 78.96233,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466010",
+        "name": "Adda Dhiāni Kāchhī",
+        "lat": 26.71866,
+        "lon": 78.95689,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466011",
+        "name": "Awārī",
+        "lat": 26.70913,
+        "lon": 78.93626,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466012",
+        "name": "Marhaiyān Bukhera",
+        "lat": 26.71674,
+        "lon": 78.92107,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10466021",
+        "name": "Adda Dharampal",
+        "lat": 26.69082,
+        "lon": 78.98356,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10972091",
+        "name": "Mohanpur Mānak",
+        "lat": 26.76283,
+        "lon": 79.0456,
+        "feature_code": "PPL"
+      }
+    ],
+    "auraiya": [
+      {
+        "id": "1278152",
+        "name": "Auraiya",
+        "lat": 26.46517,
+        "lon": 79.50918,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002190",
+        "name": "Romai Diwāra",
+        "lat": 26.42062,
+        "lon": 79.42352,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002202",
+        "name": "Mihauli",
+        "lat": 26.48891,
+        "lon": 79.43767,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002204",
+        "name": "Nawalpur",
+        "lat": 26.48087,
+        "lon": 79.42239,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002206",
+        "name": "Tikauli",
+        "lat": 26.48026,
+        "lon": 79.44727,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002210",
+        "name": "Jalokhar",
+        "lat": 26.4729,
+        "lon": 79.45783,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002212",
+        "name": "Chirhūli",
+        "lat": 26.48267,
+        "lon": 79.46609,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002214",
+        "name": "Ludhpura",
+        "lat": 26.48885,
+        "lon": 79.45561,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002228",
+        "name": "Sāla",
+        "lat": 26.48442,
+        "lon": 79.49511,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002230",
+        "name": "Rautiāpur",
+        "lat": 26.48085,
+        "lon": 79.47969,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002232",
+        "name": "Dhīrajpur",
+        "lat": 26.47719,
+        "lon": 79.48145,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002234",
+        "name": "Madhupur",
+        "lat": 26.47531,
+        "lon": 79.48955,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002236",
+        "name": "Panhār",
+        "lat": 26.47651,
+        "lon": 79.43375,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002238",
+        "name": "Kothi",
+        "lat": 26.47132,
+        "lon": 79.42505,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002239",
+        "name": "Sāla",
+        "lat": 26.47091,
+        "lon": 79.42914,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002241",
+        "name": "Kalānpur",
+        "lat": 26.4684,
+        "lon": 79.42839,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002242",
+        "name": "Rāmpur Rāmsahāi",
+        "lat": 26.4594,
+        "lon": 79.43438,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002243",
+        "name": "Jamālīpur",
+        "lat": 26.45794,
+        "lon": 79.43305,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002245",
+        "name": "Kulhupur",
+        "lat": 26.46982,
+        "lon": 79.45716,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002247",
+        "name": "Gohānān",
+        "lat": 26.4664,
+        "lon": 79.4664,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002248",
+        "name": "Kharka",
+        "lat": 26.46103,
+        "lon": 79.46985,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002249",
+        "name": "Mariyan Purwa",
+        "lat": 26.45895,
+        "lon": 79.47329,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002250",
+        "name": "Ānepur",
+        "lat": 26.46807,
+        "lon": 79.47907,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002251",
+        "name": "Dwārkāpur Auraiya",
+        "lat": 26.45797,
+        "lon": 79.47623,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002252",
+        "name": "Samrathpur",
+        "lat": 26.46792,
+        "lon": 79.49602,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002253",
+        "name": "Paighambarpur",
+        "lat": 26.44843,
+        "lon": 79.48407,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002254",
+        "name": "Qasba Khānpur",
+        "lat": 26.44317,
+        "lon": 79.49567,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002257",
+        "name": "Basantpur",
+        "lat": 26.44754,
+        "lon": 79.46433,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002258",
+        "name": "Jaitpur Auraiya",
+        "lat": 26.45274,
+        "lon": 79.44542,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002260",
+        "name": "Asta",
+        "lat": 26.43158,
+        "lon": 79.42945,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002261",
+        "name": "Khera Mustaqil",
+        "lat": 26.42443,
+        "lon": 79.44097,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002262",
+        "name": "Sīpura Mustaqil",
+        "lat": 26.42606,
+        "lon": 79.45377,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002263",
+        "name": "Baghāwali Mustaqil",
+        "lat": 26.42604,
+        "lon": 79.45783,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002265",
+        "name": "Abdullāpur Mustaqil",
+        "lat": 26.425,
+        "lon": 79.46622,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002267",
+        "name": "Shergarh",
+        "lat": 26.42723,
+        "lon": 79.48335,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002270",
+        "name": "Shankarpur Gaon Mustaqil",
+        "lat": 26.42001,
+        "lon": 79.47605,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002271",
+        "name": "Bhadaura",
+        "lat": 26.39306,
+        "lon": 79.49324,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002355",
+        "name": "Romai Mustaqil",
+        "lat": 26.41023,
+        "lon": 79.43323,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002356",
+        "name": "Hasanpur",
+        "lat": 26.40723,
+        "lon": 79.43817,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002357",
+        "name": "Chauth",
+        "lat": 26.40831,
+        "lon": 79.45269,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002358",
+        "name": "Harshankarpur Mustaqil",
+        "lat": 26.41025,
+        "lon": 79.47157,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002359",
+        "name": "Marhāpur",
+        "lat": 26.40929,
+        "lon": 79.49393,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002360",
+        "name": "Bhadekh Diwārp",
+        "lat": 26.3815,
+        "lon": 79.47151,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002361",
+        "name": "Hinauli Diwāra",
+        "lat": 26.39243,
+        "lon": 79.47369,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002362",
+        "name": "Ūmri Mustaqil",
+        "lat": 26.39866,
+        "lon": 79.46876,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002364",
+        "name": "Naināpur",
+        "lat": 26.39376,
+        "lon": 79.4493,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002365",
+        "name": "Dharāna",
+        "lat": 26.38739,
+        "lon": 79.4479,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "7002368",
+        "name": "Itāha Kālpi",
+        "lat": 26.37917,
+        "lon": 79.43205,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10485883",
+        "name": "Kakhāotu",
+        "lat": 26.48407,
+        "lon": 79.53535,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10485885",
+        "name": "Narottampur",
+        "lat": 26.48306,
+        "lon": 79.51326,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10485887",
+        "name": "Banjāran Dera",
+        "lat": 26.4735,
+        "lon": 79.53639,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486573",
+        "name": "Lodhian Ka Purwa",
+        "lat": 26.46659,
+        "lon": 79.53717,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486575",
+        "name": "Mirzāpur",
+        "lat": 26.45686,
+        "lon": 79.543,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486578",
+        "name": "Jaitāpur",
+        "lat": 26.45012,
+        "lon": 79.53564,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486579",
+        "name": "Bhaironpur",
+        "lat": 26.44119,
+        "lon": 79.54784,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486580",
+        "name": "Dhaurera",
+        "lat": 26.44771,
+        "lon": 79.53323,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486581",
+        "name": "Rāhatpur",
+        "lat": 26.46516,
+        "lon": 79.52944,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486582",
+        "name": "Surān",
+        "lat": 26.4641,
+        "lon": 79.52677,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486583",
+        "name": "Narāyanpur",
+        "lat": 26.4706,
+        "lon": 79.51676,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486585",
+        "name": "Bhīkhampur",
+        "lat": 26.45255,
+        "lon": 79.51684,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486586",
+        "name": "Gyānpur",
+        "lat": 26.46596,
+        "lon": 79.50258,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486587",
+        "name": "Jirhaulia",
+        "lat": 26.43674,
+        "lon": 79.51873,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486588",
+        "name": "Bhāūpur Auraiya",
+        "lat": 26.42942,
+        "lon": 79.54532,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486590",
+        "name": "Bhagautīpur",
+        "lat": 26.42181,
+        "lon": 79.54302,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486647",
+        "name": "Parshottampur",
+        "lat": 26.41985,
+        "lon": 79.52234,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486648",
+        "name": "Marhaiyān",
+        "lat": 26.42407,
+        "lon": 79.51429,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486649",
+        "name": "Keontra",
+        "lat": 26.39115,
+        "lon": 79.51691,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486650",
+        "name": "Nandgaon",
+        "lat": 26.41122,
+        "lon": 79.52835,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486651",
+        "name": "Purwa Sihora",
+        "lat": 26.39423,
+        "lon": 79.54725,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486656",
+        "name": "Pāndepur",
+        "lat": 26.40806,
+        "lon": 79.54687,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486814",
+        "name": "Badanpur",
+        "lat": 26.45925,
+        "lon": 79.51811,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486823",
+        "name": "Gurūdwāra",
+        "lat": 26.46278,
+        "lon": 79.51494,
+        "feature_code": "PPL"
+      }
+    ],
+    "kalpi": [
+      {
+        "id": "1268325",
+        "name": "Kālpi",
+        "lat": 26.11667,
+        "lon": 79.73333,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10486999",
+        "name": "Deokali Mustaqil",
+        "lat": 26.15435,
+        "lon": 79.73708,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10487000",
+        "name": "Shekhpur Bulda",
+        "lat": 26.13972,
+        "lon": 79.73645,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10487001",
+        "name": "Kiratpur",
+        "lat": 26.15671,
+        "lon": 79.71722,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10487103",
+        "name": "Ālampur",
+        "lat": 26.11443,
+        "lon": 79.7439,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488938",
+        "name": "Daulatpur",
+        "lat": 26.14844,
+        "lon": 79.75751,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488939",
+        "name": "Harcharan Purwa",
+        "lat": 26.15108,
+        "lon": 79.7791,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488940",
+        "name": "Bīlhāpur",
+        "lat": 26.15196,
+        "lon": 79.78521,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488943",
+        "name": "Dilaulia Bāngar",
+        "lat": 26.13524,
+        "lon": 79.76631,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488944",
+        "name": "Nagasia",
+        "lat": 26.13692,
+        "lon": 79.78871,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488945",
+        "name": "Bhalār",
+        "lat": 26.13374,
+        "lon": 79.79116,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488946",
+        "name": "Dharmpur",
+        "lat": 26.14572,
+        "lon": 79.78356,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488948",
+        "name": "Chain ka Purwa",
+        "lat": 26.1468,
+        "lon": 79.79382,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10488993",
+        "name": "Rāyar Diwāra",
+        "lat": 26.10625,
+        "lon": 79.77654,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10489037",
+        "name": "Rasūlpur",
+        "lat": 26.11972,
+        "lon": 79.77886,
+        "feature_code": "PPL"
+      }
+    ],
+    "hamirpur": [
+      {
+        "id": "1270455",
+        "name": "Hamīrpur",
+        "lat": 25.9553,
+        "lon": 80.14842,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842446",
+        "name": "Dehilai Awwal",
+        "lat": 25.99244,
+        "lon": 80.11999,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842447",
+        "name": "Jaraila",
+        "lat": 25.98563,
+        "lon": 80.13235,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842448",
+        "name": "Bachehi ka Dera",
+        "lat": 25.97616,
+        "lon": 80.12113,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842449",
+        "name": "Dalhar ka Dera",
+        "lat": 25.98312,
+        "lon": 80.11096,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842450",
+        "name": "Chandupur Dānda",
+        "lat": 25.98876,
+        "lon": 80.09038,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842452",
+        "name": "Verma ka Dera",
+        "lat": 25.96979,
+        "lon": 80.13263,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842454",
+        "name": "Kanauta",
+        "lat": 25.94879,
+        "lon": 80.09744,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842455",
+        "name": "Gimuta",
+        "lat": 25.93935,
+        "lon": 80.09005,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842457",
+        "name": "Banglān",
+        "lat": 25.93766,
+        "lon": 80.10476,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842458",
+        "name": "Bardaha",
+        "lat": 25.93698,
+        "lon": 80.11394,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842459",
+        "name": "Chanduli Tīr",
+        "lat": 25.94073,
+        "lon": 80.13366,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842472",
+        "name": "Kīratpur",
+        "lat": 25.92271,
+        "lon": 80.09208,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842473",
+        "name": "Kalauli Tīr",
+        "lat": 25.93452,
+        "lon": 80.11564,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842474",
+        "name": "Sahijana",
+        "lat": 25.93374,
+        "lon": 80.10276,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842476",
+        "name": "Helāpur",
+        "lat": 25.93305,
+        "lon": 80.12714,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842506",
+        "name": "Manjhupur",
+        "lat": 25.96324,
+        "lon": 80.14051,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842513",
+        "name": "Surauli Khurd",
+        "lat": 25.91806,
+        "lon": 80.17255,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842514",
+        "name": "Chandaukhi",
+        "lat": 25.91026,
+        "lon": 80.13072,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842517",
+        "name": "Dallār",
+        "lat": 25.90929,
+        "lon": 80.17226,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842518",
+        "name": "Pāra Ojhi",
+        "lat": 25.92599,
+        "lon": 80.15338,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842519",
+        "name": "Surajpura",
+        "lat": 25.92938,
+        "lon": 80.14714,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842521",
+        "name": "Kāli Mitti",
+        "lat": 25.90037,
+        "lon": 80.1751,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842522",
+        "name": "Sindra",
+        "lat": 25.92735,
+        "lon": 80.15774,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842523",
+        "name": "Shiv Purwa",
+        "lat": 25.92826,
+        "lon": 80.14257,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842534",
+        "name": "Barāgaon",
+        "lat": 25.9042,
+        "lon": 80.20342,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842535",
+        "name": "Jaraili Madaiya",
+        "lat": 25.93943,
+        "lon": 80.16518,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842538",
+        "name": "Keshri ka Dera",
+        "lat": 25.94293,
+        "lon": 80.16096,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842540",
+        "name": "Mīrāpur",
+        "lat": 25.9513,
+        "lon": 80.16982,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842541",
+        "name": "Mohta",
+        "lat": 25.97892,
+        "lon": 80.13628,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842542",
+        "name": "Rāmpur",
+        "lat": 25.97699,
+        "lon": 80.15422,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842543",
+        "name": "Bhilāwān",
+        "lat": 25.95468,
+        "lon": 80.16012,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842544",
+        "name": "Aswār Mau",
+        "lat": 25.95447,
+        "lon": 80.19205,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842545",
+        "name": "Bagariya",
+        "lat": 25.9713,
+        "lon": 80.17089,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842546",
+        "name": "Sidhaul",
+        "lat": 25.98145,
+        "lon": 80.18003,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842548",
+        "name": "Bhatpurwa",
+        "lat": 25.95177,
+        "lon": 80.20893,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842549",
+        "name": "Samahi",
+        "lat": 25.943,
+        "lon": 80.19949,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842550",
+        "name": "Lahuri Mau",
+        "lat": 25.96265,
+        "lon": 80.18009,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842551",
+        "name": "Tikrauli",
+        "lat": 25.90734,
+        "lon": 80.16857,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842553",
+        "name": "Sirsa",
+        "lat": 25.99481,
+        "lon": 80.2011,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842555",
+        "name": "Gangupur",
+        "lat": 25.96715,
+        "lon": 80.2183,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842556",
+        "name": "Anaisipur",
+        "lat": 25.93648,
+        "lon": 80.20383,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842559",
+        "name": "Kalyānpur",
+        "lat": 25.99678,
+        "lon": 80.14104,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842561",
+        "name": "Surajpur",
+        "lat": 25.98627,
+        "lon": 80.19836,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842562",
+        "name": "Dharchhuwa",
+        "lat": 25.98158,
+        "lon": 80.20629,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842563",
+        "name": "Gangāpur",
+        "lat": 25.97574,
+        "lon": 80.20552,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842564",
+        "name": "Maidhari",
+        "lat": 25.97793,
+        "lon": 80.21874,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842566",
+        "name": "Badanpur",
+        "lat": 25.95513,
+        "lon": 80.11456,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842567",
+        "name": "Sarai",
+        "lat": 25.97427,
+        "lon": 80.14806,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842569",
+        "name": "Kuchhechha",
+        "lat": 25.93164,
+        "lon": 80.14336,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842572",
+        "name": "Amirta",
+        "lat": 25.93152,
+        "lon": 80.1333,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842574",
+        "name": "Ganesa ka Dera",
+        "lat": 25.93191,
+        "lon": 80.17055,
+        "feature_code": "PPL"
+      },
+      {
+        "id": "10842600",
+        "name": "Shankari Pipar",
+        "lat": 25.94135,
+        "lon": 80.14319,
+        "feature_code": "PPL"
+      }
+    ]
+  }
+}

@@ -39,7 +39,7 @@
   "threshold_source": "maximum F1 on Agra buffered spatial out-of-fold predictions",
   "positive_prevalence": 0.010499721546841255,
   "average_precision": {
-    "Random Forest": 0.17657478261840698,
+    "Random Forest": 0.17657474843976417,
     "HistGradientBoosting (GBDT)": 0.1944064075582929,
     "Logistic Regression": 0.09937507501367861,
     "River Distance Alone": 0.08183876067639571

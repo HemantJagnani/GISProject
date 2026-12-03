@@ -1,0 +1,88 @@
+:root {
+  /* Fonts */
+  --font-sans: 'Source Sans 3', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, Cambria, serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', 'Segoe UI Mono', Consolas, monospace;
+
+  /* Warm Archival Cartographic UI Palette */
+  --bg-canvas: #f4f3ee;
+  --bg-surface: #ffffff;
+  --bg-subtle: #eae8e1;
+  --bg-header: #182c3b;
+  --bg-header-subtle: #223b4f;
+
+  --text-primary: #182c3b;
+  --text-secondary: #53616e;
+  --text-muted: #697682;
+  --text-on-header: #f4f3ee;
+  --text-on-header-muted: #bfd0db;
+
+  /* Muted River-Teal Primary Accent */
+  --accent-primary: #286c70;
+  --accent-primary-hover: #1e5457;
+  --accent-soft: #e6f0f0;
+  --accent-border: #b3cfcf;
+  --accent-ink: #164447;
+
+  /* Hairline Borders */
+  --border-hairline: #dfdCD2;
+  --border-strong: #c2beb1;
+  --border-focus: #286c70;
+
+  /* Subtle Contextual Status Tokens (reserved strictly for meaningful states) */
+  --status-ok-bg: #edf5ef;
+  --status-ok-border: #bfd9c7;
+  --status-ok-text: #1c5933;
+
+  --status-warn-bg: #faf4e6;
+  --status-warn-border: #e6d09c;
+  --status-warn-text: #7a4b0b;
+
+  --status-danger-bg: #fbeeee;
+  --status-danger-border: #e7c0c0;
+  --status-danger-text: #8c2020;
+
+  --status-info-bg: #edf4f6;
+  --status-info-border: #bfd6dc;
+  --status-info-text: #1b505d;
+
+  --status-neutral-bg: #eeede8;
+  --status-neutral-border: #d5d2c8;
+  --status-neutral-text: #46535f;
+
+  /* Reserved Scientific Map Layer Palette (unchanged across themes) */
+  --map-sar: #38bdf8;
+  --map-sar-border: #0284c7;
+  --map-stage-sim: #5b21b6;
+  --map-river-yamuna: #0369a1;
+  --map-river-tributary: #b45309;
+  --map-road: #64748b;
+  --map-road-submerged: #dc2626;
+  --map-route-avoid: #0d9488;
+  --map-gap: #d97706;
+
+  /* Spacing Scale */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-8: 48px;
+
+  /* Radii & Subtle Shadows */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --shadow-sm: 0 1px 2px rgba(24, 44, 59, 0.05);
+  --shadow-md: 0 4px 12px rgba(24, 44, 59, 0.09);
+
+  /* Calm, Generous Typography Scale */
+  --text-xs: 13px;
+  --text-sm: 14.5px;
+  --text-base: 16px;
+  --text-md: 18px;
+  --text-lg: 21px;
+  --text-xl: 24px;
+  --text-2xl: 32px;
+}

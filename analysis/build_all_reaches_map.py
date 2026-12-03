@@ -37,7 +37,7 @@ from PIL import Image
 from scipy.ndimage import label, uniform_filter
 from sklearn.ensemble import RandomForestClassifier
 
-from analysis.geo_io import read_geotiff, wgs84_to_utm44n
+from analysis.geo_io import read_geotiff, utm_outline_wgs84, wgs84_to_utm44n
 from analysis.hand_and_tributaries import (
     _load_reach_terrain,
     extract_portable_features,
@@ -130,7 +130,37 @@ AHP_TIER_RGBA = {
 }
 
 
-def rgba_to_b64_png(rgba: np.ndarray) -> str:
+def build_mercator_warp_index(gt: tuple[float, ...], shape: tuple[int, int], bounds_wgs84: list[float]):
+    """Precompute nearest-neighbor EPSG:3857 Web Mercator -> EPSG:32644 pixel index map."""
+    import math
+    h, w = shape
+    x0, dx, _, y0, _, dy = gt
+    min_lat, min_lon, max_lat, max_lon = bounds_wgs84
+    mx_min = math.radians(min_lon)
+    mx_max = math.radians(max_lon)
+    my_min = math.log(math.tan(math.pi / 4.0 + math.radians(min_lat) / 2.0))
+    my_max = math.log(math.tan(math.pi / 4.0 + math.radians(max_lat) / 2.0))
+    dmx = (mx_max - mx_min) / w
+    dmy = (my_max - my_min) / h
+
+    lons = np.degrees(np.linspace(mx_min + 0.5 * dmx, mx_max - 0.5 * dmx, w))
+    my_rows = np.linspace(my_max - 0.5 * dmy, my_min + 0.5 * dmy, h)
+    lats = np.degrees(2.0 * np.arctan(np.exp(my_rows)) - math.pi / 2.0)
+
+    lon_grid, lat_grid = np.meshgrid(lons, lats)
+    east, north = wgs84_to_utm44n(lon_grid, lat_grid)
+    col_src = np.floor((east - x0) / dx).astype(np.int32)
+    row_src = np.floor((north - y0) / dy).astype(np.int32)
+    inside = (row_src >= 0) & (row_src < h) & (col_src >= 0) & (col_src < w)
+    return inside, np.clip(row_src, 0, h - 1), np.clip(col_src, 0, w - 1)
+
+
+def rgba_to_b64_png(rgba: np.ndarray, warp_idx=None) -> str:
+    if warp_idx is not None:
+        inside, rs, cs = warp_idx
+        warped = np.zeros_like(rgba)
+        warped[inside] = rgba[rs[inside], cs[inside]]
+        rgba = warped
     img = Image.fromarray(rgba)
     buf = io.BytesIO()
     img.save(buf, format="PNG", optimize=True)
@@ -150,6 +180,7 @@ def array_to_b64_png(
     vmax: float = 1.0,
     alpha: float = 0.78,
     min_visible: float | None = None,
+    warp_idx=None,
 ) -> str:
     valid = np.isfinite(arr)
     if min_visible is not None:
@@ -158,20 +189,20 @@ def array_to_b64_png(
     cmap = plt.get_cmap(cmap_name)
     rgba = (cmap(norm(np.where(valid, arr, 0.0))) * 255).astype(np.uint8)
     rgba[..., 3] = np.where(valid, int(alpha * 255), 0).astype(np.uint8)
-    return rgba_to_b64_png(rgba)
+    return rgba_to_b64_png(rgba, warp_idx=warp_idx)
 
 
-def mask_to_b64_png(mask: np.ndarray, rgba_color: tuple[int, int, int, int] = (56, 189, 248, 215)) -> str:
+def mask_to_b64_png(mask: np.ndarray, rgba_color: tuple[int, int, int, int] = (56, 189, 248, 215), warp_idx=None) -> str:
     rgba = np.zeros((*mask.shape, 4), dtype=np.uint8)
     rgba[mask == 1] = rgba_color
-    return rgba_to_b64_png(rgba)
+    return rgba_to_b64_png(rgba, warp_idx=warp_idx)
 
 
-def ahp_tiers_to_b64_png(tiers: np.ndarray) -> str:
+def ahp_tiers_to_b64_png(tiers: np.ndarray, warp_idx=None) -> str:
     rgba = np.zeros((*tiers.shape, 4), dtype=np.uint8)
     for t, col in AHP_TIER_RGBA.items():
         rgba[tiers == t] = col
-    return rgba_to_b64_png(rgba)
+    return rgba_to_b64_png(rgba, warp_idx=warp_idx)
 
 
 def top5_diff_to_b64_png(
@@ -179,12 +210,13 @@ def top5_diff_to_b64_png(
     base_scores: np.ndarray,
     valid: np.ndarray,
     pixel_area_km2: float,
+    warp_idx=None,
 ) -> str:
     """Highlight Top 5 km2 agreement/disagreement between Morphometry Ensemble and Yamuna-Only RF."""
     k = min(int(5.0 / pixel_area_km2), int(valid.sum()))
     rgba = np.zeros((*ens_scores.shape, 4), dtype=np.uint8)
     if k <= 0:
-        return rgba_to_b64_png(rgba)
+        return rgba_to_b64_png(rgba, warp_idx=warp_idx)
 
     th_ens = float(np.partition(ens_scores[valid], -k)[-k])
     th_base = float(np.partition(base_scores[valid], -k)[-k])
@@ -194,7 +226,7 @@ def top5_diff_to_b64_png(
     rgba[in_ens & in_base] = (16, 185, 129, 210)     # Both agree (Emerald)
     rgba[in_ens & (~in_base)] = (245, 158, 11, 220)  # Ensemble only (Amber)
     rgba[(~in_ens) & in_base] = (168, 85, 247, 210)  # Yamuna-RF only (Purple)
-    return rgba_to_b64_png(rgba)
+    return rgba_to_b64_png(rgba, warp_idx=warp_idx)
 
 
 def build_kalpi_stage_sim_payload() -> dict | None:
@@ -216,6 +248,7 @@ def build_kalpi_stage_sim_payload() -> dict | None:
     dist = dist_g["array"]
     gt = dem_g["geotransform"]
     h, w = dem_g["shape"]
+    warp_idx = build_mercator_warp_index(gt, (h, w), dem_g["bounds_wgs84"])
 
     rows, cols = np.indices((h, w))
     x_coords = gt[0] + cols * gt[1] + rows * gt[2]
@@ -251,7 +284,7 @@ def build_kalpi_stage_sim_payload() -> dict | None:
             "submerged_road_pct": rec["submerged_road_pct"],
             "evac_reachable": ev_row.get("is_reachable"),
             "evac_failed_edges": ev_row.get("failed_edges"),
-            "mask_png": mask_to_b64_png(is_conn.astype(np.uint8), rgba_color=(14, 165, 233, 205)),
+            "mask_png": mask_to_b64_png(is_conn.astype(np.uint8), rgba_color=(14, 165, 233, 205), warp_idx=warp_idx),
         })
 
     return {
@@ -383,6 +416,7 @@ def main() -> Path:
     for reach, meta in REACH_META.items():
         tr = terrains[reach]
         h, w = tr["shape"]
+        warp_idx = build_mercator_warp_index(tr["geotransform"], (h, w), tr["bounds_wgs84"])
         X_port = extract_portable_features(tr)
         v = (
             np.isfinite(tr["rel_h_yamuna"])
@@ -418,13 +452,13 @@ def main() -> Path:
                 ahp_tiers_arr = np.zeros((h, w), dtype=np.uint8)
                 fin = np.isfinite(raw_ahp)
                 ahp_tiers_arr[fin] = (np.digitize(raw_ahp[fin], [0.2, 0.4, 0.6, 0.8]) + 1).astype(np.uint8)
-            ahp_png = ahp_tiers_to_b64_png(ahp_tiers_arr)
+            ahp_png = ahp_tiers_to_b64_png(ahp_tiers_arr, warp_idx=warp_idx)
 
         depth_arr = None
         depth_png = None
         if meta["depth_path"] and meta["depth_path"].exists():
             depth_arr = read_geotiff(meta["depth_path"])["array"]
-            depth_png = array_to_b64_png(depth_arr, "Blues", 0.0, 3.5, 0.86, min_visible=0.0)
+            depth_png = array_to_b64_png(depth_arr, "Blues", 0.0, 3.5, 0.86, min_visible=0.0, warp_idx=warp_idx)
 
         # Build event SAR overlays & probe arrays
         event_layers = {}
@@ -448,7 +482,7 @@ def main() -> Path:
             )
             event_layers[ev_key] = {
                 "label": ev_cfg["label"],
-                "sar_png": mask_to_b64_png(mask),
+                "sar_png": mask_to_b64_png(mask, warp_idx=warp_idx),
                 "pos_cells": pos_count,
                 "pos_ha": round(pos_count * 0.09, 2),
                 "prevalence": round(bmatch["prevalence_pct"] / 100.0, 6) if bmatch else 0.0,
@@ -497,12 +531,13 @@ def main() -> Path:
             "title": meta["title"],
             "station": meta["station"],
             "bounds": tr["bounds_wgs84"],
+            "utm_outline": utm_outline_wgs84(tr["geotransform"], (h, w)),
             "default_event": meta["default_event"],
             "overlays": {
-                "morph_ens": array_to_b64_png(p_ens, "YlOrRd", 0.0, 1.0, 0.78),
-                "hand_rf": array_to_b64_png(p_hand, "YlOrRd", 0.0, 1.0, 0.78),
-                "base_rf": array_to_b64_png(p_base, "YlOrRd", 0.0, 1.0, 0.78),
-                "diff": top5_diff_to_b64_png(p_ens, p_base, v, tr["cell_area_km2"]),
+                "morph_ens": array_to_b64_png(p_ens, "YlOrRd", 0.0, 1.0, 0.78, warp_idx=warp_idx),
+                "hand_rf": array_to_b64_png(p_hand, "YlOrRd", 0.0, 1.0, 0.78, warp_idx=warp_idx),
+                "base_rf": array_to_b64_png(p_base, "YlOrRd", 0.0, 1.0, 0.78, warp_idx=warp_idx),
+                "diff": top5_diff_to_b64_png(p_ens, p_base, v, tr["cell_area_km2"], warp_idx=warp_idx),
                 "ahp": ahp_png,
                 "depth": depth_png,
             },
@@ -524,6 +559,11 @@ def main() -> Path:
             },
             "probe": {
                 "bounds": tr["bounds_wgs84"],
+                "geotransform": [float(v) for v in tr["geotransform"]],
+                "step_y": int(step_y),
+                "step_x": int(step_x),
+                "full_rows": int(h),
+                "full_cols": int(w),
                 "rows": int(sub_dem.shape[0]),
                 "cols": int(sub_dem.shape[1]),
                 "elevation": np.round(np.nan_to_num(sub_dem, nan=-9999.0), 1).tolist(),
@@ -600,6 +640,10 @@ def main() -> Path:
         }
         (fe_reaches / f"{rkey}.json").write_text(json.dumps(fe_reach_obj), encoding="utf-8")
     print(f"Exported static React frontend assets -> {fe_data}")
+    from analysis.export_research_summary import main as export_research_summary
+    export_research_summary()
+    from analysis.export_map_geometries import main as export_map_geometries
+    export_map_geometries()
     return fe_data
     summary_json = json.dumps({
         "cross_reach_summary": hand_bench.get("evaluations", []),

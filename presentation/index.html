@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#132a38">
+  <title>Lower Yamuna Flood Intelligence Atlas — Academic Presentation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="top" aria-label="Primary application navigation">
+    <a class="brand" href="#present/1">Lower Yamuna <span>/</span> GIS Evaluation &amp; Study Platform</a>
+    <nav aria-label="Workspace modes">
+      <a href="#present/1" data-mode="present">Presentation</a>
+      <a href="#study/1" data-mode="study">Study Notes</a>
+      <a href="#study/team" data-mode="team">Team &amp; Timing</a>
+      <a href="#study/revision" data-mode="revision">Final Revision</a>
+      <a href="#viva" data-mode="viva">Viva Prep</a>
+    </nav>
+  </header>
+
+  <main id="stage" aria-label="Presentation slide canvas">
+    <div id="frame">
+      <div id="slides"></div>
+    </div>
+  </main>
+
+  <footer class="controls" aria-label="Slide navigation and presenter tools">
+    <div class="stepper">
+      <button id="prev" type="button" aria-label="Previous slide">← Prev</button>
+      <select id="jump" aria-label="Jump directly to slide"></select>
+      <button id="next" type="button" aria-label="Next slide">Next →</button>
+      <span id="speaker-pill" class="speaker-pill" aria-live="polite"></span>
+    </div>
+    <div class="actions">
+      <div id="presenter-timer-wrap" class="presenter-timer-wrap" hidden>
+        <span id="presenter-clock" class="timeread" title="Elapsed rehearsal time vs 17:30 target">00:00 / 17:30</span>
+        <button id="timer-toggle" type="button">Start</button>
+        <button id="timer-reset" type="button">Reset</button>
+      </div>
+      <button id="toggle-timer-ui" type="button" title="Show or hide discrete rehearsal clock (audience does not see this in fullscreen)">Timer</button>
+      <button id="print" type="button" title="Export clean 15-slide PDF backup">Print / PDF</button>
+      <button id="full" type="button" title="Fullscreen mode (F)">Fullscreen</button>
+    </div>
+  </footer>
+
+  <main id="notebook" hidden></main>
+
+  <script src="opening.js"></script>
+  <script src="methods.js"></script>
+  <script src="response.js"></script>
+  <script src="preparation.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
